@@ -106943,6 +106943,83 @@
         "url": "https://careers.cisco.com/global/en/job/2031322/Software-Engineering-Technical-Leader-Backend-Python-Docker-Kubernetes-8-Years",
         "firstSeen": "2026-11-27T22:46:54.143422",
         "restrictions": []
+      },
+      "2029891": {
+        "id": "2029891",
+        "title": "Strategy & Planning Manager (Remote)",
+        "url": "https://careers.cisco.com/global/en/job/2029891/Strategy-Planning-Manager-Remote",
+        "firstSeen": "2026-11-28T21:39:40.541261",
+        "restrictions": []
+      },
+      "2029977": {
+        "id": "2029977",
+        "title": "Data Analysis Manager (Hybrid)",
+        "url": "https://careers.cisco.com/global/en/job/2029977/Data-Analysis-Manager-Hybrid",
+        "firstSeen": "2026-11-28T21:41:11.239931",
+        "restrictions": []
+      },
+      "2030948": {
+        "id": "2030948",
+        "title": "Partner Account Executive - SMB & Mid-Market",
+        "url": "https://careers.cisco.com/global/en/job/2030948/Partner-Account-Executive-SMB-Mid-Market",
+        "firstSeen": "2026-11-28T21:51:04.518874",
+        "restrictions": []
+      },
+      "2030341": {
+        "id": "2030341",
+        "title": "Solutions Engineer - Egypt",
+        "url": "https://careers.cisco.com/global/en/job/2030341/Solutions-Engineer-Egypt",
+        "firstSeen": "2026-11-28T21:51:04.525096",
+        "restrictions": []
+      },
+      "2029326": {
+        "id": "2029326",
+        "title": "Software Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2029326/Software-Engineer",
+        "firstSeen": "2026-11-28T21:51:04.538122",
+        "restrictions": []
+      },
+      "2030165": {
+        "id": "2030165",
+        "title": "Senior Leader, Solutions Engineer \u2013 Security (Bangalore, India)",
+        "url": "https://careers.cisco.com/global/en/job/2030165/Senior-Leader-Solutions-Engineer-Security-Bangalore-India-\u00a0",
+        "firstSeen": "2026-11-28T21:51:04.544384",
+        "restrictions": []
+      },
+      "2029958": {
+        "id": "2029958",
+        "title": "Senior Solutions Engineer (Data Centre) - (Delhi/Mumbai)",
+        "url": "https://careers.cisco.com/global/en/job/2029958/Senior-Solutions-Engineer-Data-Centre-Delhi-Mumbai",
+        "firstSeen": "2026-11-28T21:51:10.522902",
+        "restrictions": []
+      },
+      "2029876": {
+        "id": "2029876",
+        "title": "Project Manager (Hybrid)",
+        "url": "https://careers.cisco.com/global/en/job/2029876/Project-Manager-Hybrid",
+        "firstSeen": "2026-11-28T21:51:10.529731",
+        "restrictions": []
+      },
+      "2031140": {
+        "id": "2031140",
+        "title": "Business Systems Analyst - Supply Chain",
+        "url": "https://careers.cisco.com/global/en/job/2031140/Business-Systems-Analyst-Supply-Chain",
+        "firstSeen": "2026-11-28T21:51:10.535843",
+        "restrictions": []
+      },
+      "2030342": {
+        "id": "2030342",
+        "title": "Solutions Engineer - South Africa",
+        "url": "https://careers.cisco.com/global/en/job/2030342/Solutions-Engineer-South-Africa",
+        "firstSeen": "2026-11-28T21:51:10.542041",
+        "restrictions": []
+      },
+      "2030532": {
+        "id": "2030532",
+        "title": "Information Security Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2030532/Information-Security-Engineer",
+        "firstSeen": "2026-11-28T21:51:10.548686",
+        "restrictions": []
       }
     },
     "visa": {
@@ -141358,6 +141435,1042 @@
         "title": "Senior Business Analyst Central Reporting Audit",
         "url": "https://jobs.fidelity.com/en/jobs/2137282/senior-business-analyst-central-reporting-audit/",
         "firstSeen": "2026-11-27T22:47:53.063255",
+        "restrictions": []
+      },
+      "2138345": {
+        "id": "2138345",
+        "title": "Financial Services Representative Alexandria Va",
+        "url": "https://jobs.fidelity.com/en/jobs/2138345/financial-services-representative-alexandria-va/",
+        "firstSeen": "2026-11-28T21:52:12.828891",
+        "restrictions": []
+      },
+      "2138788": {
+        "id": "2138788",
+        "title": "Investment Management Consultant Ii Covington Ky",
+        "url": "https://jobs.fidelity.com/en/jobs/2138788/investment-management-consultant-ii-covington-ky/",
+        "firstSeen": "2026-11-28T21:52:16.656272",
+        "restrictions": []
+      },
+      "2138496": {
+        "id": "2138496",
+        "title": "Financial Services Representative Cary Nc",
+        "url": "https://jobs.fidelity.com/en/jobs/2138496/financial-services-representative-cary-nc/",
+        "firstSeen": "2026-11-28T21:52:16.659524",
+        "restrictions": []
+      },
+      "2136613": {
+        "id": "2136613",
+        "title": "Associate Financial Analyst",
+        "url": "https://jobs.fidelity.com/en/jobs/2136613/associate-financial-analyst/",
+        "firstSeen": "2026-11-28T21:52:16.661029",
+        "restrictions": []
+      },
+      "2138277": {
+        "id": "2138277",
+        "title": "Financial Representative Torrance Ca",
+        "url": "https://jobs.fidelity.com/en/jobs/2138277/financial-representative-torrance-ca/",
+        "firstSeen": "2026-11-28T21:52:16.662512",
+        "restrictions": []
+      },
+      "2137241": {
+        "id": "2137241",
+        "title": "Regional Coaching Consultant",
+        "url": "https://jobs.fidelity.com/en/jobs/2137241/regional-coaching-consultant/",
+        "firstSeen": "2026-11-28T21:52:16.665636",
+        "restrictions": []
+      },
+      "2137531": {
+        "id": "2137531",
+        "title": "Senior Systems Engineer",
+        "url": "https://jobs.fidelity.com/en/jobs/2137531/senior-systems-engineer/",
+        "firstSeen": "2026-11-28T21:52:16.668620",
+        "restrictions": []
+      },
+      "2137742": {
+        "id": "2137742",
+        "title": "Health And Welfare Sr Business Analyst Testing",
+        "url": "https://jobs.fidelity.com/en/jobs/2137742/health-and-welfare-sr-business-analyst-testing/",
+        "firstSeen": "2026-11-28T21:52:16.671855",
+        "restrictions": []
+      },
+      "2137519": {
+        "id": "2137519",
+        "title": "Director Cybersecurity Risk",
+        "url": "https://jobs.fidelity.com/en/jobs/2137519/director-cybersecurity-risk/",
+        "firstSeen": "2026-11-28T21:52:16.676501",
+        "restrictions": []
+      },
+      "2137890": {
+        "id": "2137890",
+        "title": "Senior Manager Global Regulatory Reporting",
+        "url": "https://jobs.fidelity.com/en/jobs/2137890/senior-manager-global-regulatory-reporting/",
+        "firstSeen": "2026-11-28T21:52:16.679462",
+        "restrictions": []
+      },
+      "2138240": {
+        "id": "2138240",
+        "title": "Manager Market Collateral Risk",
+        "url": "https://jobs.fidelity.com/en/jobs/2138240/manager-market-collateral-risk/",
+        "firstSeen": "2026-11-28T21:52:20.511930",
+        "restrictions": []
+      },
+      "2137346": {
+        "id": "2137346",
+        "title": "Talent And Learning Experience Designer",
+        "url": "https://jobs.fidelity.com/en/jobs/2137346/talent-and-learning-experience-designer/",
+        "firstSeen": "2026-11-28T21:52:20.513531",
+        "restrictions": []
+      },
+      "2137739": {
+        "id": "2137739",
+        "title": "Senior Pension Benefit Consultant",
+        "url": "https://jobs.fidelity.com/en/jobs/2137739/senior-pension-benefit-consultant/",
+        "firstSeen": "2026-11-28T21:52:20.515277",
+        "restrictions": []
+      },
+      "2131946": {
+        "id": "2131946",
+        "title": "Senior Performance And Attribution Analyst",
+        "url": "https://jobs.fidelity.com/en/jobs/2131946/senior-performance-and-attribution-analyst/",
+        "firstSeen": "2026-11-28T21:52:20.516908",
+        "restrictions": []
+      },
+      "2136393": {
+        "id": "2136393",
+        "title": "Brokerage Operations Sr Associate",
+        "url": "https://jobs.fidelity.com/en/jobs/2136393/brokerage-operations-sr-associate/",
+        "firstSeen": "2026-11-28T21:52:20.518418",
+        "restrictions": []
+      },
+      "2138272": {
+        "id": "2138272",
+        "title": "Director Software Engineering",
+        "url": "https://jobs.fidelity.com/en/jobs/2138272/director-software-engineering/",
+        "firstSeen": "2026-11-28T21:52:20.520024",
+        "restrictions": []
+      },
+      "2138275": {
+        "id": "2138275",
+        "title": "Director Software Engineering",
+        "url": "https://jobs.fidelity.com/en/jobs/2138275/director-software-engineering/",
+        "firstSeen": "2026-11-28T21:52:20.521494",
+        "restrictions": []
+      },
+      "2138506": {
+        "id": "2138506",
+        "title": "Financial Services Representative Irvine Ca",
+        "url": "https://jobs.fidelity.com/en/jobs/2138506/financial-services-representative-irvine-ca/",
+        "firstSeen": "2026-11-28T21:52:20.523235",
+        "restrictions": []
+      },
+      "2138482": {
+        "id": "2138482",
+        "title": "Financial Services Representative Franklin Tn",
+        "url": "https://jobs.fidelity.com/en/jobs/2138482/financial-services-representative-franklin-tn/",
+        "firstSeen": "2026-11-28T21:52:20.525004",
+        "restrictions": []
+      },
+      "2138509": {
+        "id": "2138509",
+        "title": "Financial Services Representative Century City Ca",
+        "url": "https://jobs.fidelity.com/en/jobs/2138509/financial-services-representative-century-city-ca/",
+        "firstSeen": "2026-11-28T21:52:20.526548",
+        "restrictions": []
+      },
+      "2136413": {
+        "id": "2136413",
+        "title": "Principal Full Stack Engineer Mainframe Developer",
+        "url": "https://jobs.fidelity.com/en/jobs/2136413/principal-full-stack-engineer-mainframe-developer/",
+        "firstSeen": "2026-11-28T21:52:20.528203",
+        "restrictions": []
+      },
+      "2138340": {
+        "id": "2138340",
+        "title": "Director Engineering Core Custody",
+        "url": "https://jobs.fidelity.com/en/jobs/2138340/director-engineering-core-custody/",
+        "firstSeen": "2026-11-28T21:52:20.529745",
+        "restrictions": []
+      },
+      "2135498": {
+        "id": "2135498",
+        "title": "Data Consultant Defined Benefit Project Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2135498/data-consultant-defined-benefit-project-manager/",
+        "firstSeen": "2026-11-28T21:52:20.531408",
+        "restrictions": []
+      },
+      "2138618": {
+        "id": "2138618",
+        "title": "Hospitality Amenities Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2138618/hospitality-amenities-manager/",
+        "firstSeen": "2026-11-28T21:52:20.532971",
+        "restrictions": []
+      },
+      "2137790": {
+        "id": "2137790",
+        "title": "Regional Brokerage Consultant",
+        "url": "https://jobs.fidelity.com/en/jobs/2137790/regional-brokerage-consultant/",
+        "firstSeen": "2026-11-28T21:52:20.534425",
+        "restrictions": []
+      },
+      "2137850": {
+        "id": "2137850",
+        "title": "Higher Education Management Consultant",
+        "url": "https://jobs.fidelity.com/en/jobs/2137850/higher-education-management-consultant/",
+        "firstSeen": "2026-11-28T21:52:20.535872",
+        "restrictions": []
+      },
+      "2133909": {
+        "id": "2133909",
+        "title": "Trust Operations Specialist",
+        "url": "https://jobs.fidelity.com/en/jobs/2133909/trust-operations-specialist/",
+        "firstSeen": "2026-11-28T21:52:20.537322",
+        "restrictions": []
+      },
+      "2138414": {
+        "id": "2138414",
+        "title": "Relationship Manager Chandler Az",
+        "url": "https://jobs.fidelity.com/en/jobs/2138414/relationship-manager-chandler-az/",
+        "firstSeen": "2026-11-28T21:52:20.538923",
+        "restrictions": []
+      },
+      "2138623": {
+        "id": "2138623",
+        "title": "Financial Services Representative Austin Tx Domain",
+        "url": "https://jobs.fidelity.com/en/jobs/2138623/financial-services-representative-austin-tx-domain/",
+        "firstSeen": "2026-11-28T21:52:20.540471",
+        "restrictions": []
+      },
+      "2138486": {
+        "id": "2138486",
+        "title": "Financial Services Representative Memphis Tn",
+        "url": "https://jobs.fidelity.com/en/jobs/2138486/financial-services-representative-memphis-tn/",
+        "firstSeen": "2026-11-28T21:52:20.542105",
+        "restrictions": []
+      },
+      "2134287": {
+        "id": "2134287",
+        "title": "Principal Systems Engineer",
+        "url": "https://jobs.fidelity.com/en/jobs/2134287/principal-systems-engineer/",
+        "firstSeen": "2026-11-28T21:52:24.336287",
+        "restrictions": []
+      },
+      "2137713": {
+        "id": "2137713",
+        "title": "Senior Pension Benefit Consultant",
+        "url": "https://jobs.fidelity.com/en/jobs/2137713/senior-pension-benefit-consultant/",
+        "firstSeen": "2026-11-28T21:52:24.339540",
+        "restrictions": []
+      },
+      "2137484": {
+        "id": "2137484",
+        "title": "Director Product And Service Consultant Retirement Services",
+        "url": "https://jobs.fidelity.com/en/jobs/2137484/director-product-and-service-consultant-retirement-services/",
+        "firstSeen": "2026-11-28T21:52:24.341220",
+        "restrictions": []
+      },
+      "2137902": {
+        "id": "2137902",
+        "title": "Manager Alternative Accounting",
+        "url": "https://jobs.fidelity.com/en/jobs/2137902/manager-alternative-accounting/",
+        "firstSeen": "2026-11-28T21:52:24.342883",
+        "restrictions": []
+      },
+      "2137274": {
+        "id": "2137274",
+        "title": "Associate Tax Analyst",
+        "url": "https://jobs.fidelity.com/en/jobs/2137274/associate-tax-analyst/",
+        "firstSeen": "2026-11-28T21:52:24.349503",
+        "restrictions": []
+      },
+      "2138432": {
+        "id": "2138432",
+        "title": "Principal Operating Systems Programmer Mq Was Zos",
+        "url": "https://jobs.fidelity.com/en/jobs/2138432/principal-operating-systems-programmer-mq-was-zos/",
+        "firstSeen": "2026-11-28T21:52:24.351361",
+        "restrictions": []
+      },
+      "2138239": {
+        "id": "2138239",
+        "title": "Planning Consultant The Villages Fl",
+        "url": "https://jobs.fidelity.com/en/jobs/2138239/planning-consultant-the-villages-fl/",
+        "firstSeen": "2026-11-28T21:52:24.352923",
+        "restrictions": []
+      },
+      "2138027": {
+        "id": "2138027",
+        "title": "Systems Engineer",
+        "url": "https://jobs.fidelity.com/en/jobs/2138027/systems-engineer/",
+        "firstSeen": "2026-11-28T21:52:24.354425",
+        "restrictions": []
+      },
+      "2137505": {
+        "id": "2137505",
+        "title": "Director Full Stack Engineering Individual Contributor",
+        "url": "https://jobs.fidelity.com/en/jobs/2137505/director-full-stack-engineering-individual-contributor/",
+        "firstSeen": "2026-11-28T21:52:24.359585",
+        "restrictions": []
+      },
+      "2132595": {
+        "id": "2132595",
+        "title": "Senior Executive Assistant",
+        "url": "https://jobs.fidelity.com/en/jobs/2132595/senior-executive-assistant/",
+        "firstSeen": "2026-11-28T21:52:24.361096",
+        "restrictions": []
+      },
+      "2138099": {
+        "id": "2138099",
+        "title": "Senior Manager Strategic Contracts",
+        "url": "https://jobs.fidelity.com/en/jobs/2138099/senior-manager-strategic-contracts/",
+        "firstSeen": "2026-11-28T21:52:24.362861",
+        "restrictions": []
+      },
+      "2137752": {
+        "id": "2137752",
+        "title": "Senior Pension Benefit Consultant",
+        "url": "https://jobs.fidelity.com/en/jobs/2137752/senior-pension-benefit-consultant/",
+        "firstSeen": "2026-11-28T21:52:24.364407",
+        "restrictions": []
+      },
+      "2138416": {
+        "id": "2138416",
+        "title": "Investment Consultant Peoria Az",
+        "url": "https://jobs.fidelity.com/en/jobs/2138416/investment-consultant-peoria-az/",
+        "firstSeen": "2026-11-28T21:52:24.365886",
+        "restrictions": []
+      },
+      "2138042": {
+        "id": "2138042",
+        "title": "Senior Analyst Equity Trading Operations",
+        "url": "https://jobs.fidelity.com/en/jobs/2138042/senior-analyst-equity-trading-operations/",
+        "firstSeen": "2026-11-28T21:52:28.650231",
+        "restrictions": []
+      },
+      "2137883": {
+        "id": "2137883",
+        "title": "Finops Senior Associate Outside Trustee",
+        "url": "https://jobs.fidelity.com/en/jobs/2137883/finops-senior-associate-outside-trustee/",
+        "firstSeen": "2026-11-28T21:52:28.651668",
+        "restrictions": []
+      },
+      "2125021": {
+        "id": "2125021",
+        "title": "Principal Quant Developer",
+        "url": "https://jobs.fidelity.com/en/jobs/2125021/principal-quant-developer/",
+        "firstSeen": "2026-11-28T21:52:28.654769",
+        "restrictions": []
+      },
+      "2138491": {
+        "id": "2138491",
+        "title": "Financial Services Representative Rancho Bernardo Ca",
+        "url": "https://jobs.fidelity.com/en/jobs/2138491/financial-services-representative-rancho-bernardo-ca/",
+        "firstSeen": "2026-11-28T21:52:28.656260",
+        "restrictions": []
+      },
+      "2138292": {
+        "id": "2138292",
+        "title": "Financial Consultant Tukwila Wa",
+        "url": "https://jobs.fidelity.com/en/jobs/2138292/financial-consultant-tukwila-wa/",
+        "firstSeen": "2026-11-28T21:52:28.657706",
+        "restrictions": []
+      },
+      "2138236": {
+        "id": "2138236",
+        "title": "Financial Representative Ann Arbor Mi",
+        "url": "https://jobs.fidelity.com/en/jobs/2138236/financial-representative-ann-arbor-mi/",
+        "firstSeen": "2026-11-28T21:52:28.659159",
+        "restrictions": []
+      },
+      "2136502": {
+        "id": "2136502",
+        "title": "Stock Plan International Trading",
+        "url": "https://jobs.fidelity.com/en/jobs/2136502/stock-plan-international-trading/",
+        "firstSeen": "2026-11-28T21:52:28.662164",
+        "restrictions": []
+      },
+      "2138023": {
+        "id": "2138023",
+        "title": "Director Retention Account Executive",
+        "url": "https://jobs.fidelity.com/en/jobs/2138023/director-retention-account-executive/",
+        "firstSeen": "2026-11-28T21:52:28.663605",
+        "restrictions": []
+      },
+      "2138305": {
+        "id": "2138305",
+        "title": "Principal Mobile Developer",
+        "url": "https://jobs.fidelity.com/en/jobs/2138305/principal-mobile-developer/",
+        "firstSeen": "2026-11-28T21:52:28.666628",
+        "restrictions": []
+      },
+      "2133050": {
+        "id": "2133050",
+        "title": "Senior Manager Product Governance",
+        "url": "https://jobs.fidelity.com/en/jobs/2133050/senior-manager-product-governance/",
+        "firstSeen": "2026-11-28T21:52:28.669431",
+        "restrictions": []
+      },
+      "2138371": {
+        "id": "2138371",
+        "title": "Director Business Performance",
+        "url": "https://jobs.fidelity.com/en/jobs/2138371/director-business-performance/",
+        "firstSeen": "2026-11-28T21:52:28.670882",
+        "restrictions": []
+      },
+      "2137556": {
+        "id": "2137556",
+        "title": "Senior Pension Administrator Early Career",
+        "url": "https://jobs.fidelity.com/en/jobs/2137556/senior-pension-administrator-early-career/",
+        "firstSeen": "2026-11-28T21:52:28.673889",
+        "restrictions": []
+      },
+      "2138381": {
+        "id": "2138381",
+        "title": "Financial Consultant Pasadena Ca",
+        "url": "https://jobs.fidelity.com/en/jobs/2138381/financial-consultant-pasadena-ca/",
+        "firstSeen": "2026-11-28T21:52:28.675327",
+        "restrictions": []
+      },
+      "2138386": {
+        "id": "2138386",
+        "title": "Planning Consultant Pasadena Ca",
+        "url": "https://jobs.fidelity.com/en/jobs/2138386/planning-consultant-pasadena-ca/",
+        "firstSeen": "2026-11-28T21:52:32.478187",
+        "restrictions": []
+      },
+      "2138306": {
+        "id": "2138306",
+        "title": "Senior Software Engineerdeveloper",
+        "url": "https://jobs.fidelity.com/en/jobs/2138306/senior-software-engineerdeveloper/",
+        "firstSeen": "2026-11-28T21:52:32.480178",
+        "restrictions": []
+      },
+      "2138307": {
+        "id": "2138307",
+        "title": "Principal Software Engineerdeveloper",
+        "url": "https://jobs.fidelity.com/en/jobs/2138307/principal-software-engineerdeveloper/",
+        "firstSeen": "2026-11-28T21:52:32.481765",
+        "restrictions": []
+      },
+      "2138375": {
+        "id": "2138375",
+        "title": "Director Data Analytics And Insights",
+        "url": "https://jobs.fidelity.com/en/jobs/2138375/director-data-analytics-and-insights/",
+        "firstSeen": "2026-11-28T21:52:32.483413",
+        "restrictions": []
+      },
+      "2138360": {
+        "id": "2138360",
+        "title": "Principal Aiml Engineer",
+        "url": "https://jobs.fidelity.com/en/jobs/2138360/principal-aiml-engineer/",
+        "firstSeen": "2026-11-28T21:52:32.484998",
+        "restrictions": []
+      },
+      "2138225": {
+        "id": "2138225",
+        "title": "Vp Head Of Emerging Product Sales Delivery",
+        "url": "https://jobs.fidelity.com/en/jobs/2138225/vp-head-of-emerging-product-sales-delivery/",
+        "firstSeen": "2026-11-28T21:52:32.486547",
+        "restrictions": []
+      },
+      "2138300": {
+        "id": "2138300",
+        "title": "Vice President Wealth Planner Plano Tx",
+        "url": "https://jobs.fidelity.com/en/jobs/2138300/vice-president-wealth-planner-plano-tx/",
+        "firstSeen": "2026-11-28T21:52:32.488050",
+        "restrictions": []
+      },
+      "2138377": {
+        "id": "2138377",
+        "title": "Senior Manager Targeted Digital Marketing",
+        "url": "https://jobs.fidelity.com/en/jobs/2138377/senior-manager-targeted-digital-marketing/",
+        "firstSeen": "2026-11-28T21:52:32.491248",
+        "restrictions": []
+      },
+      "2138285": {
+        "id": "2138285",
+        "title": "Director Quant Development",
+        "url": "https://jobs.fidelity.com/en/jobs/2138285/director-quant-development/",
+        "firstSeen": "2026-11-28T21:52:32.494163",
+        "restrictions": []
+      },
+      "2138269": {
+        "id": "2138269",
+        "title": "Senior Manager Data Analytics And Insights",
+        "url": "https://jobs.fidelity.com/en/jobs/2138269/senior-manager-data-analytics-and-insights/",
+        "firstSeen": "2026-11-28T21:52:32.495569",
+        "restrictions": []
+      },
+      "2138289": {
+        "id": "2138289",
+        "title": "Principal Data Engineer",
+        "url": "https://jobs.fidelity.com/en/jobs/2138289/principal-data-engineer/",
+        "firstSeen": "2026-11-28T21:52:32.496996",
+        "restrictions": []
+      },
+      "2138308": {
+        "id": "2138308",
+        "title": "Senior Software Engineerdeveloper",
+        "url": "https://jobs.fidelity.com/en/jobs/2138308/senior-software-engineerdeveloper/",
+        "firstSeen": "2026-11-28T21:52:32.498387",
+        "restrictions": []
+      },
+      "2138368": {
+        "id": "2138368",
+        "title": "Principal Software Engineerdeveloper",
+        "url": "https://jobs.fidelity.com/en/jobs/2138368/principal-software-engineerdeveloper/",
+        "firstSeen": "2026-11-28T21:52:32.499755",
+        "restrictions": []
+      },
+      "2138278": {
+        "id": "2138278",
+        "title": "Senior Software Engineerdeveloper",
+        "url": "https://jobs.fidelity.com/en/jobs/2138278/senior-software-engineerdeveloper/",
+        "firstSeen": "2026-11-28T21:52:32.501270",
+        "restrictions": []
+      },
+      "2137527": {
+        "id": "2137527",
+        "title": "Senior Performance Engineer",
+        "url": "https://jobs.fidelity.com/en/jobs/2137527/senior-performance-engineer/",
+        "firstSeen": "2026-11-28T21:52:32.502822",
+        "restrictions": []
+      },
+      "2138273": {
+        "id": "2138273",
+        "title": "Senior Software Engineerdeveloper",
+        "url": "https://jobs.fidelity.com/en/jobs/2138273/senior-software-engineerdeveloper/",
+        "firstSeen": "2026-11-28T21:52:32.504354",
+        "restrictions": []
+      },
+      "2138365": {
+        "id": "2138365",
+        "title": "Principal Software Engineerdeveloper",
+        "url": "https://jobs.fidelity.com/en/jobs/2138365/principal-software-engineerdeveloper/",
+        "firstSeen": "2026-11-28T21:52:32.505868",
+        "restrictions": []
+      },
+      "2138271": {
+        "id": "2138271",
+        "title": "Senior Manager Data Science",
+        "url": "https://jobs.fidelity.com/en/jobs/2138271/senior-manager-data-science/",
+        "firstSeen": "2026-11-28T21:52:36.332741",
+        "restrictions": []
+      },
+      "2137286": {
+        "id": "2137286",
+        "title": "Managing Director 401K Relationship Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2137286/managing-director-401k-relationship-manager/",
+        "firstSeen": "2026-11-28T21:52:36.343356",
+        "restrictions": []
+      },
+      "2137936": {
+        "id": "2137936",
+        "title": "Senior Database Administrator Cockroachdb",
+        "url": "https://jobs.fidelity.com/en/jobs/2137936/senior-database-administrator-cockroachdb/",
+        "firstSeen": "2026-11-28T21:52:36.344906",
+        "restrictions": []
+      },
+      "2137485": {
+        "id": "2137485",
+        "title": "Senior Business Analyst",
+        "url": "https://jobs.fidelity.com/en/jobs/2137485/senior-business-analyst/",
+        "firstSeen": "2026-11-28T21:52:36.346348",
+        "restrictions": []
+      },
+      "2138565": {
+        "id": "2138565",
+        "title": "Financial Services Representative San Antonio Tx",
+        "url": "https://jobs.fidelity.com/en/jobs/2138565/financial-services-representative-san-antonio-tx/",
+        "firstSeen": "2026-11-28T21:52:36.347804",
+        "restrictions": []
+      },
+      "2127978": {
+        "id": "2127978",
+        "title": "Manager Fund Of Funds Trading And Support",
+        "url": "https://jobs.fidelity.com/en/jobs/2127978/manager-fund-of-funds-trading-and-support/",
+        "firstSeen": "2026-11-28T21:52:36.349257",
+        "restrictions": []
+      },
+      "2137331": {
+        "id": "2137331",
+        "title": "Senior Aiml Engineer",
+        "url": "https://jobs.fidelity.com/en/jobs/2137331/senior-aiml-engineer/",
+        "firstSeen": "2026-11-28T21:52:36.350722",
+        "restrictions": []
+      },
+      "2137591": {
+        "id": "2137591",
+        "title": "Financial Representative Austin Tx Domain",
+        "url": "https://jobs.fidelity.com/en/jobs/2137591/financial-representative-austin-tx-domain/",
+        "firstSeen": "2026-11-28T21:52:40.218978",
+        "restrictions": []
+      },
+      "2136663": {
+        "id": "2136663",
+        "title": "Financial Analyst",
+        "url": "https://jobs.fidelity.com/en/jobs/2136663/financial-analyst/",
+        "firstSeen": "2026-11-28T21:52:40.222019",
+        "restrictions": []
+      },
+      "2133897": {
+        "id": "2133897",
+        "title": "Vice President Senior Relationship Manager Custody",
+        "url": "https://jobs.fidelity.com/en/jobs/2133897/vice-president-senior-relationship-manager-custody/",
+        "firstSeen": "2026-11-28T21:52:40.223505",
+        "restrictions": []
+      },
+      "2138561": {
+        "id": "2138561",
+        "title": "Financial Services Representative Gilbert Az",
+        "url": "https://jobs.fidelity.com/en/jobs/2138561/financial-services-representative-gilbert-az/",
+        "firstSeen": "2026-11-28T21:52:40.225029",
+        "restrictions": []
+      },
+      "2138237": {
+        "id": "2138237",
+        "title": "Planning Consultant Villanova Pa",
+        "url": "https://jobs.fidelity.com/en/jobs/2138237/planning-consultant-villanova-pa/",
+        "firstSeen": "2026-11-28T21:52:40.230686",
+        "restrictions": []
+      },
+      "2137987": {
+        "id": "2137987",
+        "title": "Corporate Governance Analyst",
+        "url": "https://jobs.fidelity.com/en/jobs/2137987/corporate-governance-analyst/",
+        "firstSeen": "2026-11-28T21:52:40.233492",
+        "restrictions": []
+      },
+      "2134205": {
+        "id": "2134205",
+        "title": "Financial Consultant Houston Tx Highland Village",
+        "url": "https://jobs.fidelity.com/en/jobs/2134205/financial-consultant-houston-tx-highland-village/",
+        "firstSeen": "2026-11-28T21:52:40.237709",
+        "restrictions": []
+      },
+      "2137937": {
+        "id": "2137937",
+        "title": "Principal Database Administrator Yugabyte",
+        "url": "https://jobs.fidelity.com/en/jobs/2137937/principal-database-administrator-yugabyte/",
+        "firstSeen": "2026-11-28T21:52:40.243917",
+        "restrictions": []
+      },
+      "2138501": {
+        "id": "2138501",
+        "title": "Financial Services Representative Glen Allen Va",
+        "url": "https://jobs.fidelity.com/en/jobs/2138501/financial-services-representative-glen-allen-va/",
+        "firstSeen": "2026-11-28T21:52:44.066213",
+        "restrictions": []
+      },
+      "2138586": {
+        "id": "2138586",
+        "title": "Financial Services Representative Houston Tx Memorial",
+        "url": "https://jobs.fidelity.com/en/jobs/2138586/financial-services-representative-houston-tx-memorial/",
+        "firstSeen": "2026-11-28T21:52:44.072105",
+        "restrictions": []
+      },
+      "2136163": {
+        "id": "2136163",
+        "title": "Senior Representative Alternative Investments",
+        "url": "https://jobs.fidelity.com/en/jobs/2136163/senior-representative-alternative-investments/",
+        "firstSeen": "2026-11-28T21:52:44.080843",
+        "restrictions": []
+      },
+      "2138118": {
+        "id": "2138118",
+        "title": "Relationship Manager Milwaukee Wi",
+        "url": "https://jobs.fidelity.com/en/jobs/2138118/relationship-manager-milwaukee-wi/",
+        "firstSeen": "2026-11-28T21:52:44.084075",
+        "restrictions": []
+      },
+      "2137984": {
+        "id": "2137984",
+        "title": "Client Team Manager Defined Benefit Core Market",
+        "url": "https://jobs.fidelity.com/en/jobs/2137984/client-team-manager-defined-benefit-core-market/",
+        "firstSeen": "2026-11-28T21:52:44.085509",
+        "restrictions": []
+      },
+      "2138521": {
+        "id": "2138521",
+        "title": "Financial Services Representative Millburn Nj",
+        "url": "https://jobs.fidelity.com/en/jobs/2138521/financial-services-representative-millburn-nj/",
+        "firstSeen": "2026-11-28T21:52:44.091490",
+        "restrictions": []
+      },
+      "2138141": {
+        "id": "2138141",
+        "title": "Branch Leader Ann Arbor Mi",
+        "url": "https://jobs.fidelity.com/en/jobs/2138141/branch-leader-ann-arbor-mi/",
+        "firstSeen": "2026-11-28T21:52:48.312857",
+        "restrictions": []
+      },
+      "2138014": {
+        "id": "2138014",
+        "title": "Senior Manager Brokerage Tax",
+        "url": "https://jobs.fidelity.com/en/jobs/2138014/senior-manager-brokerage-tax/",
+        "firstSeen": "2026-11-28T21:52:48.314416",
+        "restrictions": []
+      },
+      "2138127": {
+        "id": "2138127",
+        "title": "Financial Representative Exton Pa",
+        "url": "https://jobs.fidelity.com/en/jobs/2138127/financial-representative-exton-pa/",
+        "firstSeen": "2026-11-28T21:52:48.317464",
+        "restrictions": []
+      },
+      "2138122": {
+        "id": "2138122",
+        "title": "Wealth Management Senior Relationship Manager Chicago Il",
+        "url": "https://jobs.fidelity.com/en/jobs/2138122/wealth-management-senior-relationship-manager-chicago-il/",
+        "firstSeen": "2026-11-28T21:52:48.319000",
+        "restrictions": []
+      },
+      "2138523": {
+        "id": "2138523",
+        "title": "Financial Services Representative Bridgewater Nj",
+        "url": "https://jobs.fidelity.com/en/jobs/2138523/financial-services-representative-bridgewater-nj/",
+        "firstSeen": "2026-11-28T21:52:48.321978",
+        "restrictions": []
+      },
+      "2137477": {
+        "id": "2137477",
+        "title": "Stock Plan Services Reporting Analyst",
+        "url": "https://jobs.fidelity.com/en/jobs/2137477/stock-plan-services-reporting-analyst/",
+        "firstSeen": "2026-11-28T21:52:48.323693",
+        "restrictions": []
+      },
+      "2138101": {
+        "id": "2138101",
+        "title": "Quantitative Analyst Private Assets",
+        "url": "https://jobs.fidelity.com/en/jobs/2138101/quantitative-analyst-private-assets/",
+        "firstSeen": "2026-11-28T21:52:48.330948",
+        "restrictions": []
+      },
+      "2138166": {
+        "id": "2138166",
+        "title": "Planning Consultant Columbus Oh",
+        "url": "https://jobs.fidelity.com/en/jobs/2138166/planning-consultant-columbus-oh/",
+        "firstSeen": "2026-11-28T21:52:48.338323",
+        "restrictions": []
+      },
+      "2138497": {
+        "id": "2138497",
+        "title": "Financial Services Representative Midlothian Va",
+        "url": "https://jobs.fidelity.com/en/jobs/2138497/financial-services-representative-midlothian-va/",
+        "firstSeen": "2026-11-28T21:52:48.340472",
+        "restrictions": []
+      },
+      "2137589": {
+        "id": "2137589",
+        "title": "Senior It Data Analyst",
+        "url": "https://jobs.fidelity.com/en/jobs/2137589/senior-it-data-analyst/",
+        "firstSeen": "2026-11-28T21:52:48.341943",
+        "restrictions": []
+      },
+      "2138494": {
+        "id": "2138494",
+        "title": "Financial Services Representative Greenville Sc",
+        "url": "https://jobs.fidelity.com/en/jobs/2138494/financial-services-representative-greenville-sc/",
+        "firstSeen": "2026-11-28T21:52:52.145483",
+        "restrictions": []
+      },
+      "2137496": {
+        "id": "2137496",
+        "title": "Director Stable Value Operations",
+        "url": "https://jobs.fidelity.com/en/jobs/2137496/director-stable-value-operations/",
+        "firstSeen": "2026-11-28T21:52:52.148337",
+        "restrictions": []
+      },
+      "2138046": {
+        "id": "2138046",
+        "title": "Investment Consultant Atlanta Ga",
+        "url": "https://jobs.fidelity.com/en/jobs/2138046/investment-consultant-atlanta-ga/",
+        "firstSeen": "2026-11-28T21:52:52.150186",
+        "restrictions": []
+      },
+      "2138384": {
+        "id": "2138384",
+        "title": "Financial Services Representative North Lasalle Il",
+        "url": "https://jobs.fidelity.com/en/jobs/2138384/financial-services-representative-north-lasalle-il/",
+        "firstSeen": "2026-11-28T21:52:52.151616",
+        "restrictions": []
+      },
+      "2138379": {
+        "id": "2138379",
+        "title": "Financial Services Representative Atlanta Ga",
+        "url": "https://jobs.fidelity.com/en/jobs/2138379/financial-services-representative-atlanta-ga/",
+        "firstSeen": "2026-11-28T21:52:52.154819",
+        "restrictions": []
+      },
+      "2138458": {
+        "id": "2138458",
+        "title": "Financial Services Representative Boulder Co",
+        "url": "https://jobs.fidelity.com/en/jobs/2138458/financial-services-representative-boulder-co/",
+        "firstSeen": "2026-11-28T21:52:52.156539",
+        "restrictions": []
+      },
+      "2137648": {
+        "id": "2137648",
+        "title": "Cloud Engineer Atlas Platform",
+        "url": "https://jobs.fidelity.com/en/jobs/2137648/cloud-engineer-atlas-platform/",
+        "firstSeen": "2026-11-28T21:52:52.158001",
+        "restrictions": []
+      },
+      "2138378": {
+        "id": "2138378",
+        "title": "Financial Services Representative Gold Coast Il",
+        "url": "https://jobs.fidelity.com/en/jobs/2138378/financial-services-representative-gold-coast-il/",
+        "firstSeen": "2026-11-28T21:52:52.161308",
+        "restrictions": []
+      },
+      "2138415": {
+        "id": "2138415",
+        "title": "Communications Consultant",
+        "url": "https://jobs.fidelity.com/en/jobs/2138415/communications-consultant/",
+        "firstSeen": "2026-11-28T21:52:52.162719",
+        "restrictions": []
+      },
+      "2137950": {
+        "id": "2137950",
+        "title": "Planning Consultant Austin Tx Downtown",
+        "url": "https://jobs.fidelity.com/en/jobs/2137950/planning-consultant-austin-tx-downtown/",
+        "firstSeen": "2026-11-28T21:52:52.164182",
+        "restrictions": []
+      },
+      "2138144": {
+        "id": "2138144",
+        "title": "Investment Consultant Walnut Creek Ca",
+        "url": "https://jobs.fidelity.com/en/jobs/2138144/investment-consultant-walnut-creek-ca/",
+        "firstSeen": "2026-11-28T21:52:52.165579",
+        "restrictions": []
+      },
+      "2138374": {
+        "id": "2138374",
+        "title": "Financial Services Representative Dunwoody Ga",
+        "url": "https://jobs.fidelity.com/en/jobs/2138374/financial-services-representative-dunwoody-ga/",
+        "firstSeen": "2026-11-28T21:52:52.167012",
+        "restrictions": []
+      },
+      "2138422": {
+        "id": "2138422",
+        "title": "Vice President Executive Planning Consultant Southern Ca Co",
+        "url": "https://jobs.fidelity.com/en/jobs/2138422/vice-president-executive-planning-consultant-southern-ca-co/",
+        "firstSeen": "2026-11-28T21:52:52.168867",
+        "restrictions": []
+      },
+      "2137560": {
+        "id": "2137560",
+        "title": "Vice President Hr Strategic Programs",
+        "url": "https://jobs.fidelity.com/en/jobs/2137560/vice-president-hr-strategic-programs/",
+        "firstSeen": "2026-11-28T21:52:52.170371",
+        "restrictions": []
+      },
+      "2138206": {
+        "id": "2138206",
+        "title": "Financial Representative Reno Nv",
+        "url": "https://jobs.fidelity.com/en/jobs/2138206/financial-representative-reno-nv/",
+        "firstSeen": "2026-11-28T21:52:56.051254",
+        "restrictions": []
+      },
+      "2137189": {
+        "id": "2137189",
+        "title": "Senior Manager B2C Marketing",
+        "url": "https://jobs.fidelity.com/en/jobs/2137189/senior-manager-b2c-marketing/",
+        "firstSeen": "2026-11-28T21:52:56.052718",
+        "restrictions": []
+      },
+      "2137671": {
+        "id": "2137671",
+        "title": "Principal Database Administrator",
+        "url": "https://jobs.fidelity.com/en/jobs/2137671/principal-database-administrator/",
+        "firstSeen": "2026-11-28T21:52:56.054191",
+        "restrictions": []
+      },
+      "2137629": {
+        "id": "2137629",
+        "title": "Principal Cloud Engineer",
+        "url": "https://jobs.fidelity.com/en/jobs/2137629/principal-cloud-engineer/",
+        "firstSeen": "2026-11-28T21:52:56.055638",
+        "restrictions": []
+      },
+      "2135134": {
+        "id": "2135134",
+        "title": "Senior Software Quality Engineer Rest Assured Or Karate",
+        "url": "https://jobs.fidelity.com/en/jobs/2135134/senior-software-quality-engineer-rest-assured-or-karate/",
+        "firstSeen": "2026-11-28T21:52:56.061403",
+        "restrictions": []
+      },
+      "2137131": {
+        "id": "2137131",
+        "title": "Business Analyst",
+        "url": "https://jobs.fidelity.com/en/jobs/2137131/business-analyst/",
+        "firstSeen": "2026-11-28T21:52:56.077804",
+        "restrictions": []
+      },
+      "2137929": {
+        "id": "2137929",
+        "title": "Am Senior Executive Assistant",
+        "url": "https://jobs.fidelity.com/en/jobs/2137929/am-senior-executive-assistant/",
+        "firstSeen": "2026-11-28T21:53:00.068977",
+        "restrictions": []
+      },
+      "2137387": {
+        "id": "2137387",
+        "title": "Director Data Architecture Reporting Analytics",
+        "url": "https://jobs.fidelity.com/en/jobs/2137387/director-data-architecture-reporting-analytics/",
+        "firstSeen": "2026-11-28T21:53:00.079061",
+        "restrictions": []
+      },
+      "2137606": {
+        "id": "2137606",
+        "title": "Senior Manager Global Financial Controls Coe",
+        "url": "https://jobs.fidelity.com/en/jobs/2137606/senior-manager-global-financial-controls-coe/",
+        "firstSeen": "2026-11-28T21:53:00.080604",
+        "restrictions": []
+      },
+      "2138356": {
+        "id": "2138356",
+        "title": "Financial Services Representative South Hills Pa",
+        "url": "https://jobs.fidelity.com/en/jobs/2138356/financial-services-representative-south-hills-pa/",
+        "firstSeen": "2026-11-28T21:53:00.083388",
+        "restrictions": []
+      },
+      "2138351": {
+        "id": "2138351",
+        "title": "Financial Services Representative Dayton Oh",
+        "url": "https://jobs.fidelity.com/en/jobs/2138351/financial-services-representative-dayton-oh/",
+        "firstSeen": "2026-11-28T21:53:03.917404",
+        "restrictions": []
+      },
+      "2138040": {
+        "id": "2138040",
+        "title": "Audit Senior Analyst",
+        "url": "https://jobs.fidelity.com/en/jobs/2138040/audit-senior-analyst/",
+        "firstSeen": "2026-11-28T21:53:08.167646",
+        "restrictions": []
+      },
+      "2138326": {
+        "id": "2138326",
+        "title": "Financial Services Representative Grand Rapids Mi",
+        "url": "https://jobs.fidelity.com/en/jobs/2138326/financial-services-representative-grand-rapids-mi/",
+        "firstSeen": "2026-11-28T21:53:08.196855",
+        "restrictions": []
+      },
+      "2135382": {
+        "id": "2135382",
+        "title": "Analyst Global Corporate Actions",
+        "url": "https://jobs.fidelity.com/en/jobs/2135382/analyst-global-corporate-actions/",
+        "firstSeen": "2026-11-28T21:53:08.198264",
+        "restrictions": []
+      },
+      "2138327": {
+        "id": "2138327",
+        "title": "Financial Services Representative Farmington Hills Mi",
+        "url": "https://jobs.fidelity.com/en/jobs/2138327/financial-services-representative-farmington-hills-mi/",
+        "firstSeen": "2026-11-28T21:53:08.201174",
+        "restrictions": []
+      },
+      "2137299": {
+        "id": "2137299",
+        "title": "Director Financial Reporting Team Leader Stock Plan Services",
+        "url": "https://jobs.fidelity.com/en/jobs/2137299/director-financial-reporting-team-leader-stock-plan-services/",
+        "firstSeen": "2026-11-28T21:53:08.208444",
+        "restrictions": []
+      },
+      "2135893": {
+        "id": "2135893",
+        "title": "Director Nfs Brokerage Tsy Operations Bank Cash Admin",
+        "url": "https://jobs.fidelity.com/en/jobs/2135893/director-nfs-brokerage-tsy-operations-bank-cash-admin/",
+        "firstSeen": "2026-11-28T21:53:12.076205",
+        "restrictions": []
+      },
+      "2137927": {
+        "id": "2137927",
+        "title": "Investment Consultant Villanova Pa",
+        "url": "https://jobs.fidelity.com/en/jobs/2137927/investment-consultant-villanova-pa/",
+        "firstSeen": "2026-11-28T21:53:12.081866",
+        "restrictions": []
+      },
+      "2138013": {
+        "id": "2138013",
+        "title": "Fixed Income Quantitative Analyst",
+        "url": "https://jobs.fidelity.com/en/jobs/2138013/fixed-income-quantitative-analyst/",
+        "firstSeen": "2026-11-28T21:53:12.089120",
+        "restrictions": []
+      },
+      "2137551": {
+        "id": "2137551",
+        "title": "Senior Mainframe Application Support Engineer Coboljcldb2",
+        "url": "https://jobs.fidelity.com/en/jobs/2137551/senior-mainframe-application-support-engineer-coboljcldb2/",
+        "firstSeen": "2026-11-28T21:53:12.093714",
+        "restrictions": []
+      },
+      "2137549": {
+        "id": "2137549",
+        "title": "Sr Data Engineer Python Sas Sql",
+        "url": "https://jobs.fidelity.com/en/jobs/2137549/sr-data-engineer-python-sas-sql/",
+        "firstSeen": "2026-11-28T21:53:12.095234",
+        "restrictions": []
+      },
+      "2138012": {
+        "id": "2138012",
+        "title": "Senior Fixed Income Quantitative Analyst Risk Models Market Research",
+        "url": "https://jobs.fidelity.com/en/jobs/2138012/senior-fixed-income-quantitative-analyst-risk-models-market-research/",
+        "firstSeen": "2026-11-28T21:53:15.892101",
+        "restrictions": []
+      },
+      "2137277": {
+        "id": "2137277",
+        "title": "Investment Management Consultant Ii Westlake Tx",
+        "url": "https://jobs.fidelity.com/en/jobs/2137277/investment-management-consultant-ii-westlake-tx/",
+        "firstSeen": "2026-11-28T21:53:15.893468",
+        "restrictions": []
+      },
+      "2131030": {
+        "id": "2131030",
+        "title": "Vice President Wealth Planner Scottsdale",
+        "url": "https://jobs.fidelity.com/en/jobs/2131030/vice-president-wealth-planner-scottsdale/",
+        "firstSeen": "2026-11-28T21:53:15.894845",
+        "restrictions": []
+      },
+      "2137610": {
+        "id": "2137610",
+        "title": "Technical Lead Data Science",
+        "url": "https://jobs.fidelity.com/en/jobs/2137610/technical-lead-data-science/",
+        "firstSeen": "2026-11-28T21:53:15.896265",
+        "restrictions": []
+      },
+      "2136101": {
+        "id": "2136101",
+        "title": "Manager Shareholder Reporting",
+        "url": "https://jobs.fidelity.com/en/jobs/2136101/manager-shareholder-reporting/",
+        "firstSeen": "2026-11-28T21:53:15.898053",
+        "restrictions": []
+      },
+      "2137889": {
+        "id": "2137889",
+        "title": "Senior Tax Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2137889/senior-tax-manager/",
+        "firstSeen": "2026-11-28T21:53:15.899406",
+        "restrictions": []
+      },
+      "2137679": {
+        "id": "2137679",
+        "title": "Investment Consultant Lincoln Center Ny",
+        "url": "https://jobs.fidelity.com/en/jobs/2137679/investment-consultant-lincoln-center-ny/",
+        "firstSeen": "2026-11-28T21:53:15.900739",
+        "restrictions": []
+      },
+      "2138203": {
+        "id": "2138203",
+        "title": "Client Support Specialist Merrimack",
+        "url": "https://jobs.fidelity.com/en/jobs/2138203/client-support-specialist-merrimack/",
+        "firstSeen": "2026-11-28T21:53:19.723698",
+        "restrictions": []
+      },
+      "2137330": {
+        "id": "2137330",
+        "title": "Senior Systems Services And Support Analyst Itsm Change Management",
+        "url": "https://jobs.fidelity.com/en/jobs/2137330/senior-systems-services-and-support-analyst-itsm-change-management/",
+        "firstSeen": "2026-11-28T21:53:19.729362",
         "restrictions": []
       }
     },
@@ -303338,6 +304451,13 @@
         "url": "https://morganstanley.eightfold.ai/careers/job/549801185586?source=mscom",
         "firstSeen": "2026-11-27T00:01:07.499215",
         "restrictions": []
+      },
+      "549801532729": {
+        "id": "549801532729",
+        "title": "Fiduciary Consulting Group - Institutional Retirement Consultant - Executive Director",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801532729?source=mscom",
+        "firstSeen": "2026-11-28T22:09:59.948880",
+        "restrictions": []
       }
     },
     "choa": {
@@ -375626,6 +376746,13 @@
         "url": "https://sb-careers-rivian.icims.com/jobs/38131/login",
         "firstSeen": "2026-11-27T00:04:53.807754",
         "restrictions": []
+      },
+      "38165": {
+        "id": "38165",
+        "title": "Field Service Parts Advisor IV",
+        "url": "https://us-careers-rivian.icims.com/jobs/38165/login",
+        "firstSeen": "2026-11-28T22:13:35.945493",
+        "restrictions": []
       }
     },
     "dyna": {
@@ -443600,6 +444727,13 @@
         "url": "https://jobs.apple.com/en-us/details/200694027-0836/program-manager-aiml-data-operations?team=SFTWR",
         "firstSeen": "2026-11-27T23:46:11.249004",
         "restrictions": []
+      },
+      "200696392-0157": {
+        "id": "200696392-0157",
+        "title": "Sr. Director Retail Development and Facilities",
+        "url": "https://jobs.apple.com/en-us/details/200696392-0157/sr-director-retail-development-and-facilities?team=CORSV",
+        "firstSeen": "2026-11-28T22:13:47.049843",
+        "restrictions": []
       }
     },
     "rhoda": {},
@@ -443627,5 +444761,5 @@
       }
     }
   },
-  "lastUpdated": "2026-11-27T23:47:01.353227"
+  "lastUpdated": "2026-11-28T22:14:37.779562"
 }
