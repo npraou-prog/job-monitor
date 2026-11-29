@@ -107020,6 +107020,34 @@
         "url": "https://careers.cisco.com/global/en/job/2030532/Information-Security-Engineer",
         "firstSeen": "2026-11-28T21:51:10.548686",
         "restrictions": []
+      },
+      "2030346": {
+        "id": "2030346",
+        "title": "Account Executive - Portfolio",
+        "url": "https://careers.cisco.com/global/en/job/2030346/Account-Executive-Portfolio",
+        "firstSeen": "2026-11-29T21:50:41.339170",
+        "restrictions": []
+      },
+      "2031813": {
+        "id": "2031813",
+        "title": "Software Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2031813/Software-Engineer",
+        "firstSeen": "2026-11-29T21:50:47.568108",
+        "restrictions": []
+      },
+      "2031224": {
+        "id": "2031224",
+        "title": "Leader, Software Engineering",
+        "url": "https://careers.cisco.com/global/en/job/2031224/Leader-Software-Engineering",
+        "firstSeen": "2026-11-29T21:50:47.575941",
+        "restrictions": []
+      },
+      "2031220": {
+        "id": "2031220",
+        "title": "Leader, Software Engineering",
+        "url": "https://careers.cisco.com/global/en/job/2031220/Leader-Software-Engineering",
+        "firstSeen": "2026-11-29T21:50:47.583570",
+        "restrictions": []
       }
     },
     "visa": {
@@ -177513,6 +177541,34 @@
         "title": "Client Solution Manager, Retail & Ecomm",
         "url": "https://www.metacareers.com/profile/job_details/1602040234657769",
         "firstSeen": "2026-11-27T23:30:56.908903",
+        "restrictions": []
+      },
+      "1039744925604442": {
+        "id": "1039744925604442",
+        "title": "Production Network Engineer, Physical Network",
+        "url": "https://www.metacareers.com/profile/job_details/1039744925604442",
+        "firstSeen": "2026-11-29T22:33:56.427633",
+        "restrictions": []
+      },
+      "2188713048675088": {
+        "id": "2188713048675088",
+        "title": "Software Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/2188713048675088",
+        "firstSeen": "2026-11-29T22:33:56.436094",
+        "restrictions": []
+      },
+      "1773516363840036": {
+        "id": "1773516363840036",
+        "title": "Corporate Development Associate",
+        "url": "https://www.metacareers.com/profile/job_details/1773516363840036",
+        "firstSeen": "2026-11-29T22:33:56.440029",
+        "restrictions": []
+      },
+      "1050587157626836": {
+        "id": "1050587157626836",
+        "title": "Member of Product Staff",
+        "url": "https://www.metacareers.com/profile/job_details/1050587157626836",
+        "firstSeen": "2026-11-29T22:33:56.446139",
         "restrictions": []
       }
     },
@@ -372963,6 +373019,13 @@
         "url": "https://search.jobs.barclays/job/knutsford/release-train-engineer/13015/103869023232",
         "firstSeen": "2026-11-27T23:45:56.849100",
         "restrictions": []
+      },
+      "103945370496": {
+        "id": "103945370496",
+        "title": "Software Engineer - AI",
+        "url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/103945370496",
+        "firstSeen": "2026-11-29T22:48:48.074652",
+        "restrictions": []
       }
     },
     "amadeus": {},
@@ -444761,5 +444824,5 @@
       }
     }
   },
-  "lastUpdated": "2026-11-28T22:14:37.779562"
+  "lastUpdated": "2026-11-29T22:49:51.655830"
 }
