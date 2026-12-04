@@ -1,51 +1,58 @@
-# Job Scan Summary - 2026-12-03
+# Job Scan Summary - 2026-12-04
 
-**New jobs today:** 384
-**Relevant new jobs:** 33
+**New jobs today:** 363
+**Relevant new jobs:** 39
 
-🎯 **Deloitte** - 6 relevant new jobs:
-  • [Palantir Developer/Data Analyst](https://apply.deloitte.com/en_US/careers/JobDetail/Palantir-Developer-Data-Analyst/377218)
-  • [Nuclear Sustainment Program Analyst (Junior)](https://apply.deloitte.com/en_US/careers/JobDetail/Nuclear-Sustainment-Program-Analyst-Junior/377176)
-  • [Nuclear Sustainment Program Analyst (Mid)](https://apply.deloitte.com/en_US/careers/JobDetail/Nuclear-Sustainment-Program-Analyst-Mid/377143)
-  • [Lead AI Engineer / Data Science Manager](https://apply.deloitte.com/en_US/careers/JobDetail/Lead-AI-Engineer-Data-Science-Manager/377139)
-  • [Senior AI Engineer / Lead Data Scientist](https://apply.deloitte.com/en_US/careers/JobDetail/Senior-AI-Engineer-Lead-Data-Scientist/377136)
+🎯 **Deloitte** - 10 relevant new jobs:
+  • [Analytics and Insights Engineer II, Data and Business Analyst](https://apply.deloitte.com/en_US/careers/JobDetail/Analytics-and-Insights-Engineer-II-Data-and-Business-Analyst/377414)
+  • [Logistics Analyst](https://apply.deloitte.com/en_US/careers/JobDetail/Logistics-Analyst/377381)
+  • [Supply Chain Optimization Data Scientist Manager](https://apply.deloitte.com/en_US/careers/JobDetail/Supply-Chain-Optimization-Data-Scientist-Manager/377312)
+  • [Budget Analyst-Defense Travel System - Secret clearance](https://apply.deloitte.com/en_US/careers/JobDetail/Budget-Analyst-Defense-Travel-System-Secret-clearance/377301)
+  • [Senior Data Scientist Engineer – SFL Scientific](https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Data-Scientist-Engineer-SFL-Scientific/377298)
 
-🎯 **Cisco** - 1 relevant new jobs:
-  • [Sr. Security Compliance Analyst NC, Remote](https://careers.cisco.com/global/en/job/2030871/Sr-Security-Compliance-Analyst-NC-Remote)
+🎯 **Cisco** - 3 relevant new jobs:
+  • [Financial Analyst (Intern)- United States Finance/SF ETR](https://careers.cisco.com/global/en/job/2033077/Financial-Analyst-Intern-United-States-Finance-SF-ETR)
+  • [Incident Response Analyst](https://careers.cisco.com/global/en/job/2031750/Incident-Response-Analyst)
+  • [Financial Analyst (Intern)- United States Finance/BEF ETR](https://careers.cisco.com/global/en/job/2033078/Financial-Analyst-Intern-United-States-Finance-BEF-ETR)
 
-🎯 **Meta** - 2 relevant new jobs:
-  • [Machine Learning Engineer, Central Integrity](https://www.metacareers.com/profile/job_details/1121116250792996)
-  • [Security Analyst Investigator](https://www.metacareers.com/profile/job_details/1639100067421905)
+🎯 **Fidelity** - 1 relevant new jobs:
+  • [Analyst Alternative Accounting](https://jobs.fidelity.com/en/jobs/2137903/analyst-alternative-accounting/)
 
-🎯 **Elevancehealth** - 3 relevant new jobs:
-  • [Business Analyst III](https://careers.elevancehealth.com/business-analyst-iii/job/A9E3B001FB30966472490FA00AA4AFD5)
-  • [Business Information Analyst Senior](https://careers.elevancehealth.com/business-information-analyst-senior/job/9C593EAB3F61FA00F5BA1DC7C29BACBC)
-  • [WFM Analyst II/Scheduler](https://careers.elevancehealth.com/wfm-analyst-ii-scheduler/job/8604DFE165405052B64555B7EA40B209)
+🎯 **Chewy** - 1 relevant new jobs:
+  • [Senior Financial Analyst](https://careers.chewy.com/us/en/job/R31672/Senior-Financial-Analyst)
+
+🎯 **Meta** - 3 relevant new jobs:
+  • [Research Scientist - FAIR](https://www.metacareers.com/profile/job_details/29231985269791524)
+  • [Research Scientist - FAIR](https://www.metacareers.com/profile/job_details/1541306731151489)
+  • [AI Research Scientist, Robotics](https://www.metacareers.com/profile/job_details/1584046418118241)
+
+🎯 **Elevancehealth** - 2 relevant new jobs:
+  • [Actuarial Analyst I](https://careers.elevancehealth.com/actuarial-analyst-i/job/890D24D6F15719B1EE993FCC529AD89B)
+  • [PBM Pricing Strategy Analyst Manager](https://careers.elevancehealth.com/pbm-pricing-strategy-analyst-manager/job/744AD1DA6354C66B57317E1D119B0494)
 
 🎯 **Gm** - 1 relevant new jobs:
-  • [Senior Analyst – US Entry](https://search-careers.gm.com/en/jobs/jr-202624629/senior-analyst-us-entry/)
+  • [Senior Finance Analyst - Logistics & Supply Chain](https://search-careers.gm.com/en/jobs/jr-202624424/senior-finance-analyst-logistics-supply-chain/)
 
-🎯 **Morganstanley** - 1 relevant new jobs:
-  • [Client Relationship Analyst](https://morganstanley.eightfold.ai/careers/job/549801687162?source=mscom)
+🎯 **Intel** - 1 relevant new jobs:
+  • [Financial Reporting Analyst (Accounts Receivable)](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Folsom/Financial-Reporting-Analyst--Accounts-Receivable-_JR0289380)
 
-🎯 **Commerce** - 1 relevant new jobs:
-  • [Senior Privacy Analyst](https://bigcommerce.wd12.myworkdayjobs.com/en-US/Commerce/job/United-States---Remote/Senior-Privacy-Analyst_JR102909)
+🎯 **Morganstanley** - 2 relevant new jobs:
+  • [Client Relationship Analyst](https://morganstanley.eightfold.ai/careers/job/549801711097?source=mscom)
+  • [Private Wealth Management Analyst](https://morganstanley.eightfold.ai/careers/job/549801711647?source=mscom)
 
-🎯 **Toyota** - 7 relevant new jobs:
-  • [Global Reporting Senior Analyst](https://toyota.wd503.myworkdayjobs.com/en-US/TMNA/job/Plano-Texas/Global-Reporting-Senior-Analyst_10340043)
-  • [Compliance Senior Analyst](https://toyota.wd503.myworkdayjobs.com/en-US/TMNA/job/Plano-Texas/Compliance-Senior-Analyst_10338806)
-  • [Analyst II - Purchasing Supplier Development](https://toyota.wd503.myworkdayjobs.com/en-US/TMNA/job/Saline-Michigan/Analyst-II---Purchasing-Supplier-Development_10341155)
-  • [Security Operations Center (SOC) Analyst, Senior - L2](https://toyota.wd503.myworkdayjobs.com/en-US/TMNA/job/Plano-North/Security-Operations-Center--SOC--Analyst--Senior---L2_10339169)
-  • [Identity & Access Management (IAM) Governance Analyst, Senior](https://toyota.wd503.myworkdayjobs.com/en-US/TMNA/job/Plano-Texas/Identity---Access-Management--IAM--Governance-Analyst--Senior_10338747)
+🎯 **Delta** - 1 relevant new jobs:
+  • [Product Analyst - Crew Servicing Platform](https://delta.avature.net/en_US/careers/JobDetail/Product-Analyst-Crew-Servicing-Platform/34461?jobId=34461)
 
-🎯 **Barclays** - 3 relevant new jobs:
-  • [KYC Senior Analyst](https://search.jobs.barclays/job/pune/kyc-senior-analyst/13015/104132089200)
-  • [Remediation KYC Analyst](https://search.jobs.barclays/job/gurugram/remediation-kyc-analyst/13015/104132082032)
-  • [Quantitative Analytics Liquid Financing Analyst](https://search.jobs.barclays/job/london/quantitative-analytics-liquid-financing-analyst/13015/104132080304)
+🎯 **Toyota** - 2 relevant new jobs:
+  • [Senior Analyst - Vehicle Planner](https://toyota.wd503.myworkdayjobs.com/en-US/TMNA/job/Plano-Texas/Senior-Analyst---Vehicle-Planner_10341512-1)
+  • [AML Operations Senior Analyst](https://toyota.wd503.myworkdayjobs.com/en-US/TMNA/job/Plano-Texas/AML-Operations-Senior-Analyst_10341609)
 
-🎯 **Apple** - 8 relevant new jobs:
-  • [Machine Learning Engineer, NLP, Personal Intelligence & Experiences (PIEx)](https://jobs.apple.com/en-us/details/200697510-0836/machine-learning-engineer-nlp-personal-intelligence-experiences-piex?team=MLAI)
-  • [Machine Learning Video Engineer](https://jobs.apple.com/en-us/details/200697321-0836/machine-learning-video-engineer?team=HRDWR)
-  • [ML Engineer - Creator Studio](https://jobs.apple.com/en-us/details/200697458-1435/ml-engineer-creator-studio?team=MLAI)
-  • [ML Engineer - Creator Studio](https://jobs.apple.com/en-us/details/200697458-0836/ml-engineer-creator-studio?team=MLAI)
-  • [ML Engineer - Creator Studio](https://jobs.apple.com/en-us/details/200697458-2926/ml-engineer-creator-studio?team=MLAI)
+🎯 **Barclays** - 1 relevant new jobs:
+  • [FX Markets Quantitative Analyst - AVP](https://search.jobs.barclays/job/london/fx-markets-quantitative-analyst-avp/13015/104178995696)
+
+🎯 **Apple** - 11 relevant new jobs:
+  • [Senior Staff Machine Learning Engineer - Marketplace Optimization, Apple Ads](https://jobs.apple.com/en-us/details/200697981-0836/senior-staff-machine-learning-engineer-marketplace-optimization-apple-ads?team=MLAI)
+  • [Senior Security Analyst - Apple Services Engineering](https://jobs.apple.com/en-us/details/200697993-0836/senior-security-analyst-apple-services-engineering?team=SFTWR)
+  • [Machine Learning and Computer Vision Engineer](https://jobs.apple.com/en-us/details/200697592-0836/machine-learning-and-computer-vision-engineer?team=SFTWR)
+  • [Embedded Machine Learning Engineer, Wireless Technologies & Ecosystems](https://jobs.apple.com/en-us/details/200626983-3337/embedded-machine-learning-engineer-wireless-technologies-ecosystems?team=SFTWR)
+  • [Senior Machine Learning Engineer, Wallet Intelligence and Machine Learning](https://jobs.apple.com/en-us/details/200697978-0157/senior-machine-learning-engineer-wallet-intelligence-and-machine-learning?team=MLAI)
