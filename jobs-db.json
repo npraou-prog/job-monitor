@@ -51054,6 +51054,29 @@
         "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Innovation-Delivery-Transformation-Products-Outbound-Product-Management-Lead-Products-Platforms/376052",
         "firstSeen": "2026-12-04T21:51:31.976360",
         "restrictions": []
+      },
+      "377441": {
+        "id": "377441",
+        "title": "Project - Consultant, AI Tool Adoption Strategy, Growth, and Transformation",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Consultant-AI-Tool-Adoption-Strategy-Growth-and-Transformation/377441",
+        "firstSeen": "2026-12-05T21:45:20.757476",
+        "restrictions": []
+      },
+      "377436": {
+        "id": "377436",
+        "title": "Senior Staff for Special Programs Budget Support - TS/SCI Required",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Staff-for-Special-Programs-Budget-Support-TS-SCI-Required/377436",
+        "firstSeen": "2026-12-05T21:45:20.757496",
+        "restrictions": [
+          "clearance"
+        ]
+      },
+      "377420": {
+        "id": "377420",
+        "title": "Deputy Program Manager (DPM) TS SCI & CPA Required",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Deputy-Program-Manager-DPM-TS-SCI-CPA-Required/377420",
+        "firstSeen": "2026-12-05T21:45:20.757518",
+        "restrictions": []
       }
     },
     "cisco": {
@@ -109936,6 +109959,125 @@
         "url": "https://careers.cisco.com/global/en/job/2032764/Software-Team-Lead-System-QA",
         "firstSeen": "2026-12-04T22:06:43.841576",
         "restrictions": []
+      },
+      "2032294": {
+        "id": "2032294",
+        "title": "Leader, Solutions Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2032294/Leader-Solutions-Engineer",
+        "firstSeen": "2026-12-05T21:47:32.793287",
+        "restrictions": []
+      },
+      "2033734": {
+        "id": "2033734",
+        "title": "ASIC Design Verification Engineer I (Full Time) - United States",
+        "url": "https://careers.cisco.com/global/en/job/2033734/ASIC-Design-Verification-Engineer-I-Full-Time-United-States",
+        "firstSeen": "2026-12-05T21:47:49.007370",
+        "restrictions": []
+      },
+      "2029790": {
+        "id": "2029790",
+        "title": "Lead Technical Writer - Isovalent",
+        "url": "https://careers.cisco.com/global/en/job/2029790/Lead-Technical-Writer-Isovalent",
+        "firstSeen": "2026-12-05T21:47:54.884846",
+        "restrictions": []
+      },
+      "2032672": {
+        "id": "2032672",
+        "title": "Senior Manager, Pricing Strategy and Monetization",
+        "url": "https://careers.cisco.com/global/en/job/2032672/Senior-Manager-Pricing-Strategy-and-Monetization",
+        "firstSeen": "2026-12-05T21:47:54.889015",
+        "restrictions": []
+      },
+      "2032876": {
+        "id": "2032876",
+        "title": "Staff Site Reliability Engineer (Remote)",
+        "url": "https://careers.cisco.com/global/en/job/2032876/Staff-Site-Reliability-Engineer-Remote",
+        "firstSeen": "2026-12-05T21:48:05.319050",
+        "restrictions": []
+      },
+      "2033736": {
+        "id": "2033736",
+        "title": "Technical Marketing Engineer II (Full Time) - United States",
+        "url": "https://careers.cisco.com/global/en/job/2033736/Technical-Marketing-Engineer-II-Full-Time-United-States",
+        "firstSeen": "2026-12-05T21:49:43.430282",
+        "restrictions": []
+      },
+      "2031866": {
+        "id": "2031866",
+        "title": "Engineering Technical Leader",
+        "url": "https://careers.cisco.com/global/en/job/2031866/Engineering-Technical-Leader",
+        "firstSeen": "2026-12-05T21:49:43.434286",
+        "restrictions": []
+      },
+      "2032802": {
+        "id": "2032802",
+        "title": "Lead Backend Engineer, AI Defense (Hybrid)",
+        "url": "https://careers.cisco.com/global/en/job/2032802/Lead-Backend-Engineer-AI-Defense-Hybrid",
+        "firstSeen": "2026-12-05T21:50:12.898469",
+        "restrictions": []
+      },
+      "2032568": {
+        "id": "2032568",
+        "title": "Corporate Counsel: Infrastructure Product legal",
+        "url": "https://careers.cisco.com/global/en/job/2032568/Corporate-Counsel-Infrastructure-Product-legal",
+        "firstSeen": "2026-12-05T21:51:00.849112",
+        "restrictions": []
+      },
+      "2032244": {
+        "id": "2032244",
+        "title": "Regional Sales Manager - US Commercial - Tennessee",
+        "url": "https://careers.cisco.com/global/en/job/2032244/Regional-Sales-Manager-US-Commercial-Tennessee",
+        "firstSeen": "2026-12-05T21:51:16.993974",
+        "restrictions": []
+      },
+      "2031553": {
+        "id": "2031553",
+        "title": "Inside Account Executive - Architecture",
+        "url": "https://careers.cisco.com/global/en/job/2031553/Inside-Account-Executive-Architecture",
+        "firstSeen": "2026-12-05T21:51:17.020946",
+        "restrictions": []
+      },
+      "2031785": {
+        "id": "2031785",
+        "title": "Senior Software Engineer, Agentic Platform Interfaces \u2013 ThousandEyes (Remote)",
+        "url": "https://careers.cisco.com/global/en/job/2031785/Senior-Software-Engineer-Agentic-Platform-Interfaces-ThousandEyes-Remote",
+        "firstSeen": "2026-12-05T21:51:27.705051",
+        "restrictions": []
+      },
+      "2032662": {
+        "id": "2032662",
+        "title": "Information Security Engineer \u2013 Atlassian Cloud",
+        "url": "https://careers.cisco.com/global/en/job/2032662/Information-Security-Engineer-Atlassian-Cloud",
+        "firstSeen": "2026-12-05T21:51:33.452571",
+        "restrictions": []
+      },
+      "2030660": {
+        "id": "2030660",
+        "title": "Customer Program Manager",
+        "url": "https://careers.cisco.com/global/en/job/2030660/Customer-Program-Manager",
+        "firstSeen": "2026-12-05T21:51:54.439420",
+        "restrictions": []
+      },
+      "2030904": {
+        "id": "2030904",
+        "title": "Customer Project Manager",
+        "url": "https://careers.cisco.com/global/en/job/2030904/Customer-Project-Manager",
+        "firstSeen": "2026-12-05T21:51:54.442648",
+        "restrictions": []
+      },
+      "2030102": {
+        "id": "2030102",
+        "title": "Account Executive - Portfolio",
+        "url": "https://careers.cisco.com/global/en/job/2030102/Account-Executive-Portfolio",
+        "firstSeen": "2026-12-05T22:00:28.734666",
+        "restrictions": []
+      },
+      "2026396": {
+        "id": "2026396",
+        "title": "Software Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2026396/Software-Engineer",
+        "firstSeen": "2026-12-05T22:00:28.738046",
+        "restrictions": []
       }
     },
     "visa": {
@@ -145731,6 +145873,377 @@
         "url": "https://jobs.fidelity.com/en/jobs/2137868/senior-manager-alternative-accounting/",
         "firstSeen": "2026-12-04T22:09:53.488762",
         "restrictions": []
+      },
+      "2138602": {
+        "id": "2138602",
+        "title": "Financial Operations Bank Services Associate",
+        "url": "https://jobs.fidelity.com/en/jobs/2138602/financial-operations-bank-services-associate/",
+        "firstSeen": "2026-12-05T22:01:48.677161",
+        "restrictions": []
+      },
+      "2138145": {
+        "id": "2138145",
+        "title": "Director Meetings Events",
+        "url": "https://jobs.fidelity.com/en/jobs/2138145/director-meetings-events/",
+        "firstSeen": "2026-12-05T22:01:48.678339",
+        "restrictions": []
+      },
+      "2137949": {
+        "id": "2137949",
+        "title": "Business Support Program Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2137949/business-support-program-manager/",
+        "firstSeen": "2026-12-05T22:01:48.679511",
+        "restrictions": []
+      },
+      "2138508": {
+        "id": "2138508",
+        "title": "Financial Consultant Southlake Tx",
+        "url": "https://jobs.fidelity.com/en/jobs/2138508/financial-consultant-southlake-tx/",
+        "firstSeen": "2026-12-05T22:01:48.680720",
+        "restrictions": []
+      },
+      "2137948": {
+        "id": "2137948",
+        "title": "Data Analysis Program Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2137948/data-analysis-program-manager/",
+        "firstSeen": "2026-12-05T22:01:48.681800",
+        "restrictions": []
+      },
+      "2137997": {
+        "id": "2137997",
+        "title": "Business Analyst Ffio Portfolio Strategy Planning",
+        "url": "https://jobs.fidelity.com/en/jobs/2137997/business-analyst-ffio-portfolio-strategy-planning/",
+        "firstSeen": "2026-12-05T22:01:48.685144",
+        "restrictions": []
+      },
+      "2139267": {
+        "id": "2139267",
+        "title": "Financial Consultant Bethesda Md",
+        "url": "https://jobs.fidelity.com/en/jobs/2139267/financial-consultant-bethesda-md/",
+        "firstSeen": "2026-12-05T22:01:48.686380",
+        "restrictions": []
+      },
+      "2135331": {
+        "id": "2135331",
+        "title": "Data Analysis Consultant Business Infrastructure Management",
+        "url": "https://jobs.fidelity.com/en/jobs/2135331/data-analysis-consultant-business-infrastructure-management/",
+        "firstSeen": "2026-12-05T22:01:48.687614",
+        "restrictions": []
+      },
+      "2138274": {
+        "id": "2138274",
+        "title": "Senior Manager Systems Analysis Fidelity Digital Assets",
+        "url": "https://jobs.fidelity.com/en/jobs/2138274/senior-manager-systems-analysis-fidelity-digital-assets/",
+        "firstSeen": "2026-12-05T22:01:48.690093",
+        "restrictions": []
+      },
+      "2136838": {
+        "id": "2136838",
+        "title": "Principal Front End Developer",
+        "url": "https://jobs.fidelity.com/en/jobs/2136838/principal-front-end-developer/",
+        "firstSeen": "2026-12-05T22:01:48.692141",
+        "restrictions": []
+      },
+      "2137612": {
+        "id": "2137612",
+        "title": "Senior Pension Administrator Early Career",
+        "url": "https://jobs.fidelity.com/en/jobs/2137612/senior-pension-administrator-early-career/",
+        "firstSeen": "2026-12-05T22:01:48.694217",
+        "restrictions": []
+      },
+      "2139341": {
+        "id": "2139341",
+        "title": "Planning And Advice Associate Durham Nc",
+        "url": "https://jobs.fidelity.com/en/jobs/2139341/planning-and-advice-associate-durham-nc/",
+        "firstSeen": "2026-12-05T22:01:48.699683",
+        "restrictions": []
+      },
+      "2135561": {
+        "id": "2135561",
+        "title": "Senior Software Engineer",
+        "url": "https://jobs.fidelity.com/en/jobs/2135561/senior-software-engineer/",
+        "firstSeen": "2026-12-05T22:01:48.706715",
+        "restrictions": []
+      },
+      "2139252": {
+        "id": "2139252",
+        "title": "Customer Relationship Advocate Career Development Experience Durham Nc",
+        "url": "https://jobs.fidelity.com/en/jobs/2139252/customer-relationship-advocate-career-development-experience-durham-nc/",
+        "firstSeen": "2026-12-05T22:02:53.033576",
+        "restrictions": []
+      },
+      "2138620": {
+        "id": "2138620",
+        "title": "Planning Consultant Upper West Side Ny",
+        "url": "https://jobs.fidelity.com/en/jobs/2138620/planning-consultant-upper-west-side-ny/",
+        "firstSeen": "2026-12-05T22:02:57.316751",
+        "restrictions": []
+      },
+      "2138778": {
+        "id": "2138778",
+        "title": "Head Of Treasury Liquidity Risk Management",
+        "url": "https://jobs.fidelity.com/en/jobs/2138778/head-of-treasury-liquidity-risk-management/",
+        "firstSeen": "2026-12-05T22:02:57.318579",
+        "restrictions": []
+      },
+      "2137709": {
+        "id": "2137709",
+        "title": "Financial Consultant Plainview Ny",
+        "url": "https://jobs.fidelity.com/en/jobs/2137709/financial-consultant-plainview-ny/",
+        "firstSeen": "2026-12-05T22:02:57.322295",
+        "restrictions": []
+      },
+      "2138611": {
+        "id": "2138611",
+        "title": "Vice President Executive Planning Consultant Arizona",
+        "url": "https://jobs.fidelity.com/en/jobs/2138611/vice-president-executive-planning-consultant-arizona/",
+        "firstSeen": "2026-12-05T22:02:57.323184",
+        "restrictions": []
+      },
+      "2137871": {
+        "id": "2137871",
+        "title": "Analyst Alternative Accounting",
+        "url": "https://jobs.fidelity.com/en/jobs/2137871/analyst-alternative-accounting/",
+        "firstSeen": "2026-12-05T22:02:57.324065",
+        "restrictions": []
+      },
+      "2137774": {
+        "id": "2137774",
+        "title": "General Investment Operations Associate Digital Assets",
+        "url": "https://jobs.fidelity.com/en/jobs/2137774/general-investment-operations-associate-digital-assets/",
+        "firstSeen": "2026-12-05T22:02:57.325085",
+        "restrictions": []
+      },
+      "2138110": {
+        "id": "2138110",
+        "title": "Senior It Project Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2138110/senior-it-project-manager/",
+        "firstSeen": "2026-12-05T22:02:57.326021",
+        "restrictions": []
+      },
+      "2138854": {
+        "id": "2138854",
+        "title": "Tax Specialist",
+        "url": "https://jobs.fidelity.com/en/jobs/2138854/tax-specialist/",
+        "firstSeen": "2026-12-05T22:02:57.327788",
+        "restrictions": []
+      },
+      "2138894": {
+        "id": "2138894",
+        "title": "Tax Specialist",
+        "url": "https://jobs.fidelity.com/en/jobs/2138894/tax-specialist/",
+        "firstSeen": "2026-12-05T22:02:57.328721",
+        "restrictions": []
+      },
+      "2138582": {
+        "id": "2138582",
+        "title": "Senior Executive Assistant",
+        "url": "https://jobs.fidelity.com/en/jobs/2138582/senior-executive-assistant/",
+        "firstSeen": "2026-12-05T22:02:57.331408",
+        "restrictions": []
+      },
+      "2137954": {
+        "id": "2137954",
+        "title": "Audit Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2137954/audit-manager/",
+        "firstSeen": "2026-12-05T22:02:57.333224",
+        "restrictions": []
+      },
+      "2132296": {
+        "id": "2132296",
+        "title": "Senior Manager Etf Digital Etp Oversight",
+        "url": "https://jobs.fidelity.com/en/jobs/2132296/senior-manager-etf-digital-etp-oversight/",
+        "firstSeen": "2026-12-05T22:03:01.701983",
+        "restrictions": []
+      },
+      "2138921": {
+        "id": "2138921",
+        "title": "Vice President Branch Leader Fort Lauderdale Fl",
+        "url": "https://jobs.fidelity.com/en/jobs/2138921/vice-president-branch-leader-fort-lauderdale-fl/",
+        "firstSeen": "2026-12-05T22:03:01.702965",
+        "restrictions": []
+      },
+      "2137642": {
+        "id": "2137642",
+        "title": "Svp Platform Ai Integration Strategy",
+        "url": "https://jobs.fidelity.com/en/jobs/2137642/svp-platform-ai-integration-strategy/",
+        "firstSeen": "2026-12-05T22:03:01.703902",
+        "restrictions": []
+      },
+      "2139129": {
+        "id": "2139129",
+        "title": "Financial Planning Consultant Westlake Tx",
+        "url": "https://jobs.fidelity.com/en/jobs/2139129/financial-planning-consultant-westlake-tx/",
+        "firstSeen": "2026-12-05T22:03:01.708255",
+        "restrictions": []
+      },
+      "2139136": {
+        "id": "2139136",
+        "title": "Financial Planning Consultant Salt Lake City Ut",
+        "url": "https://jobs.fidelity.com/en/jobs/2139136/financial-planning-consultant-salt-lake-city-ut/",
+        "firstSeen": "2026-12-05T22:03:01.709301",
+        "restrictions": []
+      },
+      "2138826": {
+        "id": "2138826",
+        "title": "Investment Management Consultant Ii Smithfield",
+        "url": "https://jobs.fidelity.com/en/jobs/2138826/investment-management-consultant-ii-smithfield/",
+        "firstSeen": "2026-12-05T22:03:01.710434",
+        "restrictions": []
+      },
+      "2131873": {
+        "id": "2131873",
+        "title": "Senior Software Engineer",
+        "url": "https://jobs.fidelity.com/en/jobs/2131873/senior-software-engineer/",
+        "firstSeen": "2026-12-05T22:03:01.712454",
+        "restrictions": []
+      },
+      "2139114": {
+        "id": "2139114",
+        "title": "Investment Management Consultant Ii Durham",
+        "url": "https://jobs.fidelity.com/en/jobs/2139114/investment-management-consultant-ii-durham/",
+        "firstSeen": "2026-12-05T22:03:01.717090",
+        "restrictions": []
+      },
+      "2138795": {
+        "id": "2138795",
+        "title": "Analyst Workforce Strategy",
+        "url": "https://jobs.fidelity.com/en/jobs/2138795/analyst-workforce-strategy/",
+        "firstSeen": "2026-12-05T22:03:01.718174",
+        "restrictions": []
+      },
+      "2138696": {
+        "id": "2138696",
+        "title": "Financial Representative Fort Collins Co",
+        "url": "https://jobs.fidelity.com/en/jobs/2138696/financial-representative-fort-collins-co/",
+        "firstSeen": "2026-12-05T22:03:01.719186",
+        "restrictions": []
+      },
+      "2138793": {
+        "id": "2138793",
+        "title": "Senior Manager Workforce Strategy",
+        "url": "https://jobs.fidelity.com/en/jobs/2138793/senior-manager-workforce-strategy/",
+        "firstSeen": "2026-12-05T22:03:01.720233",
+        "restrictions": []
+      },
+      "2139137": {
+        "id": "2139137",
+        "title": "Financial Planning Consultant Smithfield Ri",
+        "url": "https://jobs.fidelity.com/en/jobs/2139137/financial-planning-consultant-smithfield-ri/",
+        "firstSeen": "2026-12-05T22:03:06.252247",
+        "restrictions": []
+      },
+      "2138828": {
+        "id": "2138828",
+        "title": "Investment Management Consultant Ii Merrimack",
+        "url": "https://jobs.fidelity.com/en/jobs/2138828/investment-management-consultant-ii-merrimack/",
+        "firstSeen": "2026-12-05T22:03:06.253361",
+        "restrictions": []
+      },
+      "2138792": {
+        "id": "2138792",
+        "title": "Director Workforce Strategy",
+        "url": "https://jobs.fidelity.com/en/jobs/2138792/director-workforce-strategy/",
+        "firstSeen": "2026-12-05T22:03:06.254299",
+        "restrictions": []
+      },
+      "2139141": {
+        "id": "2139141",
+        "title": "Financial Planning Consultant Covington Ky",
+        "url": "https://jobs.fidelity.com/en/jobs/2139141/financial-planning-consultant-covington-ky/",
+        "firstSeen": "2026-12-05T22:03:06.255366",
+        "restrictions": []
+      },
+      "2135421": {
+        "id": "2135421",
+        "title": "Compliance Advisor",
+        "url": "https://jobs.fidelity.com/en/jobs/2135421/compliance-advisor/",
+        "firstSeen": "2026-12-05T22:03:06.263224",
+        "restrictions": []
+      },
+      "2138790": {
+        "id": "2138790",
+        "title": "Director Workforce Strategy",
+        "url": "https://jobs.fidelity.com/en/jobs/2138790/director-workforce-strategy/",
+        "firstSeen": "2026-12-05T22:03:06.264221",
+        "restrictions": []
+      },
+      "2138161": {
+        "id": "2138161",
+        "title": "Manager Market Risk",
+        "url": "https://jobs.fidelity.com/en/jobs/2138161/manager-market-risk/",
+        "firstSeen": "2026-12-05T22:03:06.265116",
+        "restrictions": []
+      },
+      "2136530": {
+        "id": "2136530",
+        "title": "Director Field Compliance Advisor",
+        "url": "https://jobs.fidelity.com/en/jobs/2136530/director-field-compliance-advisor/",
+        "firstSeen": "2026-12-05T22:03:06.266877",
+        "restrictions": []
+      },
+      "2136307": {
+        "id": "2136307",
+        "title": "Senior Technical Project Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2136307/senior-technical-project-manager/",
+        "firstSeen": "2026-12-05T22:03:10.472929",
+        "restrictions": []
+      },
+      "2136623": {
+        "id": "2136623",
+        "title": "Senior Manager Custody Operations",
+        "url": "https://jobs.fidelity.com/en/jobs/2136623/senior-manager-custody-operations/",
+        "firstSeen": "2026-12-05T22:03:10.473897",
+        "restrictions": []
+      },
+      "2138703": {
+        "id": "2138703",
+        "title": "Relationship Manager Towson Md",
+        "url": "https://jobs.fidelity.com/en/jobs/2138703/relationship-manager-towson-md/",
+        "firstSeen": "2026-12-05T22:03:10.488204",
+        "restrictions": []
+      },
+      "2138061": {
+        "id": "2138061",
+        "title": "Vp Managed Platform Strategy",
+        "url": "https://jobs.fidelity.com/en/jobs/2138061/vp-managed-platform-strategy/",
+        "firstSeen": "2026-12-05T22:03:10.490397",
+        "restrictions": []
+      },
+      "2137884": {
+        "id": "2137884",
+        "title": "Director Vendor Management Complex Vendors",
+        "url": "https://jobs.fidelity.com/en/jobs/2137884/director-vendor-management-complex-vendors/",
+        "firstSeen": "2026-12-05T22:03:14.784510",
+        "restrictions": []
+      },
+      "2136143": {
+        "id": "2136143",
+        "title": "April 2027 Leap Systems Analyst",
+        "url": "https://jobs.fidelity.com/en/jobs/2136143/april-2027-leap-systems-analyst/",
+        "firstSeen": "2026-12-05T22:03:14.786337",
+        "restrictions": []
+      },
+      "2138429": {
+        "id": "2138429",
+        "title": "Director Product Management Wealthscape Mobile Platform",
+        "url": "https://jobs.fidelity.com/en/jobs/2138429/director-product-management-wealthscape-mobile-platform/",
+        "firstSeen": "2026-12-05T22:03:14.787216",
+        "restrictions": []
+      },
+      "2137994": {
+        "id": "2137994",
+        "title": "Senior Representative Alternative Investments",
+        "url": "https://jobs.fidelity.com/en/jobs/2137994/senior-representative-alternative-investments/",
+        "firstSeen": "2026-12-05T22:03:27.880886",
+        "restrictions": []
+      },
+      "2138219": {
+        "id": "2138219",
+        "title": "Relationship Manager Redmond Wa",
+        "url": "https://jobs.fidelity.com/en/jobs/2138219/relationship-manager-redmond-wa/",
+        "firstSeen": "2026-12-05T22:03:27.881855",
+        "restrictions": []
       }
     },
     "synopsys": {
@@ -160809,6 +161322,34 @@
         "title": "Principal Low Power Applications EngineerHsinchu, TaiwanCategory:EngineeringPosted:12/03/2026Job ID:19965",
         "url": "https://careers.synopsys.com/job/hsinchu/principal-low-power-applications-engineer/44408/104176620272",
         "firstSeen": "2026-12-04T22:09:54.476115",
+        "restrictions": []
+      },
+      "104228561296": {
+        "id": "104228561296",
+        "title": "Synopsys InternshipBengaluru, IndiaCategory:Interns/TempPosted:12/04/2026Job ID:19802",
+        "url": "https://careers.synopsys.com/job/bengaluru/synopsys-internship/44408/104228561296",
+        "firstSeen": "2026-12-05T22:05:34.271968",
+        "restrictions": []
+      },
+      "104204432944": {
+        "id": "104204432944",
+        "title": "Experienced Analog Design EngineerBoxborough, MassachusettsCategory:EngineeringPosted:11/30/2026Job ID:19857",
+        "url": "https://careers.synopsys.com/job/boxborough/experienced-analog-design-engineer/44408/104204432944",
+        "firstSeen": "2026-12-05T22:05:34.271993",
+        "restrictions": []
+      },
+      "104204432928": {
+        "id": "104204432928",
+        "title": "Analog Design, Architect \u2013 SI Modeling EngineerSunnyvale, CaliforniaCategory:EngineeringPosted:12/02/2026Job ID:19990",
+        "url": "https://careers.synopsys.com/job/sunnyvale/analog-design-architect-si-modeling-engineer/44408/104204432928",
+        "firstSeen": "2026-12-05T22:05:34.272011",
+        "restrictions": []
+      },
+      "104204432912": {
+        "id": "104204432912",
+        "title": "Technical Program Manager (Design)Sunnyvale, CaliforniaCategory:General ManagementPosted:11/30/2026Job ID:19800",
+        "url": "https://careers.synopsys.com/job/sunnyvale/technical-program-manager-design/44408/104204432912",
+        "firstSeen": "2026-12-05T22:05:34.272023",
         "restrictions": []
       }
     },
@@ -181515,6 +182056,48 @@
         "url": "https://www.metacareers.com/profile/job_details/990663340392816",
         "firstSeen": "2026-12-04T22:13:04.448013",
         "restrictions": []
+      },
+      "1761926741754475": {
+        "id": "1761926741754475",
+        "title": "Software Engineer, Product Engineering",
+        "url": "https://www.metacareers.com/profile/job_details/1761926741754475",
+        "firstSeen": "2026-12-05T22:08:34.483519",
+        "restrictions": []
+      },
+      "1106268175728099": {
+        "id": "1106268175728099",
+        "title": "Application Security Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/1106268175728099",
+        "firstSeen": "2026-12-05T22:08:34.487296",
+        "restrictions": []
+      },
+      "1677541750669119": {
+        "id": "1677541750669119",
+        "title": "Software Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/1677541750669119",
+        "firstSeen": "2026-12-05T22:08:34.489859",
+        "restrictions": []
+      },
+      "1751935042548465": {
+        "id": "1751935042548465",
+        "title": "Research Scientist Intern, User Modeling and Reinforcement Learning (PhD)",
+        "url": "https://www.metacareers.com/profile/job_details/1751935042548465",
+        "firstSeen": "2026-12-05T22:08:34.493278",
+        "restrictions": []
+      },
+      "933751172631170": {
+        "id": "933751172631170",
+        "title": "Software Engineer (Technical Leadership)",
+        "url": "https://www.metacareers.com/profile/job_details/933751172631170",
+        "firstSeen": "2026-12-05T22:08:34.497034",
+        "restrictions": []
+      },
+      "1020196697820339": {
+        "id": "1020196697820339",
+        "title": "Community Engagement Manager",
+        "url": "https://www.metacareers.com/profile/job_details/1020196697820339",
+        "firstSeen": "2026-12-05T22:08:34.499177",
+        "restrictions": []
       }
     },
     "cigna-healthcare": {
@@ -188056,6 +188639,20 @@
         "title": "Claims Representative - Evernorth - Remote",
         "url": "https://jobs.thecignagroup.com/us/en/job/26014679/Claims-Representative-Evernorth-Remote",
         "firstSeen": "2026-12-04T22:14:53.465559",
+        "restrictions": []
+      },
+      "26014693": {
+        "id": "26014693",
+        "title": "Per Diem Staff Pharmacist Accredo - Tempe, AZ",
+        "url": "https://jobs.thecignagroup.com/us/en/job/26014693/Per-Diem-Staff-Pharmacist-Accredo-Tempe-AZ",
+        "firstSeen": "2026-12-05T22:10:24.071931",
+        "restrictions": []
+      },
+      "26013842": {
+        "id": "26013842",
+        "title": "Pharmacy Technician - Express Scripts - Tempe, AZ",
+        "url": "https://jobs.thecignagroup.com/us/en/job/26013842/Pharmacy-Technician-Express-Scripts-Tempe-AZ",
+        "firstSeen": "2026-12-05T22:10:24.078408",
         "restrictions": []
       }
     },
@@ -218753,6 +219350,174 @@
         "title": "Trend & Analytics Consultant (Business Information Developer Consultant)",
         "url": "https://careers.elevancehealth.com/trend-analytics-consultant-business-information-developer-consultant/job/50359491F51858609E290A31C4FECF77",
         "firstSeen": "2026-12-04T22:17:42.083014",
+        "restrictions": []
+      },
+      "8216CF9D12F1DD4B45440AA74C36FD82": {
+        "id": "8216CF9D12F1DD4B45440AA74C36FD82",
+        "title": "Business Information Developer Consultant \u2013 Wellpoint Federal",
+        "url": "https://careers.elevancehealth.com/business-information-developer-consultant-wellpoint-federal/job/8216CF9D12F1DD4B45440AA74C36FD82",
+        "firstSeen": "2026-12-05T22:11:38.713268",
+        "restrictions": []
+      },
+      "D7A9D20B506CA544EC355D48B2A17B0B": {
+        "id": "D7A9D20B506CA544EC355D48B2A17B0B",
+        "title": "Business and Data Analyst",
+        "url": "https://careers.elevancehealth.com/business-and-data-analyst/job/D7A9D20B506CA544EC355D48B2A17B0B",
+        "firstSeen": "2026-12-05T22:11:38.716816",
+        "restrictions": []
+      },
+      "CE3E8C70DD59175F110FBD54ABDBDB76": {
+        "id": "CE3E8C70DD59175F110FBD54ABDBDB76",
+        "title": "Carelon Global Solutions Commercialization & Client Partnerships Director",
+        "url": "https://careers.elevancehealth.com/carelon-global-solutions-commercialization-client-partnerships-director/job/CE3E8C70DD59175F110FBD54ABDBDB76",
+        "firstSeen": "2026-12-05T22:11:41.777362",
+        "restrictions": []
+      },
+      "F838DE67268F22FA5E123596E62EF2B9": {
+        "id": "F838DE67268F22FA5E123596E62EF2B9",
+        "title": "CarelonRx Account Executive I",
+        "url": "https://careers.elevancehealth.com/carelonrx-account-executive-i/job/F838DE67268F22FA5E123596E62EF2B9",
+        "firstSeen": "2026-12-05T22:11:41.781109",
+        "restrictions": []
+      },
+      "E1EB7ED484D60037A85E23516AFF2355": {
+        "id": "E1EB7ED484D60037A85E23516AFF2355",
+        "title": "Claims Representative I",
+        "url": "https://careers.elevancehealth.com/claims-representative-i/job/E1EB7ED484D60037A85E23516AFF2355",
+        "firstSeen": "2026-12-05T22:11:44.853269",
+        "restrictions": []
+      },
+      "10C35B69276C6A64EC83D5B54B84A6BA": {
+        "id": "10C35B69276C6A64EC83D5B54B84A6BA",
+        "title": "Clinical Support Coordinator - BioPlus Specialty Pharmacy",
+        "url": "https://careers.elevancehealth.com/clinical-support-coordinator-bioplus-specialty-pharmacy/job/10C35B69276C6A64EC83D5B54B84A6BA",
+        "firstSeen": "2026-12-05T22:11:44.869205",
+        "restrictions": []
+      },
+      "714CECF1C0B7849F58B662D8149C090C": {
+        "id": "714CECF1C0B7849F58B662D8149C090C",
+        "title": "Customer Care Representative I",
+        "url": "https://careers.elevancehealth.com/customer-care-representative-i/job/714CECF1C0B7849F58B662D8149C090C",
+        "firstSeen": "2026-12-05T22:11:48.245954",
+        "restrictions": []
+      },
+      "0392A5932580BB6508567C6D6B8548A6": {
+        "id": "0392A5932580BB6508567C6D6B8548A6",
+        "title": "Customer Care Representative II",
+        "url": "https://careers.elevancehealth.com/customer-care-representative-ii/job/0392A5932580BB6508567C6D6B8548A6",
+        "firstSeen": "2026-12-05T22:11:48.262696",
+        "restrictions": []
+      },
+      "17816581FBA3714DE08B9729E8AD18A0": {
+        "id": "17816581FBA3714DE08B9729E8AD18A0",
+        "title": "Director Clinical Programs",
+        "url": "https://careers.elevancehealth.com/director-clinical-programs/job/17816581FBA3714DE08B9729E8AD18A0",
+        "firstSeen": "2026-12-05T22:11:51.340351",
+        "restrictions": []
+      },
+      "D2A29F62E81F9E7366F369B46D669FA5": {
+        "id": "D2A29F62E81F9E7366F369B46D669FA5",
+        "title": "Director Medical Policy",
+        "url": "https://careers.elevancehealth.com/director-medical-policy/job/D2A29F62E81F9E7366F369B46D669FA5",
+        "firstSeen": "2026-12-05T22:11:54.403239",
+        "restrictions": []
+      },
+      "C6EE0A8A30857D9815EC2B85FB1FB3D0": {
+        "id": "C6EE0A8A30857D9815EC2B85FB1FB3D0",
+        "title": "Execution Director, Claims \u2013 Wellpoint Federal",
+        "url": "https://careers.elevancehealth.com/execution-director-claims-wellpoint-federal/job/C6EE0A8A30857D9815EC2B85FB1FB3D0",
+        "firstSeen": "2026-12-05T22:12:00.577395",
+        "restrictions": []
+      },
+      "5736179EA511AD71CD7A370217910F5B": {
+        "id": "5736179EA511AD71CD7A370217910F5B",
+        "title": "Execution Director, Customer Experience \u2013 Wellpoint Federal",
+        "url": "https://careers.elevancehealth.com/execution-director-customer-experience-wellpoint-federal/job/5736179EA511AD71CD7A370217910F5B",
+        "firstSeen": "2026-12-05T22:12:00.580768",
+        "restrictions": []
+      },
+      "22C5F065325B9147503C3BA8FCD9E4D4": {
+        "id": "22C5F065325B9147503C3BA8FCD9E4D4",
+        "title": "Execution Director, Operations \u2013 Wellpoint Federal",
+        "url": "https://careers.elevancehealth.com/execution-director-operations-wellpoint-federal/job/22C5F065325B9147503C3BA8FCD9E4D4",
+        "firstSeen": "2026-12-05T22:12:00.584253",
+        "restrictions": []
+      },
+      "92C6CE37AD42B22DB7BBBFC1195989DA": {
+        "id": "92C6CE37AD42B22DB7BBBFC1195989DA",
+        "title": "Healthcare Trend & Analytics Consultant",
+        "url": "https://careers.elevancehealth.com/healthcare-trend-analytics-consultant/job/92C6CE37AD42B22DB7BBBFC1195989DA",
+        "firstSeen": "2026-12-05T22:12:07.048208",
+        "restrictions": []
+      },
+      "4186C95DF9580FEA6FEE78164199E879": {
+        "id": "4186C95DF9580FEA6FEE78164199E879",
+        "title": "Manager Clinical Quality",
+        "url": "https://careers.elevancehealth.com/manager-clinical-quality/job/4186C95DF9580FEA6FEE78164199E879",
+        "firstSeen": "2026-12-05T22:12:19.794554",
+        "restrictions": []
+      },
+      "2688F32E7B713D50BFAE88B531D98348": {
+        "id": "2688F32E7B713D50BFAE88B531D98348",
+        "title": "Manager I Customer Care - Multi",
+        "url": "https://careers.elevancehealth.com/manager-i-customer-care-multi/job/2688F32E7B713D50BFAE88B531D98348",
+        "firstSeen": "2026-12-05T22:12:19.797376",
+        "restrictions": []
+      },
+      "A4E5CD8031C4BCC6DF72373DA9BD52F1": {
+        "id": "A4E5CD8031C4BCC6DF72373DA9BD52F1",
+        "title": "Medical Director",
+        "url": "https://careers.elevancehealth.com/medical-director/job/A4E5CD8031C4BCC6DF72373DA9BD52F1",
+        "firstSeen": "2026-12-05T22:12:22.913177",
+        "restrictions": []
+      },
+      "5BBE8A060BAAE299F3C0A31A120F17E5": {
+        "id": "5BBE8A060BAAE299F3C0A31A120F17E5",
+        "title": "Medical Management Nurse (RN)",
+        "url": "https://careers.elevancehealth.com/medical-management-nurse-rn/job/5BBE8A060BAAE299F3C0A31A120F17E5",
+        "firstSeen": "2026-12-05T22:12:26.027439",
+        "restrictions": []
+      },
+      "A20C858C0014D9EDFBF0114006A801B9": {
+        "id": "A20C858C0014D9EDFBF0114006A801B9",
+        "title": "Nurse Care Manager I (Nclex)",
+        "url": "https://careers.elevancehealth.com/nurse-care-manager-i-nclex/job/A20C858C0014D9EDFBF0114006A801B9",
+        "firstSeen": "2026-12-05T22:12:29.131178",
+        "restrictions": []
+      },
+      "D541FFF3C920A43DAF8B0568B0E6C25E": {
+        "id": "D541FFF3C920A43DAF8B0568B0E6C25E",
+        "title": "Pharmacy Customer Associate I",
+        "url": "https://careers.elevancehealth.com/pharmacy-customer-associate-i/job/D541FFF3C920A43DAF8B0568B0E6C25E",
+        "firstSeen": "2026-12-05T22:12:41.900549",
+        "restrictions": []
+      },
+      "56D5B61FB40A5AACCC1A7142D77FCA6A": {
+        "id": "56D5B61FB40A5AACCC1A7142D77FCA6A",
+        "title": "Process Improvement Director \u2013 COB/Subrogation",
+        "url": "https://careers.elevancehealth.com/process-improvement-director-cob-subrogation/job/56D5B61FB40A5AACCC1A7142D77FCA6A",
+        "firstSeen": "2026-12-05T22:12:45.004949",
+        "restrictions": []
+      },
+      "C10510CD34028F625BA732D602224111": {
+        "id": "C10510CD34028F625BA732D602224111",
+        "title": "Provider Network Manager Senior-CO, WY, MT",
+        "url": "https://careers.elevancehealth.com/provider-network-manager-senior-co-wy-mt/job/C10510CD34028F625BA732D602224111",
+        "firstSeen": "2026-12-05T22:12:45.020628",
+        "restrictions": []
+      },
+      "0D22C063F325C766CEFE8AB7835BE811": {
+        "id": "0D22C063F325C766CEFE8AB7835BE811",
+        "title": "Referral Specialist II - Paragon",
+        "url": "https://careers.elevancehealth.com/referral-specialist-ii-paragon/job/0D22C063F325C766CEFE8AB7835BE811",
+        "firstSeen": "2026-12-05T22:12:48.118549",
+        "restrictions": []
+      },
+      "A01CB636FCCA268DE9F352F7808F7138": {
+        "id": "A01CB636FCCA268DE9F352F7808F7138",
+        "title": "Utilization Management Representative I",
+        "url": "https://careers.elevancehealth.com/utilization-management-representative-i/job/A01CB636FCCA268DE9F352F7808F7138",
+        "firstSeen": "2026-12-05T22:12:57.746661",
         "restrictions": []
       }
     },
@@ -267091,6 +267856,13 @@
         "url": "https://search-careers.gm.com/en/jobs/jr-202624552/quality-assurance-lead-lockport/",
         "firstSeen": "2026-12-04T22:18:31.182289",
         "restrictions": []
+      },
+      "jr-202625277": {
+        "id": "jr-202625277",
+        "title": "Buick GMC District Sales Manager - Oklahoma City",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202625277/buick-gmc-district-sales-manager-oklahoma-city/",
+        "firstSeen": "2026-12-05T22:13:42.234771",
+        "restrictions": []
       }
     },
     "cocacola": {
@@ -310686,6 +311458,20 @@
         "title": "Agentic AI - Technical Lead - VP",
         "url": "https://morganstanley.eightfold.ai/careers/job/549801342230?source=mscom",
         "firstSeen": "2026-12-04T22:24:54.413080",
+        "restrictions": []
+      },
+      "549801728381": {
+        "id": "549801728381",
+        "title": "Research (Institutional Securities) : Job Level - Vice President - Life Sciences Tools & Diagnostics",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801728381?source=mscom",
+        "firstSeen": "2026-12-05T22:18:16.622770",
+        "restrictions": []
+      },
+      "549801705774": {
+        "id": "549801705774",
+        "title": "Quants/Strats (Institutional Securities) : Job Level - Associate",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801705774?source=mscom",
+        "firstSeen": "2026-12-05T22:18:20.719238",
         "restrictions": []
       }
     },
@@ -380949,6 +381735,34 @@
         "title": "Senior Marketing Manager - Current Accounts & Primary Account",
         "url": "https://search.jobs.barclays/job/london/senior-marketing-manager-current-accounts-and-primary-account/13015/103521806512",
         "firstSeen": "2026-12-04T22:29:02.964656",
+        "restrictions": []
+      },
+      "104208397952": {
+        "id": "104208397952",
+        "title": "Funds Lawyer - VP",
+        "url": "https://search.jobs.barclays/job/greater-manchester/funds-lawyer-vp/13015/104208397952",
+        "firstSeen": "2026-12-05T22:21:57.044210",
+        "restrictions": []
+      },
+      "104192702192": {
+        "id": "104192702192",
+        "title": "AML Operations Transaction Monitoring Team Leader",
+        "url": "https://search.jobs.barclays/job/whippany/aml-operations-transaction-monitoring-team-leader/13015/104192702192",
+        "firstSeen": "2026-12-05T22:21:57.044225",
+        "restrictions": []
+      },
+      "104041843072": {
+        "id": "104041843072",
+        "title": "Senior Commercial Strategy Manager",
+        "url": "https://search.jobs.barclays/job/london/senior-commercial-strategy-manager/13015/104041843072",
+        "firstSeen": "2026-12-05T22:21:57.044232",
+        "restrictions": []
+      },
+      "104192700800": {
+        "id": "104192700800",
+        "title": "Sales Support Associate, RSG Americas",
+        "url": "https://search.jobs.barclays/job/new-york/sales-support-associate-rsg-americas/13015/104192700800",
+        "firstSeen": "2026-12-05T22:21:57.044238",
         "restrictions": []
       }
     },
@@ -455318,6 +456132,174 @@
         "url": "https://jobs.apple.com/en-us/details/200696189-0157/product-safety-engineer?team=HRDWR",
         "firstSeen": "2026-12-04T22:29:42.770804",
         "restrictions": []
+      },
+      "200698017-3956": {
+        "id": "200698017-3956",
+        "title": "Systems Software Engineer, Vision Products Team",
+        "url": "https://jobs.apple.com/en-us/details/200698017-3956/systems-software-engineer-vision-products-team?team=SFTWR",
+        "firstSeen": "2026-12-05T22:22:10.080757",
+        "restrictions": []
+      },
+      "200697349-0836": {
+        "id": "200697349-0836",
+        "title": "Apple University Production Designer",
+        "url": "https://jobs.apple.com/en-us/details/200697349-0836/apple-university-production-designer?team=CORSV",
+        "firstSeen": "2026-12-05T22:22:10.085820",
+        "restrictions": []
+      },
+      "200698030-0157": {
+        "id": "200698030-0157",
+        "title": "Graphics (GPU) Driver Development Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698030-0157/graphics-gpu-driver-development-engineer?team=HRDWR",
+        "firstSeen": "2026-12-05T22:22:10.092412",
+        "restrictions": []
+      },
+      "200698030-2907": {
+        "id": "200698030-2907",
+        "title": "Graphics (GPU) Driver Development Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698030-2907/graphics-gpu-driver-development-engineer?team=HRDWR",
+        "firstSeen": "2026-12-05T22:22:10.097653",
+        "restrictions": []
+      },
+      "200698030-3760": {
+        "id": "200698030-3760",
+        "title": "Graphics (GPU) Driver Development Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698030-3760/graphics-gpu-driver-development-engineer?team=HRDWR",
+        "firstSeen": "2026-12-05T22:22:10.102743",
+        "restrictions": []
+      },
+      "200698029-0157": {
+        "id": "200698029-0157",
+        "title": "Graphics (GPU) Driver Development Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698029-0157/graphics-gpu-driver-development-engineer?team=HRDWR",
+        "firstSeen": "2026-12-05T22:22:10.107383",
+        "restrictions": []
+      },
+      "200698029-2907": {
+        "id": "200698029-2907",
+        "title": "Graphics (GPU) Driver Development Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698029-2907/graphics-gpu-driver-development-engineer?team=HRDWR",
+        "firstSeen": "2026-12-05T22:22:10.112117",
+        "restrictions": []
+      },
+      "200698029-3760": {
+        "id": "200698029-3760",
+        "title": "Graphics (GPU) Driver Development Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698029-3760/graphics-gpu-driver-development-engineer?team=HRDWR",
+        "firstSeen": "2026-12-05T22:22:10.116925",
+        "restrictions": []
+      },
+      "200698013-0836": {
+        "id": "200698013-0836",
+        "title": "ASIC Design Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698013-0836/asic-design-engineer?team=HRDWR",
+        "firstSeen": "2026-12-05T22:22:10.121823",
+        "restrictions": []
+      },
+      "200697971-3543": {
+        "id": "200697971-3543",
+        "title": "Software Engineer, Applied ML Connected Experiences, Sensing & Connectivity",
+        "url": "https://jobs.apple.com/en-us/details/200697971-3543/software-engineer-applied-ml-connected-experiences-sensing-connectivity?team=SFTWR",
+        "firstSeen": "2026-12-05T22:22:10.126353",
+        "restrictions": []
+      },
+      "200698032-0836": {
+        "id": "200698032-0836",
+        "title": "Administrative Assistant, Hardware Technology",
+        "url": "https://jobs.apple.com/en-us/details/200698032-0836/administrative-assistant-hardware-technology?team=CORSV",
+        "firstSeen": "2026-12-05T22:22:10.134647",
+        "restrictions": []
+      },
+      "200698027-2605": {
+        "id": "200698027-2605",
+        "title": "\uf8ff Audio System Specialist - ANC",
+        "url": "https://jobs.apple.com/en-us/details/200698027-2605/%EF%A3%BF-audio-system-specialist-anc?team=HRDWR",
+        "firstSeen": "2026-12-05T22:22:10.145883",
+        "restrictions": []
+      },
+      "200697523-0157": {
+        "id": "200697523-0157",
+        "title": "Manufacturing Quality Engineer (MQE) - Mac Enclosures",
+        "url": "https://jobs.apple.com/en-us/details/200697523-0157/manufacturing-quality-engineer-mqe-mac-enclosures?team=OPMFG",
+        "firstSeen": "2026-12-05T22:22:10.150850",
+        "restrictions": []
+      },
+      "200697523-0836": {
+        "id": "200697523-0836",
+        "title": "Manufacturing Quality Engineer (MQE) - Mac Enclosures",
+        "url": "https://jobs.apple.com/en-us/details/200697523-0836/manufacturing-quality-engineer-mqe-mac-enclosures?team=OPMFG",
+        "firstSeen": "2026-12-05T22:22:10.155700",
+        "restrictions": []
+      },
+      "200698026-0836": {
+        "id": "200698026-0836",
+        "title": "Incubation Software Engineer - Proactive",
+        "url": "https://jobs.apple.com/en-us/details/200698026-0836/incubation-software-engineer-proactive?team=SFTWR",
+        "firstSeen": "2026-12-05T22:22:10.160364",
+        "restrictions": []
+      },
+      "200697866-0836": {
+        "id": "200697866-0836",
+        "title": "Software Engineering Manager, Windowing & Foundations, Intelligent System Experience",
+        "url": "https://jobs.apple.com/en-us/details/200697866-0836/software-engineering-manager-windowing-foundations-intelligent-system-experience?team=SFTWR",
+        "firstSeen": "2026-12-05T22:22:10.164971",
+        "restrictions": []
+      },
+      "200698003-3956": {
+        "id": "200698003-3956",
+        "title": "Senior Engineering Manager, IS&T Enablement Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200698003-3956/senior-engineering-manager-is-t-enablement-engineering?team=SFTWR",
+        "firstSeen": "2026-12-05T22:22:10.169193",
+        "restrictions": []
+      },
+      "200697975-3956": {
+        "id": "200697975-3956",
+        "title": "Sr Manager, IS&T Engineering Program Management",
+        "url": "https://jobs.apple.com/en-us/details/200697975-3956/sr-manager-is-t-engineering-program-management?team=SFTWR",
+        "firstSeen": "2026-12-05T22:22:10.173696",
+        "restrictions": []
+      },
+      "200698022-2459": {
+        "id": "200698022-2459",
+        "title": "AIML - Senior ML Engineer, Responsible AI and Safety",
+        "url": "https://jobs.apple.com/en-us/details/200698022-2459/aiml-senior-ml-engineer-responsible-ai-and-safety?team=MLAI",
+        "firstSeen": "2026-12-05T22:22:10.177870",
+        "restrictions": []
+      },
+      "200697652-3956": {
+        "id": "200697652-3956",
+        "title": "Outbound Product Manager (Knowledge & Data Catalog), AI & Data Platforms",
+        "url": "https://jobs.apple.com/en-us/details/200697652-3956/outbound-product-manager-knowledge-data-catalog-ai-data-platforms?team=CORSV",
+        "firstSeen": "2026-12-05T22:22:13.309782",
+        "restrictions": []
+      },
+      "200697646-0157": {
+        "id": "200697646-0157",
+        "title": "Outbound Product Manager (Enterprise Data Workflows & AI), AI & Data Platforms",
+        "url": "https://jobs.apple.com/en-us/details/200697646-0157/outbound-product-manager-enterprise-data-workflows-ai-ai-data-platforms?team=CORSV",
+        "firstSeen": "2026-12-05T22:22:13.315197",
+        "restrictions": []
+      },
+      "200693446-1025": {
+        "id": "200693446-1025",
+        "title": "Network Circuit Provisioning Manager, Infrastructure Services",
+        "url": "https://jobs.apple.com/en-us/details/200693446-1025/network-circuit-provisioning-manager-infrastructure-services?team=SFTWR",
+        "firstSeen": "2026-12-05T22:22:13.319385",
+        "restrictions": []
+      },
+      "200697974-3749": {
+        "id": "200697974-3749",
+        "title": "Safety System Product FEM Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200697974-3749/safety-system-product-fem-engineer?team=HRDWR",
+        "firstSeen": "2026-12-05T22:22:13.323539",
+        "restrictions": []
+      },
+      "200697974-3337": {
+        "id": "200697974-3337",
+        "title": "Safety System Product FEM Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200697974-3337/safety-system-product-fem-engineer?team=HRDWR",
+        "firstSeen": "2026-12-05T22:22:13.327791",
+        "restrictions": []
       }
     },
     "rhoda": {},
@@ -455345,5 +456327,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-04T22:30:32.775890"
+  "lastUpdated": "2026-12-05T22:23:01.730144"
 }
