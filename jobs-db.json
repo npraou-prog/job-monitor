@@ -51077,6 +51077,15 @@
         "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Deputy-Program-Manager-DPM-TS-SCI-CPA-Required/377420",
         "firstSeen": "2026-12-05T21:45:20.757518",
         "restrictions": []
+      },
+      "377451": {
+        "id": "377451",
+        "title": "Project Senior Executive Administrator  - Active TS/SCI w/ Polygraph Required- Bethesda, MD",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Senior-Executive-Administrator-Active-TS-SCI-w-Polygraph-Required-Bethesda-MD/377451",
+        "firstSeen": "2026-12-06T21:38:57.473325",
+        "restrictions": [
+          "clearance"
+        ]
       }
     },
     "cisco": {
@@ -110077,6 +110086,41 @@
         "title": "Software Engineer",
         "url": "https://careers.cisco.com/global/en/job/2026396/Software-Engineer",
         "firstSeen": "2026-12-05T22:00:28.738046",
+        "restrictions": []
+      },
+      "2032769": {
+        "id": "2032769",
+        "title": "Technical Software Engineering Leader \u2013 System QA",
+        "url": "https://careers.cisco.com/global/en/job/2032769/Technical-Software-Engineering-Leader-System-QA",
+        "firstSeen": "2026-12-06T21:42:49.732884",
+        "restrictions": []
+      },
+      "2032185": {
+        "id": "2032185",
+        "title": "Supply Chain Project Manager",
+        "url": "https://careers.cisco.com/global/en/job/2032185/Supply-Chain-Project-Manager",
+        "firstSeen": "2026-12-06T21:42:49.747022",
+        "restrictions": []
+      },
+      "2032080": {
+        "id": "2032080",
+        "title": "Software Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2032080/Software-Engineer",
+        "firstSeen": "2026-12-06T21:53:49.231432",
+        "restrictions": []
+      },
+      "2032626": {
+        "id": "2032626",
+        "title": "Solutions Engineer - Industrial IoT",
+        "url": "https://careers.cisco.com/global/en/job/2032626/Solutions-Engineer-Industrial-IoT",
+        "firstSeen": "2026-12-06T21:53:49.238164",
+        "restrictions": []
+      },
+      "2032462": {
+        "id": "2032462",
+        "title": "Leader, Supplier Management",
+        "url": "https://careers.cisco.com/global/en/job/2032462/Leader-Supplier-Management",
+        "firstSeen": "2026-12-06T21:53:49.255960",
         "restrictions": []
       }
     },
@@ -182098,6 +182142,13 @@
         "url": "https://www.metacareers.com/profile/job_details/1020196697820339",
         "firstSeen": "2026-12-05T22:08:34.499177",
         "restrictions": []
+      },
+      "1680738306922736": {
+        "id": "1680738306922736",
+        "title": "Partner Solutions Manager, ISV Ecosystem",
+        "url": "https://www.metacareers.com/profile/job_details/1680738306922736",
+        "firstSeen": "2026-12-06T22:01:39.791168",
+        "restrictions": []
       }
     },
     "cigna-healthcare": {
@@ -184423,6 +184474,13 @@
         "title": "Provider Relations Account Executive - Cigna Healthcare - Remote",
         "url": "https://jobs.thecignagroup.com/us/en/job/26014802/Provider-Relations-Account-Executive-Cigna-Healthcare-Remote",
         "firstSeen": "2026-12-04T22:13:43.995215",
+        "restrictions": []
+      },
+      "26012711": {
+        "id": "26012711",
+        "title": "Account Installation Representative - Cigna Healthcare",
+        "url": "https://jobs.thecignagroup.com/us/en/job/26012711/Account-Installation-Representative-Cigna-Healthcare",
+        "firstSeen": "2026-12-06T22:02:20.696114",
         "restrictions": []
       }
     },
@@ -267862,6 +267920,13 @@
         "title": "Buick GMC District Sales Manager - Oklahoma City",
         "url": "https://search-careers.gm.com/en/jobs/jr-202625277/buick-gmc-district-sales-manager-oklahoma-city/",
         "firstSeen": "2026-12-05T22:13:42.234771",
+        "restrictions": []
+      },
+      "jr-202625110": {
+        "id": "jr-202625110",
+        "title": "Product Cost Analyst",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202625110/product-cost-analyst/",
+        "firstSeen": "2026-12-06T22:06:46.294774",
         "restrictions": []
       }
     },
@@ -456327,5 +456392,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-05T22:23:01.730144"
+  "lastUpdated": "2026-12-06T22:16:05.752053"
 }
