@@ -1,54 +1,49 @@
-# Job Scan Summary - 2026-12-08
+# Job Scan Summary - 2026-12-09
 
-**New jobs today:** 317
-**Relevant new jobs:** 26
+**New jobs today:** 281
+**Relevant new jobs:** 28
 
 🎯 **Deloitte** - 2 relevant new jobs:
-  • [Cyber Vulnerability Analyst (Onsite, TS Clearance)](https://apply.deloitte.com/en_US/careers/JobDetail/Cyber-Vulnerability-Analyst-Onsite-TS-Clearance/377525)
-  • [Project - Analyst, OCM, Communications, and Training](https://apply.deloitte.com/en_US/careers/JobDetail/Project-Analyst-OCM-Communications-and-Training/377429)
+  • [Analyst, Project and Program Management](https://apply.deloitte.com/en_US/careers/JobDetail/Analyst-Project-and-Program-Management/377672)
+  • [EPIC Resolute Hospital Billing Associate Analyst](https://apply.deloitte.com/en_US/careers/JobDetail/EPIC-Resolute-Hospital-Billing-Associate-Analyst/377647)
 
-🎯 **Cisco** - 3 relevant new jobs:
-  • [CX Leader, Machine Learning Engineering](https://careers.cisco.com/global/en/job/2031102/CX-Leader-Machine-Learning-Engineering)
-  • [CX Machine Learning Engineering Technical Leader (IC)](https://careers.cisco.com/global/en/job/2031104/CX-Machine-Learning-Engineering-Technical-Leader-IC)
-  • [Financial Controls & Compliance Senior Analyst](https://careers.cisco.com/global/en/job/2032531/Financial-Controls-Compliance-Senior-Analyst)
+🎯 **Cisco** - 2 relevant new jobs:
+  • [Business Development Analyst](https://careers.cisco.com/global/en/job/2029444/Business-Development-Analyst)
+  • [Client Operations Delivery Analyst](https://careers.cisco.com/global/en/job/2029736/Client-Operations-Delivery-Analyst)
 
-🎯 **Fidelity** - 2 relevant new jobs:
-  • [Principal Business Analyst](https://jobs.fidelity.com/en/jobs/2138148/principal-business-analyst/)
-  • [Principal Systems Analyst](https://jobs.fidelity.com/en/jobs/2135216/principal-systems-analyst/)
+🎯 **Fidelity** - 4 relevant new jobs:
+  • [Data Scientist](https://jobs.fidelity.com/en/jobs/2138648/data-scientist/)
+  • [Sr Analyst Business Oversight](https://jobs.fidelity.com/en/jobs/2138199/sr-analyst-business-oversight/)
+  • [Analyst Trading Operations](https://jobs.fidelity.com/en/jobs/2138635/analyst-trading-operations/)
+  • [Tax Operations Transformation Analyst](https://jobs.fidelity.com/en/jobs/2138991/tax-operations-transformation-analyst/)
 
-🎯 **Meta** - 3 relevant new jobs:
-  • [AI Engineer, Specialist - VR](https://www.metacareers.com/profile/job_details/2561029071051223)
-  • [Machine Learning Engineer (Technical Leadership), Central Growth](https://www.metacareers.com/profile/job_details/3110395009313927)
-  • [Software Engineer, Machine Learning](https://www.metacareers.com/profile/job_details/1409421377908491)
+🎯 **Meta** - 4 relevant new jobs:
+  • [Research Scientist Intern, Exocentric-to-Egocentric Video Generation (PhD)](https://www.metacareers.com/profile/job_details/1700962954937243)
+  • [Research Scientist Intern, Soft Materials for Robotic Skins and Wearables (PhD)](https://www.metacareers.com/profile/job_details/1881544286327829)
+  • [Research Scientist Intern, Eye Tracking and Health (PhD)](https://www.metacareers.com/profile/job_details/2406739783423460)
+  • [Software Engineer, Machine Learning - Ads Infra and Ranking](https://www.metacareers.com/profile/job_details/1700220538324513)
 
-🎯 **Cigna-Healthcare** - 1 relevant new jobs:
-  • [Program Management Analyst - Cigna Healthcare](https://jobs.thecignagroup.com/us/en/job/26012949/Program-Management-Analyst-Cigna-Healthcare)
+🎯 **Intel** - 1 relevant new jobs:
+  • [WPM Supply Planning Analyst](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/WPM-Supply-Planning-Analyst_JR0289884-1)
 
-🎯 **Elevancehealth** - 2 relevant new jobs:
-  • [Business Analyst II - Payment Integrity](https://careers.elevancehealth.com/business-analyst-ii-payment-integrity/job/BD6CC67038297D8577FEE764D6F6D829)
-  • [Medical Investigations Analyst I](https://careers.elevancehealth.com/medical-investigations-analyst-i/job/8DDA58C3EDBD57E6CE8566CAEC16BF2F)
+🎯 **Morganstanley** - 3 relevant new jobs:
+  • [Client Relationship Analyst](https://morganstanley.eightfold.ai/careers/job/549801711662?source=mscom)
+  • [Fixed Income Division - Municipal Securities - Analyst/Associate, Syndicate-Client Financing (New York)](https://morganstanley.eightfold.ai/careers/job/549801532662?source=mscom)
+  • [Client Relationship Analyst](https://morganstanley.eightfold.ai/careers/job/549801785471?source=mscom)
 
-🎯 **Gm** - 4 relevant new jobs:
-  • [Senior Product Marketing Analyst](https://search-careers.gm.com/en/jobs/jr-202625117/senior-product-marketing-analyst/)
-  • [SSM Global Operations COE – Senior Systems Analyst](https://search-careers.gm.com/en/jobs/jr-202625104/ssm-global-operations-coe-senior-systems-analyst/)
-  • [Benefits Analyst, U.S. Retirement Benefits](https://search-careers.gm.com/en/jobs/jr-202624336/benefits-analyst-u-s-retirement-benefits/)
-  • [Site Support Analyst - CCA Charlotte](https://search-careers.gm.com/en/jobs/jr-202624854/site-support-analyst-cca-charlotte/)
+🎯 **Qualcomm** - 2 relevant new jobs:
+  • [Multiple roles in Machine Learning & Deep Learning NeurIPS 2026](https://careers.qualcomm.com/careers/job/446722098332?domain=qualcomm.com)
+  • [Senior Financial Analyst - IE-IoT](https://careers.qualcomm.com/careers/job/446722476727?domain=qualcomm.com)
 
-🎯 **Ibm** - 1 relevant new jobs:
-  • [Senior Conversational AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=148204)
+🎯 **Barclays** - 6 relevant new jobs:
+  • [2027 Customer and Digital - Data Science Summer Internship Programme Glasgow](https://search.jobs.barclays/job/glasgow/2027-customer-and-digital-data-science-summer-internship-programme-glasgow/13015/104361596960)
+  • [PBWM CLM Application Analyst](https://search.jobs.barclays/job/pune/pbwm-clm-application-analyst/13015/104361595120)
+  • [Treasury Deposits Application Analyst](https://search.jobs.barclays/job/pune/treasury-deposits-application-analyst/13015/104361595088)
+  • [Banking and Payment Application Support Analyst](https://search.jobs.barclays/job/pune/banking-and-payment-application-support-analyst/13015/104361595040)
+  • [Lending Application Support Analyst](https://search.jobs.barclays/job/pune/lending-application-support-analyst/13015/104361595024)
 
-🎯 **Delta** - 2 relevant new jobs:
-  • [Associate Data Scientist](https://delta.avature.net/en_US/careers/JobDetail/Associate-Data-Scientist/35329?jobId=35329)
-  • [Sr. Analyst, Operations Performance and Planning](https://delta.avature.net/en_US/careers/JobDetail/Sr-Analyst-Operations-Performance-and-Planning/34886?jobId=34886)
-
-🎯 **Toyota** - 2 relevant new jobs:
-  • [Cash Control Analyst MFS](https://toyota.wd503.myworkdayjobs.com/en-US/TMNA/job/Plano-Texas/Cash-Control-Analyst-MFS_10341106)
-  • [Senior Risk and Controls Analyst](https://toyota.wd503.myworkdayjobs.com/en-US/TMNA/job/Plano-Texas/Senior-Risk-and-Controls-Analyst_10340557-1)
-
-🎯 **Barclays** - 2 relevant new jobs:
-  • [Fusion Intelligence Analyst](https://search.jobs.barclays/job/henderson/fusion-intelligence-analyst/13015/104319027616)
-  • [KYC processing analyst](https://search.jobs.barclays/job/noida/kyc-processing-analyst/13015/104305601856)
-
-🎯 **Apple** - 2 relevant new jobs:
-  • [Senior Machine Learning Engineer - Ads Auction](https://jobs.apple.com/en-us/details/200698222-0836/senior-machine-learning-engineer-ads-auction?team=MLAI)
-  • [Senior Benefits Analyst - Income Protection Programs](https://jobs.apple.com/en-us/details/200695699-0836/senior-benefits-analyst-income-protection-programs?team=CORSV)
+🎯 **Apple** - 4 relevant new jobs:
+  • [Product Manager, Athena Case Management Platform - Applied Machine Learning](https://jobs.apple.com/en-us/details/200698291-0157/product-manager-athena-case-management-platform-applied-machine-learning?team=CORSV)
+  • [Sr. Machine Learning Engineer - Apple News](https://jobs.apple.com/en-us/details/200698352-0836/sr-machine-learning-engineer-apple-news?team=SFTWR)
+  • [Machine Learning Engineer - Proactive](https://jobs.apple.com/en-us/details/200698377-0836/machine-learning-engineer-proactive?team=MLAI)
+  • [Privacy-Preserving Machine Learning Researcher](https://jobs.apple.com/en-us/details/200698329-1292/privacy-preserving-machine-learning-researcher?team=MLAI)
