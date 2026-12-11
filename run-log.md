@@ -9085,3 +9085,39 @@
 | 2026-12-10 | 04:56 | Apple | 🎯 MATCH | 67 | 2 | 2 relevant found! |
 | 2026-12-10 | 04:56 | Rhoda | BASELINE | 0 | 0 | Initial scan, 0 jobs indexed |
 | 2026-12-10 | 04:56 | Aptiv | No change | 0 | 0 | - |
+| 2026-12-11 | 06:59 | Deloitte | 🎯 MATCH | 26 | 3 | 3 relevant found! (2 restricted) |
+| 2026-12-11 | 06:59 | Cisco | 🎯 MATCH | 59 | 3 | 3 relevant found! |
+| 2026-12-11 | 06:59 | Visa | No change | 0 | 0 | - |
+| 2026-12-11 | 06:59 | Global Partners | NEW | 1 | 0 | 1 new (not matching) |
+| 2026-12-11 | 06:59 | Fidelity | NEW | 12 | 0 | 12 new (not matching) |
+| 2026-12-11 | 06:59 | Synopsys | NEW | 10 | 0 | 10 new (not matching) |
+| 2026-12-11 | 06:59 | Chewy | NEW | 6 | 0 | 6 new (not matching) |
+| 2026-12-11 | 06:59 | Meta | 🎯 MATCH | 8 | 1 | 1 relevant found! |
+| 2026-12-11 | 06:59 | Cigna Healthcare | NEW | 1 | 0 | 1 new (not matching) |
+| 2026-12-11 | 06:59 | Cigna Evernorth Health Services | NEW | 3 | 0 | 3 new (not matching) |
+| 2026-12-11 | 06:59 | Elevance Health | 🎯 MATCH | 18 | 1 | 1 relevant found! |
+| 2026-12-11 | 06:59 | General Motors | NEW | 15 | 0 | 15 new (not matching) |
+| 2026-12-11 | 06:59 | Coca-Cola | No change | 0 | 0 | - |
+| 2026-12-11 | 06:59 | Intel | NEW | 14 | 0 | 14 new (not matching) |
+| 2026-12-11 | 06:59 | IBM | NEW | 1 | 0 | 1 new (not matching) |
+| 2026-12-11 | 06:59 | Morgan Stanley | 🎯 MATCH | 10 | 1 | 1 relevant found! |
+| 2026-12-11 | 06:59 | Children's Healthcare of Atlanta (CHOA) | No change | 0 | 0 | - |
+| 2026-12-11 | 06:59 | Qualcomm | 🎯 MATCH | 2 | 1 | 1 relevant found! |
+| 2026-12-11 | 06:59 | Amazon (Jobs for Grads) | No change | 0 | 0 | - |
+| 2026-12-11 | 06:59 | EY (Ernst & Young) | 🎯 MATCH | 3 | 2 | 2 relevant found! |
+| 2026-12-11 | 06:59 | GE Healthcare | NEW | 9 | 0 | 9 new (not matching) |
+| 2026-12-11 | 06:59 | Walmart | No change | 0 | 0 | - |
+| 2026-12-11 | 06:59 | Delta Air Lines | No change | 0 | 0 | - |
+| 2026-12-11 | 06:59 | Datadog | NEW | 4 | 0 | 4 new (not matching) |
+| 2026-12-11 | 06:59 | Commerce.com (BigCommerce) | No change | 0 | 0 | - |
+| 2026-12-11 | 06:59 | Paycom | BASELINE | 0 | 0 | Initial scan, 0 jobs indexed |
+| 2026-12-11 | 06:59 | Fujitsu | BASELINE | 0 | 0 | Initial scan, 0 jobs indexed |
+| 2026-12-11 | 06:59 | J.P. Morgan Chase | BASELINE | 0 | 0 | Initial scan, 0 jobs indexed |
+| 2026-12-11 | 06:59 | Toyota | NEW | 4 | 0 | 4 new (not matching) |
+| 2026-12-11 | 06:59 | Barclays | 🎯 MATCH | 11 | 1 | 1 relevant found! |
+| 2026-12-11 | 06:59 | Amadeus | BASELINE | 0 | 0 | Initial scan, 0 jobs indexed |
+| 2026-12-11 | 06:59 | Rivian | NEW | 1 | 0 | 1 new (not matching) |
+| 2026-12-11 | 06:59 | Dyna | No change | 0 | 0 | - |
+| 2026-12-11 | 06:59 | Apple | 🎯 MATCH | 64 | 4 | 4 relevant found! |
+| 2026-12-11 | 06:59 | Rhoda | BASELINE | 0 | 0 | Initial scan, 0 jobs indexed |
+| 2026-12-11 | 06:59 | Aptiv | No change | 0 | 0 | - |

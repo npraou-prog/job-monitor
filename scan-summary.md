@@ -1,57 +1,65 @@
-# Job Scan Summary - 2026-12-10
+# Job Scan Summary - 2026-12-11
 
-**New jobs today:** 440
-**Relevant new jobs:** 48
+**New jobs today:** 282
+**Relevant new jobs:** 31
 
-🎯 **Deloitte** - 3 relevant new jobs:
-  • [Cyber AI Engineer](https://apply.deloitte.com/en_US/careers/JobDetail/Cyber-AI-Engineer/377884)
-  • [Business Analyst - Strategy, Growth, and Transformation Consultant](https://apply.deloitte.com/en_US/careers/JobDetail/Business-Analyst-Strategy-Growth-and-Transformation-Consultant/377719)
-  • [Lead Data Science Engineer II, Strategic Analytics](https://apply.deloitte.com/en_US/careers/JobDetail/Lead-Data-Science-Engineer-II-Strategic-Analytics/373451)
+🎯 **Deloitte** - 5 relevant new jobs:
+  • [Epic eConsult Ambulatory Orders Analyst](https://apply.deloitte.com/en_US/careers/JobDetail/Epic-eConsult-Ambulatory-Orders-Analyst/378007)
+  • [Project Analyst, Communications - Active TS/SCI  Required - Springfield, VA](https://apply.deloitte.com/en_US/careers/JobDetail/Project-Analyst-Communications-Active-TS-SCI-Required-Springfield-VA/377969)
+  • [Cyber Threat Intel Analyst - Senior Consultant](https://apply.deloitte.com/en_US/careers/JobDetail/Cyber-Threat-Intel-Analyst-Senior-Consultant/377964)
+  • [Lead AI and Data Science Engineer II - Security Clearance Required](https://apply.deloitte.com/en_US/careers/JobDetail/Lead-AI-and-Data-Science-Engineer-II-Security-Clearance-Required/377948)
+  • [Senior AI and Data Science Engineer III - Security Clearance Required](https://apply.deloitte.com/en_US/careers/JobDetail/Senior-AI-and-Data-Science-Engineer-III-Security-Clearance-Required/377940)
 
-🎯 **Cisco** - 1 relevant new jobs:
-  • [Machine Learning Engineer](https://careers.cisco.com/global/en/job/2030824/Machine-Learning-Engineer)
+🎯 **Cisco** - 4 relevant new jobs:
+  • [CX AI Incubation and Agents Principal Machine Learning Engineer - GLOBAL](https://careers.cisco.com/global/en/job/2031571/CX-AI-Incubation-and-Agents-Principal-Machine-Learning-Engineer-GLOBAL)
+  • [Finance Analyst I (Full-Time) - Mexico](https://careers.cisco.com/global/en/job/2032694/Finance-Analyst-I-Full-Time-Mexico)
+  • [Business Analyst](https://careers.cisco.com/global/en/job/2034246/Business-Analyst)
+  • [Data Analyst](https://careers.cisco.com/global/en/job/2033732/Data-Analyst)
 
 🎯 **Fidelity** - 2 relevant new jobs:
-  • [Senior Systems Analyst](https://jobs.fidelity.com/en/jobs/2138872/senior-systems-analyst/)
-  • [Market Data Vendor Analyst](https://jobs.fidelity.com/en/jobs/2135026/market-data-vendor-analyst/)
+  • [Lead Regional Support Analyst](https://jobs.fidelity.com/en/jobs/2137764/lead-regional-support-analyst/)
+  • [Lead Regional Support Analyst](https://jobs.fidelity.com/en/jobs/2138160/lead-regional-support-analyst/)
 
-🎯 **Meta** - 2 relevant new jobs:
-  • [Research Scientist Intern, Display Optics & Photonics (PhD)](https://www.metacareers.com/profile/job_details/1816476056131136)
-  • [Research Scientist Intern, Optical Design and Fabrication (PhD)](https://www.metacareers.com/profile/job_details/989634800608919)
+🎯 **Synopsys** - 1 relevant new jobs:
+  • [Sales Commissions AnalystUnited States Off-siteCategory:Sales EnablementPosted:12/03/2026Job ID:19922](https://careers.synopsys.com/job/united-states/sales-commissions-analyst/44408/104176620256)
 
-🎯 **Cigna-Healthcare** - 26 relevant new jobs:
-  • [IT - Technical Customer Support Analyst - Cigna Healthcare](https://jobs.thecignagroup.com/us/en/job/26013192/IT-Technical-Customer-Support-Analyst-Cigna-Healthcare)
-  • [Customer Experience Analyst - Cigna Healthcare](https://jobs.thecignagroup.com/us/en/job/26014139/Customer-Experience-Analyst-Cigna-Healthcare)
-  • [Central Compliance Lead Analyst - Cigna Healthcare](https://jobs.thecignagroup.com/us/en/job/26013710/Central-Compliance-Lead-Analyst-Cigna-Healthcare)
-  • [Finance Audit Lead Analyst - Cigna Healthcare](https://jobs.thecignagroup.com/us/en/job/26013703/Finance-Audit-Lead-Analyst-Cigna-Healthcare)
-  • [Data Management Strategy & Governance Senior Analyst - Cigna Healthcare](https://jobs.thecignagroup.com/us/en/job/26013912/Data-Management-Strategy-Governance-Senior-Analyst-Cigna-Healthcare)
+🎯 **Meta** - 1 relevant new jobs:
+  • [Research Scientist Intern, Actuation Materials & Devices (PhD)](https://www.metacareers.com/profile/job_details/1510227117690776)
 
-🎯 **Elevancehealth** - 2 relevant new jobs:
-  • [Business Analyst III](https://careers.elevancehealth.com/business-analyst-iii/job/446CD57E254D431C5A7A5E52AFE08CF0)
-  • [Grievance/Appeals Analyst II](https://careers.elevancehealth.com/grievance-appeals-analyst-ii/job/FFEA41F8A68625AF2D75412F1DB499AE)
+🎯 **Cigna-Evernorth** - 2 relevant new jobs:
+  • [Technical Support Analyst - Express Scripts - Onsite](https://jobs.thecignagroup.com/us/en/job/26011787/Technical-Support-Analyst-Express-Scripts-Onsite)
+  • [Technical Support Analyst - Express Scripts - Onsite](https://jobs.thecignagroup.com/us/en/job/26011784/Technical-Support-Analyst-Express-Scripts-Onsite)
 
-🎯 **Gm** - 4 relevant new jobs:
-  • [HR Labor Relations (HR/LR) Senior Analyst - SCS Plant](https://search-careers.gm.com/en/jobs/jr-202623266/hr-labor-relations-hr-lr-senior-analyst-scs-plant/)
-  • [Senior Financial Analyst - Supplier Risk](https://search-careers.gm.com/en/jobs/jr-202624451/senior-financial-analyst-supplier-risk/)
-  • [End-to-End Supply Chain Execution Analyst](https://search-careers.gm.com/en/jobs/jr-202624261/end-to-end-supply-chain-execution-analyst/)
-  • [Demand Planning Analyst](https://search-careers.gm.com/en/jobs/jr-202625113/demand-planning-analyst/)
+🎯 **Elevancehealth** - 1 relevant new jobs:
+  • [AI Engineer](https://careers.elevancehealth.com/ai-engineer/job/6DBD3DCC8DD1C2AB9A94C17134EFC765)
 
-🎯 **Intel** - 1 relevant new jobs:
-  • [AI Applied Research Scientist](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/AI-Applied-Research-Scientist_JR0289877)
+🎯 **Gm** - 2 relevant new jobs:
+  • [Treasury Analyst](https://search-careers.gm.com/en/jobs/jr-202625294/treasury-analyst/)
+  • [Strategy and Planning Analyst](https://search-careers.gm.com/en/jobs/jr-202625179/strategy-and-planning-analyst/)
 
-🎯 **Morganstanley** - 1 relevant new jobs:
-  • [Private Wealth Management Client Relationship Analyst](https://morganstanley.eightfold.ai/careers/job/549801804505?source=mscom)
+🎯 **Morganstanley** - 3 relevant new jobs:
+  • [Research Analyst - Analyst](https://morganstanley.eightfold.ai/careers/job/549801532714?source=mscom)
+  • [Private Markets Hedging Senior Analyst / Associate](https://morganstanley.eightfold.ai/careers/job/549801810736?source=mscom)
+  • [Client Relationship Analyst](https://morganstanley.eightfold.ai/careers/job/549801837557?source=mscom)
 
 🎯 **Qualcomm** - 1 relevant new jobs:
-  • [Machine Learning, Engineer – Model Optimization & Quantization](https://careers.qualcomm.com/careers/job/446720702341?domain=qualcomm.com)
+  • [Associate Data Scientist](https://careers.qualcomm.com/careers/job/446722543799?domain=qualcomm.com)
+
+🎯 **Ey** - 2 relevant new jobs:
+  • [FSO SDC - IAM Engineer - Data - Senior Analyst](https://careers.ey.com/ey/job/Dallas-FSO-SDC-IAM-Engineer-Data-Senior-Analyst-TX-75270/1465227233/)
+  • [Government and Infrastructure - AI & Data - Ontology Analyst](https://careers.ey.com/ey/job/McLean-Government-and-Infrastructure-AI-&-Data-Ontology-Analyst-VA-22102/1463152033/)
 
 🎯 **Gehealthcare** - 1 relevant new jobs:
-  • [Senior AI Engineer](https://careers.gehealthcare.com/global/en/job/R4050750/Senior-AI-Engineer)
+  • [Associate Service Finance Analyst](https://careers.gehealthcare.com/global/en/job/R4050821/Associate-Service-Finance-Analyst)
+
+🎯 **Toyota** - 1 relevant new jobs:
+  • [Analyst - Accounting and Finance](https://toyota.wd503.myworkdayjobs.com/en-US/TMNA/job/San-Antonio-Texas/Analyst---Accounting-and-Finance_10341890-1)
 
 🎯 **Barclays** - 1 relevant new jobs:
-  • [AML SAR Analyst](https://search.jobs.barclays/job/whippany/aml-sar-analyst/13015/104389680064)
+  • [Assistant Vice President - Applied AI Engineer](https://search.jobs.barclays/job/bengaluru/assistant-vice-president-applied-ai-engineer/13015/103374215200)
 
-🎯 **Apple** - 3 relevant new jobs:
-  • [Infrastructure Finance, Senior Technical Analyst](https://jobs.apple.com/en-us/details/200697798-0836/infrastructure-finance-senior-technical-analyst?team=CORSV)
-  • [Machine Learning Engineer - Advanced Analytics, Sales & Ops Engineering](https://jobs.apple.com/en-us/details/200698021-3956/machine-learning-engineer-advanced-analytics-sales-ops-engineering?team=MLAI)
-  • [Staff Machine Learning Research Engineer, AI Evaluation Platform](https://jobs.apple.com/en-us/details/200698320-3337/staff-machine-learning-research-engineer-ai-evaluation-platform?team=SFTWR)
+🎯 **Apple** - 4 relevant new jobs:
+  • [Senior Machine Learning Engineer, Proactive - AI & Runtime Systems](https://jobs.apple.com/en-us/details/200699093-0836/senior-machine-learning-engineer-proactive-ai-runtime-systems?team=MLAI)
+  • [AIML - Machine Learning Researcher, Mid-Training for Foundation Models](https://jobs.apple.com/en-us/details/200699194-0836/aiml-machine-learning-researcher-mid-training-for-foundation-models?team=MLAI)
+  • [AIML - Sr OS Software Engineer, Evaluation](https://jobs.apple.com/en-us/details/200699189-0836/aiml-sr-os-software-engineer-evaluation?team=SFTWR)
+  • [Senior Machine Learning Engineer, Search & Knowledge Platform](https://jobs.apple.com/en-us/details/200699136-3760/senior-machine-learning-engineer-search-knowledge-platform?team=MLAI)
