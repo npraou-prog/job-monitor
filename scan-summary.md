@@ -1,65 +1,44 @@
-# Job Scan Summary - 2026-12-11
+# Job Scan Summary - 2026-12-12
 
-**New jobs today:** 282
-**Relevant new jobs:** 31
+**New jobs today:** 236
+**Relevant new jobs:** 21
 
-🎯 **Deloitte** - 5 relevant new jobs:
-  • [Epic eConsult Ambulatory Orders Analyst](https://apply.deloitte.com/en_US/careers/JobDetail/Epic-eConsult-Ambulatory-Orders-Analyst/378007)
-  • [Project Analyst, Communications - Active TS/SCI  Required - Springfield, VA](https://apply.deloitte.com/en_US/careers/JobDetail/Project-Analyst-Communications-Active-TS-SCI-Required-Springfield-VA/377969)
-  • [Cyber Threat Intel Analyst - Senior Consultant](https://apply.deloitte.com/en_US/careers/JobDetail/Cyber-Threat-Intel-Analyst-Senior-Consultant/377964)
-  • [Lead AI and Data Science Engineer II - Security Clearance Required](https://apply.deloitte.com/en_US/careers/JobDetail/Lead-AI-and-Data-Science-Engineer-II-Security-Clearance-Required/377948)
-  • [Senior AI and Data Science Engineer III - Security Clearance Required](https://apply.deloitte.com/en_US/careers/JobDetail/Senior-AI-and-Data-Science-Engineer-III-Security-Clearance-Required/377940)
+🎯 **Cisco** - 1 relevant new jobs:
+  • [Operations Analyst](https://careers.cisco.com/global/en/job/2032757/Operations-Analyst)
 
-🎯 **Cisco** - 4 relevant new jobs:
-  • [CX AI Incubation and Agents Principal Machine Learning Engineer - GLOBAL](https://careers.cisco.com/global/en/job/2031571/CX-AI-Incubation-and-Agents-Principal-Machine-Learning-Engineer-GLOBAL)
-  • [Finance Analyst I (Full-Time) - Mexico](https://careers.cisco.com/global/en/job/2032694/Finance-Analyst-I-Full-Time-Mexico)
-  • [Business Analyst](https://careers.cisco.com/global/en/job/2034246/Business-Analyst)
-  • [Data Analyst](https://careers.cisco.com/global/en/job/2033732/Data-Analyst)
-
-🎯 **Fidelity** - 2 relevant new jobs:
-  • [Lead Regional Support Analyst](https://jobs.fidelity.com/en/jobs/2137764/lead-regional-support-analyst/)
-  • [Lead Regional Support Analyst](https://jobs.fidelity.com/en/jobs/2138160/lead-regional-support-analyst/)
+🎯 **Fidelity** - 1 relevant new jobs:
+  • [Analyst Ta Operations](https://jobs.fidelity.com/en/jobs/2139042/analyst-ta-operations/)
 
 🎯 **Synopsys** - 1 relevant new jobs:
-  • [Sales Commissions AnalystUnited States Off-siteCategory:Sales EnablementPosted:12/03/2026Job ID:19922](https://careers.synopsys.com/job/united-states/sales-commissions-analyst/44408/104176620256)
-
-🎯 **Meta** - 1 relevant new jobs:
-  • [Research Scientist Intern, Actuation Materials & Devices (PhD)](https://www.metacareers.com/profile/job_details/1510227117690776)
-
-🎯 **Cigna-Evernorth** - 2 relevant new jobs:
-  • [Technical Support Analyst - Express Scripts - Onsite](https://jobs.thecignagroup.com/us/en/job/26011787/Technical-Support-Analyst-Express-Scripts-Onsite)
-  • [Technical Support Analyst - Express Scripts - Onsite](https://jobs.thecignagroup.com/us/en/job/26011784/Technical-Support-Analyst-Express-Scripts-Onsite)
+  • [Summer 2027: AI Engineering InternSunnyvale, CaliforniaCategory:Interns/TempPosted:11/30/2026Job ID:19905](https://careers.synopsys.com/job/sunnyvale/summer-2027-ai-engineering-intern/44408/104373452768)
 
 🎯 **Elevancehealth** - 1 relevant new jobs:
-  • [AI Engineer](https://careers.elevancehealth.com/ai-engineer/job/6DBD3DCC8DD1C2AB9A94C17134EFC765)
+  • [SCA Business Information Analyst I](https://careers.elevancehealth.com/sca-business-information-analyst-i/job/3C369DC3F1F7ACA83C07D3883DA7F0B1)
 
-🎯 **Gm** - 2 relevant new jobs:
-  • [Treasury Analyst](https://search-careers.gm.com/en/jobs/jr-202625294/treasury-analyst/)
-  • [Strategy and Planning Analyst](https://search-careers.gm.com/en/jobs/jr-202625179/strategy-and-planning-analyst/)
+🎯 **Gm** - 6 relevant new jobs:
+  • [SSM Global Ops COE – Reporting Analyst](https://search-careers.gm.com/en/jobs/jr-202625231/ssm-global-ops-coe-reporting-analyst/)
+  • [Senior/Data Scientist](https://search-careers.gm.com/en/jobs/jr-202625779/senior-data-scientist/)
+  • [Data Analyst - Vehicle Safety](https://search-careers.gm.com/en/jobs/jr-202625271/data-analyst-vehicle-safety/)
+  • [Senior/AI/ML Engineer](https://search-careers.gm.com/en/jobs/jr-202625776/senior-ai-ml-engineer/)
+  • [Staff Data Scientist](https://search-careers.gm.com/en/jobs/jr-202624757/staff-data-scientist/)
 
-🎯 **Morganstanley** - 3 relevant new jobs:
-  • [Research Analyst - Analyst](https://morganstanley.eightfold.ai/careers/job/549801532714?source=mscom)
-  • [Private Markets Hedging Senior Analyst / Associate](https://morganstanley.eightfold.ai/careers/job/549801810736?source=mscom)
-  • [Client Relationship Analyst](https://morganstanley.eightfold.ai/careers/job/549801837557?source=mscom)
+🎯 **Morganstanley** - 1 relevant new jobs:
+  • [Client Relationship Analyst](https://morganstanley.eightfold.ai/careers/job/549801864523?source=mscom)
 
 🎯 **Qualcomm** - 1 relevant new jobs:
-  • [Associate Data Scientist](https://careers.qualcomm.com/careers/job/446722543799?domain=qualcomm.com)
+  • [ML Engineer](https://careers.qualcomm.com/careers/job/446718541124?domain=qualcomm.com)
 
-🎯 **Ey** - 2 relevant new jobs:
-  • [FSO SDC - IAM Engineer - Data - Senior Analyst](https://careers.ey.com/ey/job/Dallas-FSO-SDC-IAM-Engineer-Data-Senior-Analyst-TX-75270/1465227233/)
-  • [Government and Infrastructure - AI & Data - Ontology Analyst](https://careers.ey.com/ey/job/McLean-Government-and-Infrastructure-AI-&-Data-Ontology-Analyst-VA-22102/1463152033/)
+🎯 **Commerce** - 1 relevant new jobs:
+  • [People Operations Analyst](https://bigcommerce.wd12.myworkdayjobs.com/en-US/Commerce/job/Austin-TX/People-Operations-Analyst_JR102926)
 
-🎯 **Gehealthcare** - 1 relevant new jobs:
-  • [Associate Service Finance Analyst](https://careers.gehealthcare.com/global/en/job/R4050821/Associate-Service-Finance-Analyst)
+🎯 **Barclays** - 3 relevant new jobs:
+  • [AML Transaction Monitoring Analyst](https://search.jobs.barclays/job/whippany/aml-transaction-monitoring-analyst/13015/104493171648)
+  • [Engineering Lead - VP Data Scientist & AI](https://search.jobs.barclays/job/whippany/engineering-lead-vp-data-scientist-and-ai/13015/104493159040)
+  • [BA4 Analyst- BUK Central Planning team](https://search.jobs.barclays/job/chennai/ba4-analyst-buk-central-planning-team/13015/104479335536)
 
-🎯 **Toyota** - 1 relevant new jobs:
-  • [Analyst - Accounting and Finance](https://toyota.wd503.myworkdayjobs.com/en-US/TMNA/job/San-Antonio-Texas/Analyst---Accounting-and-Finance_10341890-1)
-
-🎯 **Barclays** - 1 relevant new jobs:
-  • [Assistant Vice President - Applied AI Engineer](https://search.jobs.barclays/job/bengaluru/assistant-vice-president-applied-ai-engineer/13015/103374215200)
-
-🎯 **Apple** - 4 relevant new jobs:
-  • [Senior Machine Learning Engineer, Proactive - AI & Runtime Systems](https://jobs.apple.com/en-us/details/200699093-0836/senior-machine-learning-engineer-proactive-ai-runtime-systems?team=MLAI)
-  • [AIML - Machine Learning Researcher, Mid-Training for Foundation Models](https://jobs.apple.com/en-us/details/200699194-0836/aiml-machine-learning-researcher-mid-training-for-foundation-models?team=MLAI)
-  • [AIML - Sr OS Software Engineer, Evaluation](https://jobs.apple.com/en-us/details/200699189-0836/aiml-sr-os-software-engineer-evaluation?team=SFTWR)
-  • [Senior Machine Learning Engineer, Search & Knowledge Platform](https://jobs.apple.com/en-us/details/200699136-3760/senior-machine-learning-engineer-search-knowledge-platform?team=MLAI)
+🎯 **Apple** - 5 relevant new jobs:
+  • [AIML Search Architect - Services Special Projects](https://jobs.apple.com/en-us/details/200699228-0836/aiml-search-architect-services-special-projects?team=SFTWR)
+  • [AI/ML Engineering, Retail & Marcom Engineering](https://jobs.apple.com/en-us/details/200698338-3956/ai-ml-engineering-retail-marcom-engineering?team=CORSV)
+  • [Senior Machine Learning Engineer - Ads Bidding & Pacing](https://jobs.apple.com/en-us/details/200698229-0836/senior-machine-learning-engineer-ads-bidding-pacing?team=MLAI)
+  • [Devices HW Tools and AI Engineer](https://jobs.apple.com/en-us/details/200699315-0836/devices-hw-tools-and-ai-engineer?team=HRDWR)
+  • [Senior Financial Associate/Analyst](https://jobs.apple.com/en-us/details/200698626-0836/senior-financial-associate-analyst?team=CORSV)
