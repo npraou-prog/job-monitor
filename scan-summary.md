@@ -1,10 +1,12 @@
-# Job Scan Summary - 2026-12-13
+# Job Scan Summary - 2026-12-14
 
-**New jobs today:** 42
-**Relevant new jobs:** 2
+**New jobs today:** 41
+**Relevant new jobs:** 4
 
 🎯 **Cisco** - 1 relevant new jobs:
-  • [Business Systems Analyst - Service Supply Chain Logistics, Compliance and Finance](https://careers.cisco.com/global/en/job/2031349/Business-Systems-Analyst-Service-Supply-Chain-Logistics-Compliance-and-Finance)
+  • [Financial Controls & Compliance Senior Analyst](https://careers.cisco.com/global/en/job/2032532/Financial-Controls-Compliance-Senior-Analyst)
 
-🎯 **Intel** - 1 relevant new jobs:
-  • [Advanced Packaging TD/Substrate Finance Analyst](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Advanced-Packaging-TD-Substrate-Finance-Analyst_JR0290038)
+🎯 **Fidelity** - 3 relevant new jobs:
+  • [Sustainability Analyst](https://jobs.fidelity.com/en/jobs/2139187/sustainability-analyst/)
+  • [Associate Analyst Custody Operations](https://jobs.fidelity.com/en/jobs/2136634/associate-analyst-custody-operations/)
+  • [Audit Senior Analyst](https://jobs.fidelity.com/en/jobs/2138252/audit-senior-analyst/)

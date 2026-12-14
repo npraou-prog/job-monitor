@@ -9193,3 +9193,39 @@
 | 2026-12-13 | 05:30 | Apple | NEW | 1 | 0 | 1 new (not matching) |
 | 2026-12-13 | 05:30 | Rhoda | BASELINE | 0 | 0 | Initial scan, 0 jobs indexed |
 | 2026-12-13 | 05:30 | Aptiv | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Deloitte | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Cisco | 🎯 MATCH | 16 | 1 | 1 relevant found! |
+| 2026-12-14 | 04:51 | Visa | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Global Partners | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Fidelity | 🎯 MATCH | 19 | 2 | 2 relevant found! |
+| 2026-12-14 | 04:51 | Synopsys | NEW | 1 | 0 | 1 new (not matching) |
+| 2026-12-14 | 04:51 | Chewy | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Meta | NEW | 4 | 0 | 4 new (not matching) |
+| 2026-12-14 | 04:51 | Cigna Healthcare | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Cigna Evernorth Health Services | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Elevance Health | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | General Motors | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Coca-Cola | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Intel | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | IBM | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Morgan Stanley | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Children's Healthcare of Atlanta (CHOA) | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Qualcomm | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Amazon (Jobs for Grads) | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | EY (Ernst & Young) | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | GE Healthcare | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Walmart | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Delta Air Lines | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Datadog | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Commerce.com (BigCommerce) | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Paycom | BASELINE | 0 | 0 | Initial scan, 0 jobs indexed |
+| 2026-12-14 | 04:51 | Fujitsu | BASELINE | 0 | 0 | Initial scan, 0 jobs indexed |
+| 2026-12-14 | 04:51 | J.P. Morgan Chase | BASELINE | 0 | 0 | Initial scan, 0 jobs indexed |
+| 2026-12-14 | 04:51 | Toyota | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Barclays | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Amadeus | BASELINE | 0 | 0 | Initial scan, 0 jobs indexed |
+| 2026-12-14 | 04:51 | Rivian | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Dyna | No change | 0 | 0 | - |
+| 2026-12-14 | 04:51 | Apple | NEW | 1 | 0 | 1 new (not matching) |
+| 2026-12-14 | 04:51 | Rhoda | BASELINE | 0 | 0 | Initial scan, 0 jobs indexed |
+| 2026-12-14 | 04:51 | Aptiv | No change | 0 | 0 | - |
