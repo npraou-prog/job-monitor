@@ -1,31 +1,29 @@
-# Job Scan Summary - 2026-12-17
+# Job Scan Summary - 2026-12-18
 
-**New jobs today:** 167
+**New jobs today:** 239
 **Relevant new jobs:** 13
 
-🎯 **Deloitte** - 3 relevant new jobs:
-  • [Project - Analyst, AI Tool Adoption Strategy, Growth, and Transformation](https://apply.deloitte.com/en_US/careers/JobDetail/Project-Analyst-AI-Tool-Adoption-Strategy-Growth-and-Transformation/378947)
-  • [PMO Analyst](https://apply.deloitte.com/en_US/careers/JobDetail/PMO-Analyst/378937)
-  • [Data Scientist](https://apply.deloitte.com/en_US/careers/JobDetail/Data-Scientist/378702)
+🎯 **Meta** - 2 relevant new jobs:
+  • [Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)](https://www.metacareers.com/profile/job_details/2700681457060166)
+  • [Research Scientist - Provenance (FAIR, Paris)](https://www.metacareers.com/profile/job_details/1030344333459517)
 
-🎯 **Fidelity** - 2 relevant new jobs:
-  • [Senior Business Analyst](https://jobs.fidelity.com/en/jobs/2137594/senior-business-analyst/)
-  • [It Audit Senior Analyst](https://jobs.fidelity.com/en/jobs/2137953/it-audit-senior-analyst/)
-
-🎯 **Meta** - 1 relevant new jobs:
-  • [AI Research Scientist - FAIR Multilingual Audio](https://www.metacareers.com/profile/job_details/2115329859097811)
-
-🎯 **Elevancehealth** - 1 relevant new jobs:
-  • [AI Engineer](https://careers.elevancehealth.com/ai-engineer/job/2833BBC40FB7D671D1294A6C6FB13149)
+🎯 **Gm** - 2 relevant new jobs:
+  • [Senior ML/AI Engineer — Optimization and AI Applications](https://search-careers.gm.com/en/jobs/jr-202625718/senior-ml-ai-engineer-optimization-and-ai-applications/)
+  • [Human Resources analyst](https://search-careers.gm.com/en/jobs/jr-202625254/human-resources-analyst/)
 
 🎯 **Morganstanley** - 1 relevant new jobs:
-  • [Senior Analyst, Strategy, Data Analytics & Transformation (VP level)](https://morganstanley.eightfold.ai/careers/job/549801668518?source=mscom)
+  • [MSIM — Asset-Backed Finance — Investment Analyst/Associate](https://morganstanley.eightfold.ai/careers/job/549802026146?source=mscom)
 
-🎯 **Datadog** - 1 relevant new jobs:
-  • [Legal Operations Analyst](https://boards.greenhouse.io/datadog/jobs/8494463)
+🎯 **Toyota** - 1 relevant new jobs:
+  • [Senior Payroll Analyst](https://toyota.wd503.myworkdayjobs.com/en-US/TMNA/job/Plano-Texas/Senior-Payroll-Analyst_10341626)
 
-🎯 **Barclays** - 4 relevant new jobs:
-  • [2027 Operations Analyst Degree Apprenticeship Programme London](https://search.jobs.barclays/job/london/2027-operations-analyst-degree-apprenticeship-programme-london/13015/100411085168)
-  • [Operations Analyst](https://search.jobs.barclays/job/istanbul/operations-analyst/13015/104727837728)
-  • [Analyst - Reporting & Insights](https://search.jobs.barclays/job/gurugram/analyst-reporting-and-insights/13015/104727837568)
-  • [Data Security Governance Analyst](https://search.jobs.barclays/job/pune/data-security-governance-analyst/13015/104727837328)
+🎯 **Barclays** - 5 relevant new jobs:
+  • [Treasury Hedge Accounting Analyst](https://search.jobs.barclays/job/noida/treasury-hedge-accounting-analyst/13015/104377345888)
+  • [Senior Business Analyst](https://search.jobs.barclays/job/glasgow/senior-business-analyst/13015/104770372576)
+  • [Post Trade Services Analyst](https://search.jobs.barclays/job/glasgow/post-trade-services-analyst/13015/104770371952)
+  • [Investor Relations Analyst - 9 Month FTC](https://search.jobs.barclays/job/london/investor-relations-analyst-9-month-ftc/13015/104770370496)
+  • [Lead Data Analyst](https://search.jobs.barclays/job/glasgow/lead-data-analyst/13015/100174966304)
+
+🎯 **Apple** - 2 relevant new jobs:
+  • [Senior Infrastructure Intelligence Analyst, Infrastructure Services](https://jobs.apple.com/en-us/details/200701006-3956/senior-infrastructure-intelligence-analyst-infrastructure-services?team=CORSV)
+  • [Sr. Machine Learning Engineer, Siri Global](https://jobs.apple.com/en-us/details/200701159-3337/sr-machine-learning-engineer-siri-global?team=MLAI)
