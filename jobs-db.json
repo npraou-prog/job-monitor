@@ -53902,6 +53902,251 @@
         "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Front-Office-Team-Lead-Strategy-Growth-and-Transformation-Senior-Consultant/377607",
         "firstSeen": "2026-12-22T20:16:16.419413",
         "restrictions": []
+      },
+      "379329": {
+        "id": "379329",
+        "title": "Senior Databricks Engineer III",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Databricks-Engineer-III/379329",
+        "firstSeen": "2026-12-23T19:48:29.332196",
+        "restrictions": []
+      },
+      "379328": {
+        "id": "379328",
+        "title": "Specialist, Talent Acquisition, A&A Campus Recruiter",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Specialist-Talent-Acquisition-A-A-Campus-Recruiter/379328",
+        "firstSeen": "2026-12-23T19:48:29.332222",
+        "restrictions": []
+      },
+      "379326": {
+        "id": "379326",
+        "title": "Forward Deployed Engineer, Microsoft AI & Data",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Forward-Deployed-Engineer-Microsoft-AI-Data/379326",
+        "firstSeen": "2026-12-23T19:48:29.332236",
+        "restrictions": []
+      },
+      "379323": {
+        "id": "379323",
+        "title": "Cyber Security Data Analytics Consultant",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Cyber-Security-Data-Analytics-Consultant/379323",
+        "firstSeen": "2026-12-23T19:48:29.332248",
+        "restrictions": []
+      },
+      "379322": {
+        "id": "379322",
+        "title": "Workday AMS Manager, HCM Optimization",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Workday-AMS-Manager-HCM-Optimization/379322",
+        "firstSeen": "2026-12-23T19:48:29.332258",
+        "restrictions": []
+      },
+      "379320": {
+        "id": "379320",
+        "title": "Project - Managed Services Engineer III",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Managed-Services-Engineer-III/379320",
+        "firstSeen": "2026-12-23T19:48:29.332268",
+        "restrictions": []
+      },
+      "379319": {
+        "id": "379319",
+        "title": "Penetration Tester Senior Consultant",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Penetration-Tester-Senior-Consultant/379319",
+        "firstSeen": "2026-12-23T19:48:29.332278",
+        "restrictions": []
+      },
+      "379318": {
+        "id": "379318",
+        "title": "Penetration Tester Consultant",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Penetration-Tester-Consultant/379318",
+        "firstSeen": "2026-12-23T19:48:29.332292",
+        "restrictions": []
+      },
+      "379317": {
+        "id": "379317",
+        "title": "Delivery Consultant, UX Design",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Consultant-UX-Design/379317",
+        "firstSeen": "2026-12-23T19:48:29.332303",
+        "restrictions": []
+      },
+      "379315": {
+        "id": "379315",
+        "title": "Databricks Forward Deployed Engineer - GPS",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Databricks-Forward-Deployed-Engineer-GPS/379315",
+        "firstSeen": "2026-12-23T19:48:29.332313",
+        "restrictions": []
+      },
+      "379313": {
+        "id": "379313",
+        "title": "Senior Palantir Forward Deployed Engineer - GPS",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Palantir-Forward-Deployed-Engineer-GPS/379313",
+        "firstSeen": "2026-12-23T19:48:30.912700",
+        "restrictions": []
+      },
+      "379312": {
+        "id": "379312",
+        "title": "Lead Palantir Forward Deployed Engineer - GPS",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Lead-Palantir-Forward-Deployed-Engineer-GPS/379312",
+        "firstSeen": "2026-12-23T19:48:30.912721",
+        "restrictions": []
+      },
+      "379310": {
+        "id": "379310",
+        "title": "Databricks Associate Forward Deployed Engineer - GPS",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Databricks-Associate-Forward-Deployed-Engineer-GPS/379310",
+        "firstSeen": "2026-12-23T19:48:30.912731",
+        "restrictions": []
+      },
+      "379309": {
+        "id": "379309",
+        "title": "Cryptographer Senior Consultant",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Cryptographer-Senior-Consultant/379309",
+        "firstSeen": "2026-12-23T19:48:30.912739",
+        "restrictions": []
+      },
+      "379308": {
+        "id": "379308",
+        "title": "Senior Databricks Forward Deployed Engineer - GPS",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Databricks-Forward-Deployed-Engineer-GPS/379308",
+        "firstSeen": "2026-12-23T19:48:30.912748",
+        "restrictions": []
+      },
+      "379307": {
+        "id": "379307",
+        "title": "Palantir Associate Forward Deployed Engineer - GPS",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Palantir-Associate-Forward-Deployed-Engineer-GPS/379307",
+        "firstSeen": "2026-12-23T19:48:30.912757",
+        "restrictions": []
+      },
+      "379305": {
+        "id": "379305",
+        "title": "Lead Databricks Forward Deployed Engineer - GPS",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Lead-Databricks-Forward-Deployed-Engineer-GPS/379305",
+        "firstSeen": "2026-12-23T19:48:30.912765",
+        "restrictions": []
+      },
+      "379304": {
+        "id": "379304",
+        "title": "Palantir Forward Deployed Engineer - GPS",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Palantir-Forward-Deployed-Engineer-GPS/379304",
+        "firstSeen": "2026-12-23T19:48:30.912774",
+        "restrictions": []
+      },
+      "379300": {
+        "id": "379300",
+        "title": "Internal Services - Intern - Legal - Summer 2027",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Intern-Legal-Summer-2027/379300",
+        "firstSeen": "2026-12-23T19:48:30.912782",
+        "restrictions": []
+      },
+      "379299": {
+        "id": "379299",
+        "title": "Oracle Applications  Senior Forward Deployed Engineer - GPS",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Oracle-Applications-Senior-Forward-Deployed-Engineer-GPS/379299",
+        "firstSeen": "2026-12-23T19:48:30.912791",
+        "restrictions": []
+      },
+      "379292": {
+        "id": "379292",
+        "title": "Forward Deployed Engineer, Frontier GenAI",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Forward-Deployed-Engineer-Frontier-GenAI/379292",
+        "firstSeen": "2026-12-23T19:48:32.531505",
+        "restrictions": []
+      },
+      "379270": {
+        "id": "379270",
+        "title": "Sr. Cloud & Cyber Data Engineer",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Sr-Cloud-Cyber-Data-Engineer/379270",
+        "firstSeen": "2026-12-23T19:48:32.531525",
+        "restrictions": []
+      },
+      "379269": {
+        "id": "379269",
+        "title": "Data Management Engineer II/Jr. Functional Requirement & Testing Analyst",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Data-Management-Engineer-II-Jr-Functional-Requirement-Testing-Analyst/379269",
+        "firstSeen": "2026-12-23T19:48:32.531536",
+        "restrictions": []
+      },
+      "379267": {
+        "id": "379267",
+        "title": "Lead AI & Solution Architect",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Lead-AI-Solution-Architect/379267",
+        "firstSeen": "2026-12-23T19:48:32.531544",
+        "restrictions": []
+      },
+      "379260": {
+        "id": "379260",
+        "title": "Workday Integration AI Senior Consultant",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Workday-Integration-AI-Senior-Consultant/379260",
+        "firstSeen": "2026-12-23T19:48:32.531553",
+        "restrictions": []
+      },
+      "379259": {
+        "id": "379259",
+        "title": "Lead Managed Services Engineer II",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Lead-Managed-Services-Engineer-II/379259",
+        "firstSeen": "2026-12-23T19:48:32.531561",
+        "restrictions": []
+      },
+      "379189": {
+        "id": "379189",
+        "title": "ForgeRock/Ping Security Engineer III, Senior Consultant",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/ForgeRock-Ping-Security-Engineer-III-Senior-Consultant/379189",
+        "firstSeen": "2026-12-23T19:48:37.088048",
+        "restrictions": []
+      },
+      "379176": {
+        "id": "379176",
+        "title": "Sales Executive Manager, Databricks",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Sales-Executive-Manager-Databricks/379176",
+        "firstSeen": "2026-12-23T19:48:38.631681",
+        "restrictions": []
+      },
+      "379125": {
+        "id": "379125",
+        "title": "Healthcare Program & Policy Senior Consultant",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Healthcare-Program-Policy-Senior-Consultant/379125",
+        "firstSeen": "2026-12-23T19:48:40.100746",
+        "restrictions": []
+      },
+      "379116": {
+        "id": "379116",
+        "title": "Vice President Sales Executive, Google",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Vice-President-Sales-Executive-Google/379116",
+        "firstSeen": "2026-12-23T19:48:40.100770",
+        "restrictions": []
+      },
+      "379113": {
+        "id": "379113",
+        "title": "Associate, Risk and Compliance",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Associate-Risk-and-Compliance/379113",
+        "firstSeen": "2026-12-23T19:48:40.100783",
+        "restrictions": []
+      },
+      "379103": {
+        "id": "379103",
+        "title": "Business Analyst - Senior Consultant - Strategy, Growth and Transformation",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Business-Analyst-Senior-Consultant-Strategy-Growth-and-Transformation/379103",
+        "firstSeen": "2026-12-23T19:48:40.100795",
+        "restrictions": []
+      },
+      "379087": {
+        "id": "379087",
+        "title": "Vice President, Sales Executive-Anthropic-GPS - C_MAT",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Vice-President-Sales-Executive-Anthropic-GPS-C-MAT/379087",
+        "firstSeen": "2026-12-23T19:48:41.638859",
+        "restrictions": []
+      },
+      "379075": {
+        "id": "379075",
+        "title": "Vice President, Sales Executive-Palantir-GPS - C_MAT",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Vice-President-Sales-Executive-Palantir-GPS-C-MAT/379075",
+        "firstSeen": "2026-12-23T19:48:43.150898",
+        "restrictions": []
+      },
+      "375415": {
+        "id": "375415",
+        "title": "Microsoft Identity EntraID Consultant",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Microsoft-Identity-EntraID-Consultant/375415",
+        "firstSeen": "2026-12-23T19:49:53.616129",
+        "restrictions": []
       }
     },
     "cisco": {
@@ -116942,6 +117187,216 @@
         "url": "https://careers.cisco.com/global/en/job/2035190/Account-Executive-Splunk-Commercial-Remote-Georgia",
         "firstSeen": "2026-12-22T20:27:35.343508",
         "restrictions": []
+      },
+      "2035362": {
+        "id": "2035362",
+        "title": "Software Solutions Engineer II (Full Time) - United States",
+        "url": "https://careers.cisco.com/global/en/job/2035362/Software-Solutions-Engineer-II-Full-Time-United-States",
+        "firstSeen": "2026-12-23T19:52:08.336453",
+        "restrictions": []
+      },
+      "2034310": {
+        "id": "2034310",
+        "title": "Business Operations Manager",
+        "url": "https://careers.cisco.com/global/en/job/2034310/Business-Operations-Manager",
+        "firstSeen": "2026-12-23T19:52:08.349442",
+        "restrictions": []
+      },
+      "2030909": {
+        "id": "2030909",
+        "title": "IT Software Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2030909/IT-Software-Engineer",
+        "firstSeen": "2026-12-23T19:52:13.126529",
+        "restrictions": []
+      },
+      "2034055": {
+        "id": "2034055",
+        "title": "Business Operations Manager (Onsite)",
+        "url": "https://careers.cisco.com/global/en/job/2034055/Business-Operations-Manager-Onsite",
+        "firstSeen": "2026-12-23T19:52:13.132997",
+        "restrictions": []
+      },
+      "2029999": {
+        "id": "2029999",
+        "title": "Software Engineering Technical Leader",
+        "url": "https://careers.cisco.com/global/en/job/2029999/Software-Engineering-Technical-Leader",
+        "firstSeen": "2026-12-23T19:52:34.925496",
+        "restrictions": []
+      },
+      "2035215": {
+        "id": "2035215",
+        "title": "Field CTO - Splunk (Remote)",
+        "url": "https://careers.cisco.com/global/en/job/2035215/Field-CTO-Splunk-Remote",
+        "firstSeen": "2026-12-23T19:52:52.984861",
+        "restrictions": []
+      },
+      "2035513": {
+        "id": "2035513",
+        "title": "Associate Solutions Engineer (Full Time) \u2013 Mexico",
+        "url": "https://careers.cisco.com/global/en/job/2035513/Associate-Solutions-Engineer-Full-Time-Mexico",
+        "firstSeen": "2026-12-23T19:52:57.958547",
+        "restrictions": []
+      },
+      "2035511": {
+        "id": "2035511",
+        "title": "Associate Solutions Engineer (Full Time) \u2013 Canada",
+        "url": "https://careers.cisco.com/global/en/job/2035511/Associate-Solutions-Engineer-Full-Time-Canada",
+        "firstSeen": "2026-12-23T19:53:06.644652",
+        "restrictions": []
+      },
+      "2033185": {
+        "id": "2033185",
+        "title": "Software Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2033185/Software-Engineer",
+        "firstSeen": "2026-12-23T19:53:37.266795",
+        "restrictions": []
+      },
+      "2030728": {
+        "id": "2030728",
+        "title": "Database Reliability Engineer (ElasticSearch/OpenSearch)",
+        "url": "https://careers.cisco.com/global/en/job/2030728/Database-Reliability-Engineer-ElasticSearch-OpenSearch",
+        "firstSeen": "2026-12-23T19:53:42.208056",
+        "restrictions": []
+      },
+      "2035502": {
+        "id": "2035502",
+        "title": "Associate Solutions Engineer (Full Time) \u2013 United States",
+        "url": "https://careers.cisco.com/global/en/job/2035502/Associate-Solutions-Engineer-Full-Time-United-States",
+        "firstSeen": "2026-12-23T19:53:42.214369",
+        "restrictions": []
+      },
+      "2033903": {
+        "id": "2033903",
+        "title": "Employee Relations Consultant",
+        "url": "https://careers.cisco.com/global/en/job/2033903/Employee-Relations-Consultant",
+        "firstSeen": "2026-12-23T19:59:55.697702",
+        "restrictions": []
+      },
+      "2034934": {
+        "id": "2034934",
+        "title": "Software Developer - Meraki Dashboard (Hybrid)",
+        "url": "https://careers.cisco.com/global/en/job/2034934/Software-Developer-Meraki-Dashboard-Hybrid",
+        "firstSeen": "2026-12-23T19:59:55.704058",
+        "restrictions": []
+      },
+      "2033676": {
+        "id": "2033676",
+        "title": "Marketing Manager",
+        "url": "https://careers.cisco.com/global/en/job/2033676/Marketing-Manager",
+        "firstSeen": "2026-12-23T19:59:55.717553",
+        "restrictions": []
+      },
+      "2031341": {
+        "id": "2031341",
+        "title": "Security Technical Account Manager - Splunk",
+        "url": "https://careers.cisco.com/global/en/job/2031341/Security-Technical-Account-Manager-Splunk",
+        "firstSeen": "2026-12-23T19:59:55.723521",
+        "restrictions": []
+      },
+      "2035152": {
+        "id": "2035152",
+        "title": "Account Executive - Architecture",
+        "url": "https://careers.cisco.com/global/en/job/2035152/Account-Executive-Architecture",
+        "firstSeen": "2026-12-23T19:59:59.864454",
+        "restrictions": []
+      },
+      "2034361": {
+        "id": "2034361",
+        "title": "Geo Solutions Engineer, Splunk",
+        "url": "https://careers.cisco.com/global/en/job/2034361/Geo-Solutions-Engineer-Splunk",
+        "firstSeen": "2026-12-23T19:59:59.876647",
+        "restrictions": []
+      },
+      "2033159": {
+        "id": "2033159",
+        "title": "Business Analysis Manager",
+        "url": "https://careers.cisco.com/global/en/job/2033159/Business-Analysis-Manager",
+        "firstSeen": "2026-12-23T19:59:59.885180",
+        "restrictions": []
+      },
+      "2034200": {
+        "id": "2034200",
+        "title": "Technical Leader \u2013 SRE & Cloud Infrastructure | Kubernetes, AWS/GCP, Python from 10+ Years",
+        "url": "https://careers.cisco.com/global/en/job/2034200/Technical-Leader-SRE-Cloud-Infrastructure-Kubernetes-AWS-GCP-Python-from-10-Years",
+        "firstSeen": "2026-12-23T19:59:59.890953",
+        "restrictions": []
+      },
+      "2034303": {
+        "id": "2034303",
+        "title": "Senior Site Reliability Engineer \u2013 Python/Go, AWS, Cloud Infrastructure & Observability from 4+ Years",
+        "url": "https://careers.cisco.com/global/en/job/2034303/Senior-Site-Reliability-Engineer-Python-Go-AWS-Cloud-Infrastructure-Observability-from-4-Years",
+        "firstSeen": "2026-12-23T20:00:04.332951",
+        "restrictions": []
+      },
+      "2035453": {
+        "id": "2035453",
+        "title": "EU Governmental Affairs Intern - Brussels",
+        "url": "https://careers.cisco.com/global/en/job/2035453/EU-Governmental-Affairs-Intern-Brussels",
+        "firstSeen": "2026-12-23T20:00:04.358148",
+        "restrictions": []
+      },
+      "2034300": {
+        "id": "2034300",
+        "title": "Senior Site Reliability Engineer \u2013 Kubernetes, AWS, Kafka & Cassandra from 7+ Years",
+        "url": "https://careers.cisco.com/global/en/job/2034300/Senior-Site-Reliability-Engineer-Kubernetes-AWS-Kafka-Cassandra-from-7-Years",
+        "firstSeen": "2026-12-23T20:00:08.149648",
+        "restrictions": []
+      },
+      "2033062": {
+        "id": "2033062",
+        "title": "Security Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2033062/Security-Engineer",
+        "firstSeen": "2026-12-23T20:00:08.174958",
+        "restrictions": []
+      },
+      "2033063": {
+        "id": "2033063",
+        "title": "Security Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2033063/Security-Engineer",
+        "firstSeen": "2026-12-23T20:00:08.181656",
+        "restrictions": []
+      },
+      "2034067": {
+        "id": "2034067",
+        "title": "Software QA Engineer \u2013 Agentic AI, LLM Testing & Python Automation from 5+ Years",
+        "url": "https://careers.cisco.com/global/en/job/2034067/Software-QA-Engineer-Agentic-AI-LLM-Testing-Python-Automation-from-5-Years",
+        "firstSeen": "2026-12-23T20:00:08.187908",
+        "restrictions": []
+      },
+      "2034337": {
+        "id": "2034337",
+        "title": "Site Reliability Engineer \u2013 Observability, AWS/GCP, Kubernetes, Python/Golang from 5+ Years",
+        "url": "https://careers.cisco.com/global/en/job/2034337/Site-Reliability-Engineer-Observability-AWS-GCP-Kubernetes-Python-Golang-from-5-Years",
+        "firstSeen": "2026-12-23T20:00:08.194312",
+        "restrictions": []
+      },
+      "2035546": {
+        "id": "2035546",
+        "title": "Junior Software Engineer - Slovakia",
+        "url": "https://careers.cisco.com/global/en/job/2035546/Junior-Software-Engineer-Slovakia",
+        "firstSeen": "2026-12-23T20:00:12.090151",
+        "restrictions": []
+      },
+      "2035358": {
+        "id": "2035358",
+        "title": "Software Developer - Meraki Dashboard - Agentic Ops (Hybrid)",
+        "url": "https://careers.cisco.com/global/en/job/2035358/Software-Developer-Meraki-Dashboard-Agentic-Ops-Hybrid",
+        "firstSeen": "2026-12-23T20:00:12.104483",
+        "restrictions": []
+      },
+      "2035357": {
+        "id": "2035357",
+        "title": "Software Developer - Meraki Dashboard - Backend (Remote)",
+        "url": "https://careers.cisco.com/global/en/job/2035357/Software-Developer-Meraki-Dashboard-Backend-Remote",
+        "firstSeen": "2026-12-23T20:00:12.118748",
+        "restrictions": []
+      },
+      "2035514": {
+        "id": "2035514",
+        "title": "Associate Solutions Engineer (Full Time) \u2013 Brazil",
+        "url": "https://careers.cisco.com/global/en/job/2035514/Associate-Solutions-Engineer-Full-Time-Brazil",
+        "firstSeen": "2026-12-23T20:00:12.124854",
+        "restrictions": []
       }
     },
     "visa": {
@@ -154501,6 +154956,62 @@
         "url": "https://jobs.fidelity.com/en/jobs/2139378/senior-manager-wealth-brokerage-external-communications/",
         "firstSeen": "2026-12-22T20:28:50.612556",
         "restrictions": []
+      },
+      "2140190": {
+        "id": "2140190",
+        "title": "Wealth Planner Highland Park Il",
+        "url": "https://jobs.fidelity.com/en/jobs/2140190/wealth-planner-highland-park-il/",
+        "firstSeen": "2026-12-23T20:01:32.216395",
+        "restrictions": []
+      },
+      "2139784": {
+        "id": "2139784",
+        "title": "Target Date Funds Portfolio Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2139784/target-date-funds-portfolio-manager/",
+        "firstSeen": "2026-12-23T20:01:32.220144",
+        "restrictions": []
+      },
+      "2137637": {
+        "id": "2137637",
+        "title": "Financial Consultant Jacksonville Fl",
+        "url": "https://jobs.fidelity.com/en/jobs/2137637/financial-consultant-jacksonville-fl/",
+        "firstSeen": "2026-12-23T20:01:32.221951",
+        "restrictions": []
+      },
+      "2139571": {
+        "id": "2139571",
+        "title": "Senior Finops Associate",
+        "url": "https://jobs.fidelity.com/en/jobs/2139571/senior-finops-associate/",
+        "firstSeen": "2026-12-23T20:01:32.223783",
+        "restrictions": []
+      },
+      "2138009": {
+        "id": "2138009",
+        "title": "Analyst Loan Operations",
+        "url": "https://jobs.fidelity.com/en/jobs/2138009/analyst-loan-operations/",
+        "firstSeen": "2026-12-23T20:01:32.225567",
+        "restrictions": []
+      },
+      "2139581": {
+        "id": "2139581",
+        "title": "Senior Finops Associate",
+        "url": "https://jobs.fidelity.com/en/jobs/2139581/senior-finops-associate/",
+        "firstSeen": "2026-12-23T20:01:32.227311",
+        "restrictions": []
+      },
+      "2138451": {
+        "id": "2138451",
+        "title": "Senior Data Analyst Data Strategy Governance",
+        "url": "https://jobs.fidelity.com/en/jobs/2138451/senior-data-analyst-data-strategy-governance/",
+        "firstSeen": "2026-12-23T20:01:32.234267",
+        "restrictions": []
+      },
+      "2133540": {
+        "id": "2133540",
+        "title": "Associate",
+        "url": "https://jobs.fidelity.com/en/jobs/2133540/associate/",
+        "firstSeen": "2026-12-23T20:01:32.249311",
+        "restrictions": []
       }
     },
     "synopsys": {
@@ -170399,6 +170910,83 @@
         "url": "https://careers.synopsys.com/job/shanghai/haps-prototyping-application-engineering-intern/44408/104915812880",
         "firstSeen": "2026-12-22T21:09:52.490710",
         "restrictions": []
+      },
+      "104970110912": {
+        "id": "104970110912",
+        "title": "R&D Engineering, Staff EngineerNoida, IndiaCategory:EngineeringPosted:12/22/2026Job ID:20130",
+        "url": "https://careers.synopsys.com/job/noida/r-and-d-engineering-staff-engineer/44408/104970110912",
+        "firstSeen": "2026-12-23T20:42:34.505137",
+        "restrictions": []
+      },
+      "104962214448": {
+        "id": "104962214448",
+        "title": "Sr Software Engineer, EDA R&DNoida, IndiaCategory:EngineeringPosted:12/22/2026Job ID:20204",
+        "url": "https://careers.synopsys.com/job/noida/sr-software-engineer-eda-r-and-d/44408/104962214448",
+        "firstSeen": "2026-12-23T20:42:34.505201",
+        "restrictions": []
+      },
+      "104962214320": {
+        "id": "104962214320",
+        "title": "Staff Engineer, Design Verification - High-Speed Interface IPBengaluru, IndiaCategory:EngineeringPosted:12/22/2026Job ID:20522",
+        "url": "https://careers.synopsys.com/job/bengaluru/staff-engineer-design-verification-high-speed-interface-ip/44408/104962214320",
+        "firstSeen": "2026-12-23T20:42:34.505234",
+        "restrictions": []
+      },
+      "104956741776": {
+        "id": "104956741776",
+        "title": "Layout Design, Sr Engineer ( Standard Cell )Bengaluru, IndiaCategory:EngineeringPosted:12/22/2026Job ID:20518",
+        "url": "https://careers.synopsys.com/job/bengaluru/layout-design-sr-engineer-standard-cell/44408/104956741776",
+        "firstSeen": "2026-12-23T20:42:34.505271",
+        "restrictions": []
+      },
+      "104956741760": {
+        "id": "104956741760",
+        "title": "Applications Engineering, Sr Staff Engineer STA PrimeTimeBengaluru, IndiaCategory:EngineeringPosted:12/22/2026Job ID:20322",
+        "url": "https://careers.synopsys.com/job/bengaluru/applications-engineering-sr-staff-engineer-sta-primetime/44408/104956741760",
+        "firstSeen": "2026-12-23T20:42:34.505294",
+        "restrictions": []
+      },
+      "104956741744": {
+        "id": "104956741744",
+        "title": "ASIC Verification, Sr Staff Engineer (high speed interface)Hyderabad, IndiaCategory:EngineeringPosted:12/22/2026Job ID:20176",
+        "url": "https://careers.synopsys.com/job/hyderabad/asic-verification-sr-staff-engineer-high-speed-interface/44408/104956741744",
+        "firstSeen": "2026-12-23T20:42:34.505315",
+        "restrictions": []
+      },
+      "104956741728": {
+        "id": "104956741728",
+        "title": "Staff Engineer, Signal and Power Integrity HFSSBengaluru, IndiaCategory:EngineeringPosted:12/22/2026Job ID:20053",
+        "url": "https://careers.synopsys.com/job/bengaluru/staff-engineer-signal-and-power-integrity-hfss/44408/104956741728",
+        "firstSeen": "2026-12-23T20:42:34.505337",
+        "restrictions": []
+      },
+      "104956741712": {
+        "id": "104956741712",
+        "title": "TestMAX R&D Software Engineering InternHsinchu, TaiwanCategory:Interns/TempPosted:12/21/2026Job ID:20210",
+        "url": "https://careers.synopsys.com/job/hsinchu/testmax-r-and-d-software-engineering-intern/44408/104956741712",
+        "firstSeen": "2026-12-23T20:42:34.505357",
+        "restrictions": []
+      },
+      "104956741696": {
+        "id": "104956741696",
+        "title": "R&D EngineerColombo, Sri LankaCategory:EngineeringPosted:12/21/2026Job ID:20369",
+        "url": "https://careers.synopsys.com/job/colombo/r-and-d-engineer/44408/104956741696",
+        "firstSeen": "2026-12-23T20:42:34.505376",
+        "restrictions": []
+      },
+      "104956741680": {
+        "id": "104956741680",
+        "title": "Senior R&D EngineerColombo, Sri LankaCategory:EngineeringPosted:12/21/2026Job ID:20368",
+        "url": "https://careers.synopsys.com/job/colombo/senior-r-and-d-engineer/44408/104956741680",
+        "firstSeen": "2026-12-23T20:42:34.505396",
+        "restrictions": []
+      },
+      "104956741664": {
+        "id": "104956741664",
+        "title": "Applications Engineer, Principal-20382Boxborough, Massachusetts + 2 additional locationsCategory:EngineeringPosted:12/21/2026Job ID:20382",
+        "url": "https://careers.synopsys.com/job/boxborough/applications-engineer-principal-20382/44408/104956741664",
+        "firstSeen": "2026-12-23T20:42:34.505417",
+        "restrictions": []
       }
     },
     "chewy": {
@@ -179623,6 +180211,27 @@
         "title": "Workers\u2019 Compensation Claims Manager II",
         "url": "https://careers.chewy.com/us/en/job/R31856/Workers\u2019-Compensation-Claims-Manager-II",
         "firstSeen": "2026-12-21T22:53:43.722159",
+        "restrictions": []
+      },
+      "R31829": {
+        "id": "R31829",
+        "title": "Maintenance Tech II",
+        "url": "https://careers.chewy.com/us/en/job/R31829/Maintenance-Tech-II",
+        "firstSeen": "2026-12-23T20:44:54.679254",
+        "restrictions": []
+      },
+      "R31675": {
+        "id": "R31675",
+        "title": "Transportation Coordinator",
+        "url": "https://careers.chewy.com/us/en/job/R31675/Transportation-Coordinator",
+        "firstSeen": "2026-12-23T20:44:57.104240",
+        "restrictions": []
+      },
+      "R31712": {
+        "id": "R31712",
+        "title": "Area Manager",
+        "url": "https://careers.chewy.com/us/en/job/R31712/Area-Manager",
+        "firstSeen": "2026-12-23T20:44:59.583661",
         "restrictions": []
       }
     },
@@ -192182,6 +192791,27 @@
         "url": "https://www.metacareers.com/profile/job_details/3421177881408026",
         "firstSeen": "2026-12-22T21:12:49.521222",
         "restrictions": []
+      },
+      "1497515718628019": {
+        "id": "1497515718628019",
+        "title": "MOFE Technical Development",
+        "url": "https://www.metacareers.com/profile/job_details/1497515718628019",
+        "firstSeen": "2026-12-23T20:45:40.844978",
+        "restrictions": []
+      },
+      "1478745077202332": {
+        "id": "1478745077202332",
+        "title": "Technical Program Manager, eDiscovery Data Science & Engineering (DSE)",
+        "url": "https://www.metacareers.com/profile/job_details/1478745077202332",
+        "firstSeen": "2026-12-23T20:45:40.848778",
+        "restrictions": []
+      },
+      "954075164459022": {
+        "id": "954075164459022",
+        "title": "Research Intern, Machine Perception for Input and Interaction (PhD)",
+        "url": "https://www.metacareers.com/profile/job_details/954075164459022",
+        "firstSeen": "2026-12-23T20:45:40.852242",
+        "restrictions": []
       }
     },
     "cigna-healthcare": {
@@ -199577,6 +200207,20 @@
         "title": "Operations Supervisor - Accredo",
         "url": "https://jobs.thecignagroup.com/us/en/job/26015126/Operations-Supervisor-Accredo",
         "firstSeen": "2026-12-19T19:06:37.528515",
+        "restrictions": []
+      },
+      "26014025": {
+        "id": "26014025",
+        "title": "Pharmacy Technician - Returns - Express Scripts - Tempe, AZ",
+        "url": "https://jobs.thecignagroup.com/us/en/job/26014025/Pharmacy-Technician-Returns-Express-Scripts-Tempe-AZ",
+        "firstSeen": "2026-12-23T20:47:30.079553",
+        "restrictions": []
+      },
+      "26015498": {
+        "id": "26015498",
+        "title": "Pharmacy Production Clerk - Accredo",
+        "url": "https://jobs.thecignagroup.com/us/en/job/26015498/Pharmacy-Production-Clerk-Accredo",
+        "firstSeen": "2026-12-23T20:47:30.094781",
         "restrictions": []
       }
     },
@@ -231961,6 +232605,90 @@
         "title": "Utilization Management Representative I",
         "url": "https://careers.elevancehealth.com/utilization-management-representative-i/job/DFC6D34DBE55B44BAE05CB827FC2C411",
         "firstSeen": "2026-12-22T21:17:06.372257",
+        "restrictions": []
+      },
+      "B0F39F60DE31DE4743F6E30240275913": {
+        "id": "B0F39F60DE31DE4743F6E30240275913",
+        "title": "AI Machine Learning Scientist",
+        "url": "https://careers.elevancehealth.com/ai-machine-learning-scientist/job/B0F39F60DE31DE4743F6E30240275913",
+        "firstSeen": "2026-12-23T20:48:39.931252",
+        "restrictions": []
+      },
+      "CC9EDE95D9F54C8087BCABA87EF54B8E": {
+        "id": "CC9EDE95D9F54C8087BCABA87EF54B8E",
+        "title": "Clinical Service Assistant \u2013 Call Center",
+        "url": "https://careers.elevancehealth.com/clinical-service-assistant-call-center/job/CC9EDE95D9F54C8087BCABA87EF54B8E",
+        "firstSeen": "2026-12-23T20:48:49.372129",
+        "restrictions": []
+      },
+      "F6C507B647A26EFBED4AD5350609737A": {
+        "id": "F6C507B647A26EFBED4AD5350609737A",
+        "title": "Coding Analyst Sr.",
+        "url": "https://careers.elevancehealth.com/coding-analyst-sr/job/F6C507B647A26EFBED4AD5350609737A",
+        "firstSeen": "2026-12-23T20:48:49.377129",
+        "restrictions": []
+      },
+      "F0DBBDF047503A0FA83C68562648DF9D": {
+        "id": "F0DBBDF047503A0FA83C68562648DF9D",
+        "title": "Distribution Associate (Part Time) - BioPlus Specialty Pharmacy",
+        "url": "https://careers.elevancehealth.com/distribution-associate-part-time-bioplus-specialty-pharmacy/job/F0DBBDF047503A0FA83C68562648DF9D",
+        "firstSeen": "2026-12-23T20:49:02.269986",
+        "restrictions": []
+      },
+      "30D49D80D28D40EDA4E1AD0A3E18C6AB": {
+        "id": "30D49D80D28D40EDA4E1AD0A3E18C6AB",
+        "title": "Medical Management Clinician Sr.",
+        "url": "https://careers.elevancehealth.com/medical-management-clinician-sr/job/30D49D80D28D40EDA4E1AD0A3E18C6AB",
+        "firstSeen": "2026-12-23T20:49:28.235324",
+        "restrictions": []
+      },
+      "4A7966995EDA338543F42ACD2BEA0C66": {
+        "id": "4A7966995EDA338543F42ACD2BEA0C66",
+        "title": "Mgr I GBD Special Programs",
+        "url": "https://careers.elevancehealth.com/mgr-i-gbd-special-programs/job/4A7966995EDA338543F42ACD2BEA0C66",
+        "firstSeen": "2026-12-23T20:49:31.356022",
+        "restrictions": []
+      },
+      "F812052BFD3FFD220B5051D8807F324A": {
+        "id": "F812052BFD3FFD220B5051D8807F324A",
+        "title": "Patient Transportation Representative",
+        "url": "https://careers.elevancehealth.com/patient-transportation-representative/job/F812052BFD3FFD220B5051D8807F324A",
+        "firstSeen": "2026-12-23T20:49:37.642706",
+        "restrictions": []
+      },
+      "87EDEBAE74527E8007C84EC749A2C4D9": {
+        "id": "87EDEBAE74527E8007C84EC749A2C4D9",
+        "title": "Pharmacist Program Manager",
+        "url": "https://careers.elevancehealth.com/pharmacist-program-manager/job/87EDEBAE74527E8007C84EC749A2C4D9",
+        "firstSeen": "2026-12-23T20:49:40.771498",
+        "restrictions": []
+      },
+      "B31DE364E56B21E4C19F6A577CF4BCC2": {
+        "id": "B31DE364E56B21E4C19F6A577CF4BCC2",
+        "title": "Process Expert II - CarelonRx",
+        "url": "https://careers.elevancehealth.com/process-expert-ii-carelonrx/job/B31DE364E56B21E4C19F6A577CF4BCC2",
+        "firstSeen": "2026-12-23T20:49:44.436246",
+        "restrictions": []
+      },
+      "693D8DB826FF66E54B4CA969017A4979": {
+        "id": "693D8DB826FF66E54B4CA969017A4979",
+        "title": "Provider Network Manager Sr (US)",
+        "url": "https://careers.elevancehealth.com/provider-network-manager-sr-us/job/693D8DB826FF66E54B4CA969017A4979",
+        "firstSeen": "2026-12-23T20:49:47.576117",
+        "restrictions": []
+      },
+      "54B52DBFAEBE4D9FC2719D6967F9A60D": {
+        "id": "54B52DBFAEBE4D9FC2719D6967F9A60D",
+        "title": "Referral Specialist I",
+        "url": "https://careers.elevancehealth.com/referral-specialist-i/job/54B52DBFAEBE4D9FC2719D6967F9A60D",
+        "firstSeen": "2026-12-23T20:49:50.693422",
+        "restrictions": []
+      },
+      "E43A28B4625680961833AE4166773D22": {
+        "id": "E43A28B4625680961833AE4166773D22",
+        "title": "Systems Analyst Senior",
+        "url": "https://careers.elevancehealth.com/systems-analyst-senior/job/E43A28B4625680961833AE4166773D22",
+        "firstSeen": "2026-12-23T20:49:56.985815",
         "restrictions": []
       }
     },
@@ -282154,6 +282882,90 @@
         "url": "https://search-careers.gm.com/en/jobs/jr-202625803/regional-brand-strategy-specialist-sao-caetano-do-sul-bra/",
         "firstSeen": "2026-12-22T21:17:47.598503",
         "restrictions": []
+      },
+      "jr-202626208": {
+        "id": "jr-202626208",
+        "title": "Electrician Journeyperson - Davison Road CCA",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202626208/electrician-journeyperson-davison-road-cca/",
+        "firstSeen": "2026-12-23T20:50:41.494139",
+        "restrictions": []
+      },
+      "jr-202625495": {
+        "id": "jr-202625495",
+        "title": "Becario (a) de Ergonom\u00eda, Automatizaci\u00f3n y Anal\u00edtica",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202625495/becario-a-de-ergonomia-automatizacion-y-analitica/",
+        "firstSeen": "2026-12-23T20:50:41.501420",
+        "restrictions": []
+      },
+      "jr-202624906": {
+        "id": "jr-202624906",
+        "title": "Staff SRE",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202624906/staff-sre/",
+        "firstSeen": "2026-12-23T20:50:41.504696",
+        "restrictions": []
+      },
+      "jr-202626094": {
+        "id": "jr-202626094",
+        "title": "Shift Lead Production - 2nd Shift",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202626094/shift-lead-production-2nd-shift/",
+        "firstSeen": "2026-12-23T20:50:41.508552",
+        "restrictions": []
+      },
+      "jr-202625911": {
+        "id": "jr-202625911",
+        "title": "Maintenance Business Manager - Body Shop - Off Shift",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202625911/maintenance-business-manager-body-shop-off-shift/",
+        "firstSeen": "2026-12-23T20:50:41.512834",
+        "restrictions": []
+      },
+      "jr-202625740": {
+        "id": "jr-202625740",
+        "title": "Facility Engineer",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202625740/facility-engineer/",
+        "firstSeen": "2026-12-23T20:50:41.519396",
+        "restrictions": []
+      },
+      "jr-202626084": {
+        "id": "jr-202626084",
+        "title": "SSM Global Ops COE \u2013 Reporting Analyst",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202626084/ssm-global-ops-coe-reporting-analyst/",
+        "firstSeen": "2026-12-23T20:50:41.522558",
+        "restrictions": []
+      },
+      "jr-202626126": {
+        "id": "jr-202626126",
+        "title": "Infotainment, Telematics, OTA Senior Quality Engineer",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202626126/infotainment-telematics-ota-senior-quality-engineer/",
+        "firstSeen": "2026-12-23T20:50:41.526046",
+        "restrictions": []
+      },
+      "jr-202626171": {
+        "id": "jr-202626171",
+        "title": "Controls Engineer",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202626171/controls-engineer/",
+        "firstSeen": "2026-12-23T20:50:41.532140",
+        "restrictions": []
+      },
+      "jr-202625992": {
+        "id": "jr-202625992",
+        "title": "[\ud55c\uad6dGM]IMC Marketing Campaign Manager",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202625992/\ud55c\uad6dgm-imc-marketing-campaign-manager/",
+        "firstSeen": "2026-12-23T20:50:41.535030",
+        "restrictions": []
+      },
+      "jr-202625198": {
+        "id": "jr-202625198",
+        "title": "Becario (a) de Compras Directas",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202625198/becario-a-de-compras-directas/",
+        "firstSeen": "2026-12-23T20:50:45.253871",
+        "restrictions": []
+      },
+      "jr-202625796": {
+        "id": "jr-202625796",
+        "title": "Becario (a) de an\u00e1lisis de datos de mercado (Marketing Chevrolet)",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202625796/becario-a-de-analisis-de-datos-de-mercado-marketing-chevrolet/",
+        "firstSeen": "2026-12-23T20:50:48.737988",
+        "restrictions": []
       }
     },
     "cocacola": {
@@ -301093,6 +301905,160 @@
         "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/REWS-Construction-Project-Manager---AZ-NM_JR0290142",
         "firstSeen": "2026-12-19T19:13:47.907235",
         "restrictions": []
+      },
+      "JR0290307": {
+        "id": "JR0290307",
+        "title": "Senior Physical Design Engineer (PnR/EDA)",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Senior-Physical-Design-Engineer--PnR-EDA-_JR0290307",
+        "firstSeen": "2026-12-23T20:54:28.527013",
+        "restrictions": []
+      },
+      "JR0290188": {
+        "id": "JR0290188",
+        "title": "Senior Silicon Photonics TD Reliability Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/Senior-Silicon-Photonics-TD-Reliability-Engineer_JR0290188",
+        "firstSeen": "2026-12-23T20:54:31.652297",
+        "restrictions": []
+      },
+      "JR0290182": {
+        "id": "JR0290182",
+        "title": "Silicon Photonics TD Quality and Reliability Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/Silicon-Photonics-TD-Quality-and-Reliability-Engineer_JR0290182",
+        "firstSeen": "2026-12-23T20:54:31.656005",
+        "restrictions": []
+      },
+      "JR0290324": {
+        "id": "JR0290324",
+        "title": "GPU Software Development Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0290324",
+        "firstSeen": "2026-12-23T20:54:31.664980",
+        "restrictions": []
+      },
+      "JR0290235": {
+        "id": "JR0290235",
+        "title": "Facilities Water/Waste Treatment Technician",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Water-Waste-Treatment-Technician_JR0290235-1",
+        "firstSeen": "2026-12-23T20:54:31.670879",
+        "restrictions": []
+      },
+      "JR0290237": {
+        "id": "JR0290237",
+        "title": "Facilities Water/Waste Treatment Technician",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Water-Waste-Treatment-Technician_JR0290237",
+        "firstSeen": "2026-12-23T20:54:31.676007",
+        "restrictions": []
+      },
+      "JR0290393": {
+        "id": "JR0290393",
+        "title": "Intel Contract Employee \u2013Intel Foundry Module Engineer - Fab 25",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Intel-Contract-Employee--Intel-Foundry-Module-Engineer---Fab-25_JR0290393",
+        "firstSeen": "2026-12-23T20:54:31.686498",
+        "restrictions": []
+      },
+      "JR0290404": {
+        "id": "JR0290404",
+        "title": "Intel Foundry - Senior Field Service Specialist \u2013 External OEM & ICE Transition Pathway (LTD / HVM) ICE",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Intel-Foundry---Senior-Field-Service-Specialist---External-OEM---ICE-Transition-Pathway--LTD---HVM--ICE_JR0290404",
+        "firstSeen": "2026-12-23T20:54:34.795552",
+        "restrictions": []
+      },
+      "JR0290394": {
+        "id": "JR0290394",
+        "title": "Intel Foundry Senior Module Process & Equipment Engineer \u2013 Fab 25",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Intel-Foundry-Senior-Module-Process---Equipment-Engineer---Fab-25_JR0290394",
+        "firstSeen": "2026-12-23T20:54:34.800754",
+        "restrictions": []
+      },
+      "JR0290397": {
+        "id": "JR0290397",
+        "title": "Intel Contract Employee - Intel Foundry Module Development Engineer \u2013 Fab 25",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Intel-Contract-Employee---Intel-Foundry-Module-Development-Engineer---Fab-25_JR0290397",
+        "firstSeen": "2026-12-23T20:54:34.803471",
+        "restrictions": []
+      },
+      "JR0290391": {
+        "id": "JR0290391",
+        "title": "Senior Manufacturing Equipment Technician (Intel Contract /Foundry)",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Senior-Manufacturing-Equipment-Technician--Intel-Contract--Foundry-_JR0290391",
+        "firstSeen": "2026-12-23T20:54:37.850533",
+        "restrictions": []
+      },
+      "JR0290229": {
+        "id": "JR0290229",
+        "title": "SPTD S5 Manufacturing Technician",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/SPTD-S5-Manufacturing-Technician_JR0290229",
+        "firstSeen": "2026-12-23T20:54:37.861645",
+        "restrictions": []
+      },
+      "JR0290074": {
+        "id": "JR0290074",
+        "title": "Module Development Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Module-Development-Engineer_JR0290074",
+        "firstSeen": "2026-12-23T20:54:37.864257",
+        "restrictions": []
+      },
+      "JR0290089": {
+        "id": "JR0290089",
+        "title": "VP Sales, Global Physical AI and Edge",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/VP-Sales--Global-Physical-AI-and-Edge_JR0290089",
+        "firstSeen": "2026-12-23T20:54:37.866779",
+        "restrictions": []
+      },
+      "JR0290088": {
+        "id": "JR0290088",
+        "title": "VP Sales, Global Strategic OEM",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/VP-Sales--Global-Strategic-OEM_JR0290088",
+        "firstSeen": "2026-12-23T20:54:37.869264",
+        "restrictions": []
+      },
+      "JR0290292": {
+        "id": "JR0290292",
+        "title": "Edge Agentic AI and Models Product Manager",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/Edge-Agentic-AI-and-Models-Product-Manager_JR0290292-1",
+        "firstSeen": "2026-12-23T20:54:37.874431",
+        "restrictions": []
+      },
+      "JR0290077": {
+        "id": "JR0290077",
+        "title": "Module Development Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Module-Development-Engineer_JR0290077",
+        "firstSeen": "2026-12-23T20:54:37.888285",
+        "restrictions": []
+      },
+      "JR0290183": {
+        "id": "JR0290183",
+        "title": "Site Construction EHS Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Ohio-New-Albany/Site-Construction-EHS-Engineer_JR0290183",
+        "firstSeen": "2026-12-23T20:54:40.982341",
+        "restrictions": []
+      },
+      "JR0290115": {
+        "id": "JR0290115",
+        "title": "Director of Business Development",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/Director-of-Business-Development_JR0290115",
+        "firstSeen": "2026-12-23T20:54:40.987573",
+        "restrictions": []
+      },
+      "JR0290032": {
+        "id": "JR0290032",
+        "title": "TD memory Quality and Reliability Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Folsom/TD-memory-Quality-and-Reliability-Engineer_JR0290032",
+        "firstSeen": "2026-12-23T20:54:40.990148",
+        "restrictions": []
+      },
+      "JR0290058": {
+        "id": "JR0290058",
+        "title": "Yield Development Engineering Manager",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Yield-Development-Engineering-Manager_JR0290058",
+        "firstSeen": "2026-12-23T20:54:40.992567",
+        "restrictions": []
+      },
+      "JR0290061": {
+        "id": "JR0290061",
+        "title": "Class Test Equipment Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Class-Test-Equipment-Engineer_JR0290061",
+        "firstSeen": "2026-12-23T20:54:40.997339",
+        "restrictions": []
       }
     },
     "ibm": {
@@ -302262,6 +303228,13 @@
         "title": "Data Analytics Engineer (TS//SCI)",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=148607",
         "firstSeen": "2026-12-11T08:06:16.504925",
+        "restrictions": []
+      },
+      "150971": {
+        "id": "150971",
+        "title": "Agentic AI Engineer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=150971",
+        "firstSeen": "2026-12-23T20:57:15.815150",
         "restrictions": []
       }
     },
@@ -327612,6 +328585,69 @@
         "url": "https://morganstanley.eightfold.ai/careers/job/549802097548?source=mscom",
         "firstSeen": "2026-12-22T21:22:39.896598",
         "restrictions": []
+      },
+      "549801894989": {
+        "id": "549801894989",
+        "title": "Global Financial Crimes KYC Controls Model and Data Analyst",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801894989?source=mscom",
+        "firstSeen": "2026-12-23T20:57:33.110851",
+        "restrictions": []
+      },
+      "549802031608": {
+        "id": "549802031608",
+        "title": "Business Service Officer",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549802031608?source=mscom",
+        "firstSeen": "2026-12-23T20:57:33.118417",
+        "restrictions": []
+      },
+      "549801797735": {
+        "id": "549801797735",
+        "title": "Site Reliability Engineer \u2013 Caching Platforms, Vice-President / Alpharetta, GA (hybrid)",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801797735?source=mscom",
+        "firstSeen": "2026-12-23T20:57:33.152346",
+        "restrictions": []
+      },
+      "549801972989": {
+        "id": "549801972989",
+        "title": "Registered Client Service Associate",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801972989?source=mscom",
+        "firstSeen": "2026-12-23T20:57:37.247563",
+        "restrictions": []
+      },
+      "549801997401": {
+        "id": "549801997401",
+        "title": "Client Service Associate - Part-Time",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801997401?source=mscom",
+        "firstSeen": "2026-12-23T20:57:37.250727",
+        "restrictions": []
+      },
+      "549802167191": {
+        "id": "549802167191",
+        "title": "Registered Client Service Associate",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549802167191?source=mscom",
+        "firstSeen": "2026-12-23T20:57:37.254774",
+        "restrictions": []
+      },
+      "549802168160": {
+        "id": "549802168160",
+        "title": "Client Service Associate",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549802168160?source=mscom",
+        "firstSeen": "2026-12-23T20:57:37.258021",
+        "restrictions": []
+      },
+      "549802141224": {
+        "id": "549802141224",
+        "title": "Client Service Associate",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549802141224?source=mscom",
+        "firstSeen": "2026-12-23T20:57:37.267802",
+        "restrictions": []
+      },
+      "549783618899": {
+        "id": "549783618899",
+        "title": "Operations - Analyst, Senior Analyst, Associate Client Service - Parametric",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549783618899?source=mscom",
+        "firstSeen": "2026-12-23T20:57:41.363685",
+        "restrictions": []
       }
     },
     "choa": {
@@ -347271,6 +348307,13 @@
         "title": "Engineer, Senior",
         "url": "https://careers.qualcomm.com/careers/job/446722782135?domain=qualcomm.com",
         "firstSeen": "2026-12-21T23:05:54.309471",
+        "restrictions": []
+      },
+      "446722813261": {
+        "id": "446722813261",
+        "title": "Associate Data Scientist_Supply Chain Analytics & AI",
+        "url": "https://careers.qualcomm.com/careers/job/446722813261?domain=qualcomm.com",
+        "firstSeen": "2026-12-23T20:58:19.784872",
         "restrictions": []
       }
     },
@@ -369183,6 +370226,62 @@
         "title": "Project Manager- Digital Transformation",
         "url": "https://delta.avature.net/en_US/careers/JobDetail/Project-Manager-Digital-Transformation/33929?jobId=33929",
         "firstSeen": "2026-12-18T19:52:20.997865",
+        "restrictions": []
+      },
+      "35748": {
+        "id": "35748",
+        "title": "Engineer - TechOps Fleet Engineering - Airbus Systems",
+        "url": "https://delta.avature.net/en_US/careers/JobDetail/Engineer-TechOps-Fleet-Engineering-Airbus-Systems/35748?jobId=35748",
+        "firstSeen": "2026-12-23T21:00:25.203196",
+        "restrictions": []
+      },
+      "35523": {
+        "id": "35523",
+        "title": "Finance Program Manager, TechOps Finance",
+        "url": "https://delta.avature.net/en_US/careers/JobDetail/Finance-Program-Manager-TechOps-Finance/35523?jobId=35523",
+        "firstSeen": "2026-12-23T21:00:28.860005",
+        "restrictions": []
+      },
+      "35685": {
+        "id": "35685",
+        "title": "Machinist",
+        "url": "https://delta.avature.net/en_US/careers/JobDetail/Machinist/35685?jobId=35685",
+        "firstSeen": "2026-12-23T21:00:36.262967",
+        "restrictions": []
+      },
+      "35322": {
+        "id": "35322",
+        "title": "Manager, IT Audit",
+        "url": "https://delta.avature.net/en_US/careers/JobDetail/Manager-IT-Audit/35322?jobId=35322",
+        "firstSeen": "2026-12-23T21:00:36.275915",
+        "restrictions": []
+      },
+      "35259": {
+        "id": "35259",
+        "title": "Manager, Learning Development \u2013 Crew Operations",
+        "url": "https://delta.avature.net/en_US/careers/JobDetail/Manager-Learning-Development/35259?jobId=35259",
+        "firstSeen": "2026-12-23T21:00:36.280251",
+        "restrictions": []
+      },
+      "35257": {
+        "id": "35257",
+        "title": "Program Manager, Qualifications",
+        "url": "https://delta.avature.net/en_US/careers/JobDetail/Program-Manager-Qualifications/35257?jobId=35257",
+        "firstSeen": "2026-12-23T21:00:40.410455",
+        "restrictions": []
+      },
+      "35454": {
+        "id": "35454",
+        "title": "Project Leader, TechOps Hangar Demand Planning",
+        "url": "https://delta.avature.net/en_US/careers/JobDetail/Project-Leader-TechOps-Hangar-Demand-Planning/35454?jobId=35454",
+        "firstSeen": "2026-12-23T21:00:44.115760",
+        "restrictions": []
+      },
+      "35538": {
+        "id": "35538",
+        "title": "Project Manager, Ops and Admin Finance",
+        "url": "https://delta.avature.net/en_US/careers/JobDetail/Project-Manager-Ops-and-Admin-Finance/35538?jobId=35538",
+        "firstSeen": "2026-12-23T21:00:44.124775",
         "restrictions": []
       }
     },
@@ -400896,6 +401995,90 @@
         "title": "Senior Software Engineer",
         "url": "https://search.jobs.barclays/job/northampton/senior-software-engineer/13015/104932454864",
         "firstSeen": "2026-12-22T21:27:25.274492",
+        "restrictions": []
+      },
+      "104972329888": {
+        "id": "104972329888",
+        "title": "Senior IOS Engineer",
+        "url": "https://search.jobs.barclays/job/london/senior-ios-engineer/13015/104972329888",
+        "firstSeen": "2026-12-23T21:01:49.945841",
+        "restrictions": []
+      },
+      "104972325552": {
+        "id": "104972325552",
+        "title": "Reporting & Trial Balance - F2B Senior Business Analyst",
+        "url": "https://search.jobs.barclays/job/northampton/reporting-and-trial-balance-f2b-senior-business-analyst/13015/104972325552",
+        "firstSeen": "2026-12-23T21:01:49.945883",
+        "restrictions": []
+      },
+      "104972325456": {
+        "id": "104972325456",
+        "title": "Personal Banker",
+        "url": "https://search.jobs.barclays/job/dudley/personal-banker/13015/104972325456",
+        "firstSeen": "2026-12-23T21:01:49.945895",
+        "restrictions": []
+      },
+      "104972325328": {
+        "id": "104972325328",
+        "title": "Crisis Manager",
+        "url": "https://search.jobs.barclays/job/knutsford/crisis-manager/13015/104972325328",
+        "firstSeen": "2026-12-23T21:01:49.945904",
+        "restrictions": []
+      },
+      "104972324896": {
+        "id": "104972324896",
+        "title": "Private Banking Executive - International Partner Team",
+        "url": "https://search.jobs.barclays/job/geneva/private-banking-executive-international-partner-team/13015/104972324896",
+        "firstSeen": "2026-12-23T21:01:49.945916",
+        "restrictions": []
+      },
+      "103999984048": {
+        "id": "103999984048",
+        "title": "VP - Post Trade Technology BA/PM",
+        "url": "https://search.jobs.barclays/job/pune/vp-post-trade-technology-ba-pm/13015/103999984048",
+        "firstSeen": "2026-12-23T21:01:49.945939",
+        "restrictions": []
+      },
+      "104972322352": {
+        "id": "104972322352",
+        "title": "Data Engineer",
+        "url": "https://search.jobs.barclays/job/glasgow/data-engineer/13015/104972322352",
+        "firstSeen": "2026-12-23T21:01:49.945949",
+        "restrictions": []
+      },
+      "103245536768": {
+        "id": "103245536768",
+        "title": "PC Prime Equities Analyst",
+        "url": "https://search.jobs.barclays/job/pune/pc-prime-equities-analyst/13015/103245536768",
+        "firstSeen": "2026-12-23T21:01:49.945990",
+        "restrictions": []
+      },
+      "104972321056": {
+        "id": "104972321056",
+        "title": "Application Support Engineer - Payments",
+        "url": "https://search.jobs.barclays/job/knutsford/application-support-engineer-payments/13015/104972321056",
+        "firstSeen": "2026-12-23T21:01:49.946000",
+        "restrictions": []
+      },
+      "104972321024": {
+        "id": "104972321024",
+        "title": "Application Support Analyst",
+        "url": "https://search.jobs.barclays/job/knutsford/application-support-analyst/13015/104972321024",
+        "firstSeen": "2026-12-23T21:01:49.946008",
+        "restrictions": []
+      },
+      "104972320992": {
+        "id": "104972320992",
+        "title": "Lead Service Engineer",
+        "url": "https://search.jobs.barclays/job/knutsford/lead-service-engineer/13015/104972320992",
+        "firstSeen": "2026-12-23T21:01:49.946017",
+        "restrictions": []
+      },
+      "103136017632": {
+        "id": "103136017632",
+        "title": "Insights and Automation - Fraud",
+        "url": "https://search.jobs.barclays/job/noida/insights-and-automation-fraud/13015/103136017632",
+        "firstSeen": "2026-12-23T21:01:49.946026",
         "restrictions": []
       }
     },
@@ -480179,6 +481362,321 @@
         "url": "https://jobs.apple.com/en-us/details/200702313-3256/us-technical-specialist?team=APPST",
         "firstSeen": "2026-12-22T21:27:38.675289",
         "restrictions": []
+      },
+      "200702834-0836": {
+        "id": "200702834-0836",
+        "title": "Software Development Engineer - Wireless Technologies & Ecosystems",
+        "url": "https://jobs.apple.com/en-us/details/200702834-0836/software-development-engineer-wireless-technologies-ecosystems?team=SFTWR",
+        "firstSeen": "2026-12-23T21:01:57.561844",
+        "restrictions": []
+      },
+      "200702799-0456": {
+        "id": "200702799-0456",
+        "title": "Retail People Business Partner",
+        "url": "https://jobs.apple.com/en-us/details/200702799-0456/retail-people-business-partner?team=CORSV",
+        "firstSeen": "2026-12-23T21:01:57.569875",
+        "restrictions": []
+      },
+      "200702796-3956": {
+        "id": "200702796-3956",
+        "title": "Cellular System Performance Characterization Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200702796-3956/cellular-system-performance-characterization-engineer?team=HRDWR",
+        "firstSeen": "2026-12-23T21:01:57.578631",
+        "restrictions": []
+      },
+      "200702794-3956": {
+        "id": "200702794-3956",
+        "title": "Cellular System Performance Characterization Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200702794-3956/cellular-system-performance-characterization-engineer?team=HRDWR",
+        "firstSeen": "2026-12-23T21:01:57.586459",
+        "restrictions": []
+      },
+      "200702820-7141": {
+        "id": "200702820-7141",
+        "title": "AI Application Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200702820-7141/ai-application-engineer?team=HRDWR",
+        "firstSeen": "2026-12-23T21:01:57.594043",
+        "restrictions": []
+      },
+      "200702820-3401": {
+        "id": "200702820-3401",
+        "title": "AI Application Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200702820-3401/ai-application-engineer?team=HRDWR",
+        "firstSeen": "2026-12-23T21:01:57.601773",
+        "restrictions": []
+      },
+      "200700411-3088": {
+        "id": "200700411-3088",
+        "title": "US-Store Leader",
+        "url": "https://jobs.apple.com/en-us/details/200700411-3088/us-store-leader?team=APPST",
+        "firstSeen": "2026-12-23T21:01:57.609280",
+        "restrictions": []
+      },
+      "200702595-2880": {
+        "id": "200702595-2880",
+        "title": "US-Manager",
+        "url": "https://jobs.apple.com/en-us/details/200702595-2880/us-manager?team=APPST",
+        "firstSeen": "2026-12-23T21:01:57.616788",
+        "restrictions": []
+      },
+      "200702600-3527": {
+        "id": "200702600-3527",
+        "title": "US-Manager",
+        "url": "https://jobs.apple.com/en-us/details/200702600-3527/us-manager?team=APPST",
+        "firstSeen": "2026-12-23T21:01:57.623859",
+        "restrictions": []
+      },
+      "200702510-3111": {
+        "id": "200702510-3111",
+        "title": "US-Lead Genius",
+        "url": "https://jobs.apple.com/en-us/details/200702510-3111/us-lead-genius?team=APPST",
+        "firstSeen": "2026-12-23T21:01:57.630714",
+        "restrictions": []
+      },
+      "200698822-0670": {
+        "id": "200698822-0670",
+        "title": "AMR Channel Marketing Lead - Worldwide Beats Channel Sales",
+        "url": "https://jobs.apple.com/en-us/details/200698822-0670/amr-channel-marketing-lead-worldwide-beats-channel-sales?team=SLDEV",
+        "firstSeen": "2026-12-23T21:01:57.638179",
+        "restrictions": []
+      },
+      "200700141-3006": {
+        "id": "200700141-3006",
+        "title": "US-Manager",
+        "url": "https://jobs.apple.com/en-us/details/200700141-3006/us-manager?team=APPST",
+        "firstSeen": "2026-12-23T21:01:57.659337",
+        "restrictions": []
+      },
+      "200702246-2522": {
+        "id": "200702246-2522",
+        "title": "US-Manager",
+        "url": "https://jobs.apple.com/en-us/details/200702246-2522/us-manager?team=APPST",
+        "firstSeen": "2026-12-23T21:01:57.666603",
+        "restrictions": []
+      },
+      "200702797-3337": {
+        "id": "200702797-3337",
+        "title": "Software Engineer, Commerce Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200702797-3337/software-engineer-commerce-engineering?team=SFTWR",
+        "firstSeen": "2026-12-23T21:01:57.673464",
+        "restrictions": []
+      },
+      "200702365-0836": {
+        "id": "200702365-0836",
+        "title": "Director, Financial Products",
+        "url": "https://jobs.apple.com/en-us/details/200702365-0836/director-financial-products?team=MKTG",
+        "firstSeen": "2026-12-23T21:01:57.681329",
+        "restrictions": []
+      },
+      "200700494-0836": {
+        "id": "200700494-0836",
+        "title": "Manufacturing Process Engineering - Display",
+        "url": "https://jobs.apple.com/en-us/details/200700494-0836/manufacturing-process-engineering-display?team=OPMFG",
+        "firstSeen": "2026-12-23T21:01:57.688171",
+        "restrictions": []
+      },
+      "200702780-3543": {
+        "id": "200702780-3543",
+        "title": "FE Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200702780-3543/fe-engineer?team=HRDWR",
+        "firstSeen": "2026-12-23T21:01:57.694932",
+        "restrictions": []
+      },
+      "200702526-3086": {
+        "id": "200702526-3086",
+        "title": "US-Genius",
+        "url": "https://jobs.apple.com/en-us/details/200702526-3086/us-genius?team=APPST",
+        "firstSeen": "2026-12-23T21:01:57.701534",
+        "restrictions": []
+      },
+      "200702567-2925": {
+        "id": "200702567-2925",
+        "title": "US-Technical Specialist",
+        "url": "https://jobs.apple.com/en-us/details/200702567-2925/us-technical-specialist?team=APPST",
+        "firstSeen": "2026-12-23T21:01:57.708101",
+        "restrictions": []
+      },
+      "200702568-3504": {
+        "id": "200702568-3504",
+        "title": "US-Technical Specialist",
+        "url": "https://jobs.apple.com/en-us/details/200702568-3504/us-technical-specialist?team=APPST",
+        "firstSeen": "2026-12-23T21:02:00.871608",
+        "restrictions": []
+      },
+      "200702759-3107": {
+        "id": "200702759-3107",
+        "title": "US-Technical Specialist",
+        "url": "https://jobs.apple.com/en-us/details/200702759-3107/us-technical-specialist?team=APPST",
+        "firstSeen": "2026-12-23T21:02:00.879389",
+        "restrictions": []
+      },
+      "200702566-3089": {
+        "id": "200702566-3089",
+        "title": "US-Technical Specialist",
+        "url": "https://jobs.apple.com/en-us/details/200702566-3089/us-technical-specialist?team=APPST",
+        "firstSeen": "2026-12-23T21:02:00.886051",
+        "restrictions": []
+      },
+      "200688142-3256": {
+        "id": "200688142-3256",
+        "title": "US-Expert",
+        "url": "https://jobs.apple.com/en-us/details/200688142-3256/us-expert?team=APPST",
+        "firstSeen": "2026-12-23T21:02:00.892519",
+        "restrictions": []
+      },
+      "200701933-2765": {
+        "id": "200701933-2765",
+        "title": "US-Manager",
+        "url": "https://jobs.apple.com/en-us/details/200701933-2765/us-manager?team=APPST",
+        "firstSeen": "2026-12-23T21:02:00.898639",
+        "restrictions": []
+      },
+      "200702662-0365": {
+        "id": "200702662-0365",
+        "title": "\uf8ff Noise & Vibration Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200702662-0365/%EF%A3%BF-noise-vibration-engineer?team=HRDWR",
+        "firstSeen": "2026-12-23T21:02:00.904957",
+        "restrictions": []
+      },
+      "200701798-2435": {
+        "id": "200701798-2435",
+        "title": "US-Lead",
+        "url": "https://jobs.apple.com/en-us/details/200701798-2435/us-lead?team=APPST",
+        "firstSeen": "2026-12-23T21:02:00.911362",
+        "restrictions": []
+      },
+      "200702654-2501": {
+        "id": "200702654-2501",
+        "title": "US-Manager",
+        "url": "https://jobs.apple.com/en-us/details/200702654-2501/us-manager?team=APPST",
+        "firstSeen": "2026-12-23T21:02:00.917983",
+        "restrictions": []
+      },
+      "200684819-0836": {
+        "id": "200684819-0836",
+        "title": "Senior Data Engineer - Services Special Project",
+        "url": "https://jobs.apple.com/en-us/details/200684819-0836/senior-data-engineer-services-special-project?team=SFTWR",
+        "firstSeen": "2026-12-23T21:02:00.924825",
+        "restrictions": []
+      },
+      "200702663-0486": {
+        "id": "200702663-0486",
+        "title": "US-Business Pro",
+        "url": "https://jobs.apple.com/en-us/details/200702663-0486/us-business-pro?team=APPST",
+        "firstSeen": "2026-12-23T21:02:00.932192",
+        "restrictions": []
+      },
+      "200702661-0157": {
+        "id": "200702661-0157",
+        "title": "Engineering Program Manager, Apple Information Security",
+        "url": "https://jobs.apple.com/en-us/details/200702661-0157/engineering-program-manager-apple-information-security?team=MLAI",
+        "firstSeen": "2026-12-23T21:02:00.939694",
+        "restrictions": []
+      },
+      "200702661-0836": {
+        "id": "200702661-0836",
+        "title": "Engineering Program Manager, Apple Information Security",
+        "url": "https://jobs.apple.com/en-us/details/200702661-0836/engineering-program-manager-apple-information-security?team=MLAI",
+        "firstSeen": "2026-12-23T21:02:00.947174",
+        "restrictions": []
+      },
+      "200702661-3337": {
+        "id": "200702661-3337",
+        "title": "Engineering Program Manager, Apple Information Security",
+        "url": "https://jobs.apple.com/en-us/details/200702661-3337/engineering-program-manager-apple-information-security?team=MLAI",
+        "firstSeen": "2026-12-23T21:02:00.954165",
+        "restrictions": []
+      },
+      "200702659-0157": {
+        "id": "200702659-0157",
+        "title": "Sr. Engineering Program Manager, Apple Information Security",
+        "url": "https://jobs.apple.com/en-us/details/200702659-0157/sr-engineering-program-manager-apple-information-security?team=MLAI",
+        "firstSeen": "2026-12-23T21:02:00.961809",
+        "restrictions": []
+      },
+      "200702659-0836": {
+        "id": "200702659-0836",
+        "title": "Sr. Engineering Program Manager, Apple Information Security",
+        "url": "https://jobs.apple.com/en-us/details/200702659-0836/sr-engineering-program-manager-apple-information-security?team=MLAI",
+        "firstSeen": "2026-12-23T21:02:00.968247",
+        "restrictions": []
+      },
+      "200702659-3337": {
+        "id": "200702659-3337",
+        "title": "Sr. Engineering Program Manager, Apple Information Security",
+        "url": "https://jobs.apple.com/en-us/details/200702659-3337/sr-engineering-program-manager-apple-information-security?team=MLAI",
+        "firstSeen": "2026-12-23T21:02:00.974576",
+        "restrictions": []
+      },
+      "200702588-0836": {
+        "id": "200702588-0836",
+        "title": "Business Operations Project Manager, Marketplace Platforms & Technologies",
+        "url": "https://jobs.apple.com/en-us/details/200702588-0836/business-operations-project-manager-marketplace-platforms-technologies?team=SFTWR",
+        "firstSeen": "2026-12-23T21:02:00.980829",
+        "restrictions": []
+      },
+      "200702516-2499": {
+        "id": "200702516-2499",
+        "title": "US-Store Leader",
+        "url": "https://jobs.apple.com/en-us/details/200702516-2499/us-store-leader?team=APPST",
+        "firstSeen": "2026-12-23T21:02:00.993581",
+        "restrictions": []
+      },
+      "200702536-0836": {
+        "id": "200702536-0836",
+        "title": "ASO Readiness Program Manager",
+        "url": "https://jobs.apple.com/en-us/details/200702536-0836/aso-readiness-program-manager?team=SLDEV",
+        "firstSeen": "2026-12-23T21:02:04.347878",
+        "restrictions": []
+      },
+      "200702641-0157": {
+        "id": "200702641-0157",
+        "title": "Growth Accounts - Client Strategist",
+        "url": "https://jobs.apple.com/en-us/details/200702641-0157/growth-accounts-client-strategist?team=MKTG",
+        "firstSeen": "2026-12-23T21:02:04.355650",
+        "restrictions": []
+      },
+      "200702531-0836": {
+        "id": "200702531-0836",
+        "title": "Product Launch Manager, WW Marketing",
+        "url": "https://jobs.apple.com/en-us/details/200702531-0836/product-launch-manager-ww-marketing?team=MKTG",
+        "firstSeen": "2026-12-23T21:02:04.368405",
+        "restrictions": []
+      },
+      "200702523-0836": {
+        "id": "200702523-0836",
+        "title": "Product Launch Manager, WW Marketing",
+        "url": "https://jobs.apple.com/en-us/details/200702523-0836/product-launch-manager-ww-marketing?team=MKTG",
+        "firstSeen": "2026-12-23T21:02:04.374966",
+        "restrictions": []
+      },
+      "200702578-0836": {
+        "id": "200702578-0836",
+        "title": "Software Development Engineer in Test",
+        "url": "https://jobs.apple.com/en-us/details/200702578-0836/software-development-engineer-in-test?team=SFTWR",
+        "firstSeen": "2026-12-23T21:02:04.381749",
+        "restrictions": []
+      },
+      "200702274-0157": {
+        "id": "200702274-0157",
+        "title": "Applied AI Engineer, Sales Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200702274-0157/applied-ai-engineer-sales-engineering?team=SFTWR",
+        "firstSeen": "2026-12-23T21:02:04.388908",
+        "restrictions": []
+      },
+      "200702330-0157": {
+        "id": "200702330-0157",
+        "title": "Sr. Applied AI Engineer, Sales Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200702330-0157/sr-applied-ai-engineer-sales-engineering?team=SFTWR",
+        "firstSeen": "2026-12-23T21:02:04.395522",
+        "restrictions": []
+      },
+      "200671949-1435": {
+        "id": "200671949-1435",
+        "title": "WPC Apple Card Data Scientist",
+        "url": "https://jobs.apple.com/en-us/details/200671949-1435/wpc-apple-card-data-scientist?team=SFTWR",
+        "firstSeen": "2026-12-23T21:02:04.441944",
+        "restrictions": []
       }
     },
     "rhoda": {},
@@ -480206,5 +481704,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-22T21:28:28.901147"
+  "lastUpdated": "2026-12-23T21:02:53.749943"
 }

@@ -1,40 +1,43 @@
-# Job Scan Summary - 2026-12-22
+# Job Scan Summary - 2026-12-23
 
-**New jobs today:** 190
-**Relevant new jobs:** 16
+**New jobs today:** 214
+**Relevant new jobs:** 19
 
-🎯 **Deloitte** - 1 relevant new jobs:
-  • [AI Engineering Delivery Manager](https://apply.deloitte.com/en_US/careers/JobDetail/AI-Engineering-Delivery-Manager/379249)
+🎯 **Deloitte** - 2 relevant new jobs:
+  • [Data Management Engineer II/Jr. Functional Requirement & Testing Analyst](https://apply.deloitte.com/en_US/careers/JobDetail/Data-Management-Engineer-II-Jr-Functional-Requirement-Testing-Analyst/379269)
+  • [Business Analyst - Senior Consultant - Strategy, Growth and Transformation](https://apply.deloitte.com/en_US/careers/JobDetail/Business-Analyst-Senior-Consultant-Strategy-Growth-and-Transformation/379103)
 
-🎯 **Cisco** - 1 relevant new jobs:
-  • [Incident Response Analyst - Agentic SOC](https://careers.cisco.com/global/en/job/2028911/Incident-Response-Analyst-Agentic-SOC)
+🎯 **Fidelity** - 2 relevant new jobs:
+  • [Analyst Loan Operations](https://jobs.fidelity.com/en/jobs/2138009/analyst-loan-operations/)
+  • [Senior Data Analyst Data Strategy Governance](https://jobs.fidelity.com/en/jobs/2138451/senior-data-analyst-data-strategy-governance/)
 
-🎯 **Fidelity** - 1 relevant new jobs:
-  • [Senior Systems Analyst](https://jobs.fidelity.com/en/jobs/2138839/senior-systems-analyst/)
+🎯 **Meta** - 1 relevant new jobs:
+  • [Technical Program Manager, eDiscovery Data Science & Engineering (DSE)](https://www.metacareers.com/profile/job_details/1478745077202332)
 
-🎯 **Synopsys** - 1 relevant new jobs:
-  • [Summer 2027 AI Engineer InternSunnyvale, CaliforniaCategory:Interns/TempPosted:12/21/2026Job ID:20168](https://careers.synopsys.com/job/sunnyvale/summer-2027-ai-engineer-intern/44408/104940132112)
-
-🎯 **Elevancehealth** - 1 relevant new jobs:
-  • [Business Information Analyst Senior](https://careers.elevancehealth.com/business-information-analyst-senior/job/399E7797211E41E25A2C796D28F403FF)
+🎯 **Elevancehealth** - 3 relevant new jobs:
+  • [AI Machine Learning Scientist](https://careers.elevancehealth.com/ai-machine-learning-scientist/job/B0F39F60DE31DE4743F6E30240275913)
+  • [Coding Analyst Sr.](https://careers.elevancehealth.com/coding-analyst-sr/job/F6C507B647A26EFBED4AD5350609737A)
+  • [Systems Analyst Senior](https://careers.elevancehealth.com/systems-analyst-senior/job/E43A28B4625680961833AE4166773D22)
 
 🎯 **Gm** - 1 relevant new jobs:
-  • [Vehicle Certification & Regulatory Compliance Analyst - São Caetano ou Indaiatuba - BRA](https://search-careers.gm.com/en/jobs/jr-202625800/vehicle-certification-regulatory-compliance-analyst-sao-caetano-ou-indaiatuba-bra/)
+  • [SSM Global Ops COE – Reporting Analyst](https://search-careers.gm.com/en/jobs/jr-202626084/ssm-global-ops-coe-reporting-analyst/)
+
+🎯 **Ibm** - 1 relevant new jobs:
+  • [Agentic AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=150971)
 
 🎯 **Morganstanley** - 2 relevant new jobs:
-  • [Client Relationship Analyst](https://morganstanley.eightfold.ai/careers/job/549800357939?source=mscom)
-  • [Client Relationship Analyst](https://morganstanley.eightfold.ai/careers/job/549801926167?source=mscom)
+  • [Global Financial Crimes KYC Controls Model and Data Analyst](https://morganstanley.eightfold.ai/careers/job/549801894989?source=mscom)
+  • [Operations - Analyst, Senior Analyst, Associate Client Service - Parametric](https://morganstanley.eightfold.ai/careers/job/549783618899?source=mscom)
 
-🎯 **Toyota** - 1 relevant new jobs:
-  • [Service Parts Logistics Operations Analyst](https://toyota.wd503.myworkdayjobs.com/en-US/TMNA/job/Plano-Texas/Service-Parts-Logistics-Operations-Analyst_10342527)
+🎯 **Qualcomm** - 1 relevant new jobs:
+  • [Associate Data Scientist_Supply Chain Analytics & AI](https://careers.qualcomm.com/careers/job/446722813261?domain=qualcomm.com)
 
-🎯 **Barclays** - 2 relevant new jobs:
-  • [Applied AI Engineer - Barclaycard Payments – BPL](https://search.jobs.barclays/job/london/applied-ai-engineer-barclaycard-payments-bpl/13015/104932462672)
-  • [Analyst - PC & FC Casablanca FGAAP](https://search.jobs.barclays/job/chennai/analyst-pc-and-fc-casablanca-fgaap/13015/104335174688)
+🎯 **Barclays** - 3 relevant new jobs:
+  • [Reporting & Trial Balance - F2B Senior Business Analyst](https://search.jobs.barclays/job/northampton/reporting-and-trial-balance-f2b-senior-business-analyst/13015/104972325552)
+  • [PC Prime Equities Analyst](https://search.jobs.barclays/job/pune/pc-prime-equities-analyst/13015/103245536768)
+  • [Application Support Analyst](https://search.jobs.barclays/job/knutsford/application-support-analyst/13015/104972321024)
 
-🎯 **Apple** - 5 relevant new jobs:
-  • [Machine Learning Research Engineer, Graphics & Compute Accel](https://jobs.apple.com/en-us/details/200702574-0836/machine-learning-research-engineer-graphics-compute-accel?team=SFTWR)
-  • [Computational Photography/Computer Vision Machine Learning Engineer](https://jobs.apple.com/en-us/details/200702572-3401/computational-photography-computer-vision-machine-learning-engineer?team=SFTWR)
-  • [Product Lead, Athena Case Management Platform - Applied Machine Learning](https://jobs.apple.com/en-us/details/200700002-0157/product-lead-athena-case-management-platform-applied-machine-learning?team=CORSV)
-  • [AIML - Machine Learning Engineer, Foundation Models](https://jobs.apple.com/en-us/details/200618377-0836/aiml-machine-learning-engineer-foundation-models?team=MLAI)
-  • [Data Scientist, Subscriptions, Marketing and Growth Analytics](https://jobs.apple.com/en-us/details/200701817-0836/data-scientist-subscriptions-marketing-and-growth-analytics?team=SFTWR)
+🎯 **Apple** - 3 relevant new jobs:
+  • [Applied AI Engineer, Sales Engineering](https://jobs.apple.com/en-us/details/200702274-0157/applied-ai-engineer-sales-engineering?team=SFTWR)
+  • [Sr. Applied AI Engineer, Sales Engineering](https://jobs.apple.com/en-us/details/200702330-0157/sr-applied-ai-engineer-sales-engineering?team=SFTWR)
+  • [WPC Apple Card Data Scientist](https://jobs.apple.com/en-us/details/200671949-1435/wpc-apple-card-data-scientist?team=SFTWR)
