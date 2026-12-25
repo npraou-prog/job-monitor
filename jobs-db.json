@@ -54308,6 +54308,13 @@
         "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Cybersecurity-Incident-Respond-Engineer/379227",
         "firstSeen": "2026-12-24T19:49:52.246681",
         "restrictions": []
+      },
+      "379390": {
+        "id": "379390",
+        "title": "Disaster Management and Humanitarian Assistance Research Analyst",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Disaster-Management-and-Humanitarian-Assistance-Research-Analyst/379390",
+        "firstSeen": "2026-12-25T19:36:48.058540",
+        "restrictions": []
       }
     },
     "cisco": {
@@ -117635,6 +117642,83 @@
         "url": "https://careers.cisco.com/global/en/job/2035521/Associate-Sales-Representative-Full-Time-Brazil",
         "firstSeen": "2026-12-24T20:03:34.973221",
         "restrictions": []
+      },
+      "2033321": {
+        "id": "2033321",
+        "title": "Accounting Manager (Remote)",
+        "url": "https://careers.cisco.com/global/en/job/2033321/Accounting-Manager-Remote",
+        "firstSeen": "2026-12-25T19:39:21.872980",
+        "restrictions": []
+      },
+      "2032906": {
+        "id": "2032906",
+        "title": "Program Manager",
+        "url": "https://careers.cisco.com/global/en/job/2032906/Program-Manager",
+        "firstSeen": "2026-12-25T19:39:21.879032",
+        "restrictions": []
+      },
+      "2033329": {
+        "id": "2033329",
+        "title": "Product Lifecycle Supply Chain Project Manager (Onsite)",
+        "url": "https://careers.cisco.com/global/en/job/2033329/Product-Lifecycle-Supply-Chain-Project-Manager-Onsite",
+        "firstSeen": "2026-12-25T19:40:59.530792",
+        "restrictions": []
+      },
+      "2034702": {
+        "id": "2034702",
+        "title": "Solutions Engineer, APO - Federal",
+        "url": "https://careers.cisco.com/global/en/job/2034702/Solutions-Engineer-APO-Federal",
+        "firstSeen": "2026-12-25T19:42:31.869779",
+        "restrictions": []
+      },
+      "2032814": {
+        "id": "2032814",
+        "title": "Account Executive - Services & Software Buying Programs- Boston/New England",
+        "url": "https://careers.cisco.com/global/en/job/2032814/Account-Executive-Services-Software-Buying-Programs-Boston-New-England",
+        "firstSeen": "2026-12-25T19:48:50.723347",
+        "restrictions": []
+      },
+      "2034844": {
+        "id": "2034844",
+        "title": "MBIST/DFT Design and Verification Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2034844/MBIST-DFT-Design-and-Verification-Engineer",
+        "firstSeen": "2026-12-25T19:48:50.729190",
+        "restrictions": []
+      },
+      "2034414": {
+        "id": "2034414",
+        "title": "Senior Photonics Packaging Engineer - Acacia (Hybrid)",
+        "url": "https://careers.cisco.com/global/en/job/2034414/Senior-Photonics-Packaging-Engineer-Acacia-Hybrid",
+        "firstSeen": "2026-12-25T19:48:50.735166",
+        "restrictions": []
+      },
+      "2033644": {
+        "id": "2033644",
+        "title": "OSAT Data Integration Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2033644/OSAT-Data-Integration-Engineer",
+        "firstSeen": "2026-12-25T19:48:50.743891",
+        "restrictions": []
+      },
+      "2033642": {
+        "id": "2033642",
+        "title": "OSAT Data Integration Lead",
+        "url": "https://careers.cisco.com/global/en/job/2033642/OSAT-Data-Integration-Lead",
+        "firstSeen": "2026-12-25T19:48:50.749509",
+        "restrictions": []
+      },
+      "2035535": {
+        "id": "2035535",
+        "title": "Account Executive - Architecture",
+        "url": "https://careers.cisco.com/global/en/job/2035535/Account-Executive-Architecture",
+        "firstSeen": "2026-12-25T19:48:50.761715",
+        "restrictions": []
+      },
+      "2034829": {
+        "id": "2034829",
+        "title": "Software Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2034829/Software-Engineer",
+        "firstSeen": "2026-12-25T19:48:50.767408",
+        "restrictions": []
       }
     },
     "visa": {
@@ -171322,6 +171406,34 @@
         "title": "R&D Engineering , Sr ArchitectCategory:EngineeringPosted:12/20/2026Job ID:20164",
         "url": "https://careers.synopsys.com/job/united-states/r-and-d-engineering-sr-architect/44408/104979719536",
         "firstSeen": "2026-12-24T20:45:29.765707",
+        "restrictions": []
+      },
+      "105052200032": {
+        "id": "105052200032",
+        "title": "Layout Design, Staff EngineerYerevan, ArmeniaCategory:EngineeringPosted:12/24/2026Job ID:20159",
+        "url": "https://careers.synopsys.com/job/yerevan/layout-design-staff-engineer/44408/105052200032",
+        "firstSeen": "2026-12-25T19:51:10.094291",
+        "restrictions": []
+      },
+      "105052200016": {
+        "id": "105052200016",
+        "title": "Analog Mixed-Signal design and Verification Staff Engineer - PLLYerevan, ArmeniaCategory:EngineeringPosted:12/24/2026Job ID:20148",
+        "url": "https://careers.synopsys.com/job/yerevan/analog-mixed-signal-design-and-verification-staff-engineer-pll/44408/105052200016",
+        "firstSeen": "2026-12-25T19:51:10.094325",
+        "restrictions": []
+      },
+      "105052200000": {
+        "id": "105052200000",
+        "title": "Analog/mixed-signal Design Engineer - 19976Boxborough, MassachusettsCategory:EngineeringPosted:12/24/2026Job ID:19976",
+        "url": "https://careers.synopsys.com/job/boxborough/analog-mixed-signal-design-engineer-19976/44408/105052200000",
+        "firstSeen": "2026-12-25T19:51:10.094346",
+        "restrictions": []
+      },
+      "105038036752": {
+        "id": "105038036752",
+        "title": "ASIC Physical Design, Staff EngineerHo Chi Minh City, Vietnam + 1 additional locationCategory:EngineeringPosted:12/24/2026Job ID:20519",
+        "url": "https://careers.synopsys.com/job/ho-chi-minh-city/asic-physical-design-staff-engineer/44408/105038036752",
+        "firstSeen": "2026-12-25T19:51:10.094376",
         "restrictions": []
       }
     },
@@ -233235,6 +233347,13 @@
         "title": "Training Specialist",
         "url": "https://careers.elevancehealth.com/training-specialist/job/4FD675E619C8A0CBCF2D64EC98A02E09",
         "firstSeen": "2026-12-24T20:52:58.310403",
+        "restrictions": []
+      },
+      "9D9236CAC112B9D5271906BA4577DF20": {
+        "id": "9D9236CAC112B9D5271906BA4577DF20",
+        "title": "Pharmacist Consultant",
+        "url": "https://careers.elevancehealth.com/pharmacist-consultant/job/9D9236CAC112B9D5271906BA4577DF20",
+        "firstSeen": "2026-12-25T19:58:10.505091",
         "restrictions": []
       }
     },
@@ -302625,6 +302744,48 @@
         "title": "Class Test Equipment Engineer",
         "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Class-Test-Equipment-Engineer_JR0290061",
         "firstSeen": "2026-12-23T20:54:40.997339",
+        "restrictions": []
+      },
+      "JR0290332": {
+        "id": "JR0290332",
+        "title": "Post-silicon Validation and Debug Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Post-silicon-Validation-and-Debug-Engineer_JR0290332",
+        "firstSeen": "2026-12-25T20:02:12.604750",
+        "restrictions": []
+      },
+      "JR0290331": {
+        "id": "JR0290331",
+        "title": "Post-silicon Validation and Debug Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Post-silicon-Validation-and-Debug-Engineer_JR0290331",
+        "firstSeen": "2026-12-25T20:02:12.607485",
+        "restrictions": []
+      },
+      "JR0290374": {
+        "id": "JR0290374",
+        "title": "Assembly and Test Commodity Manager",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Assembly-and-Test-Commodity-Manager_JR0290374",
+        "firstSeen": "2026-12-25T20:02:12.610350",
+        "restrictions": []
+      },
+      "JR0290479": {
+        "id": "JR0290479",
+        "title": "Test Collateral Module - Module Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Test-Collateral-Module---Module-Engineer_JR0290479",
+        "firstSeen": "2026-12-25T20:02:12.613124",
+        "restrictions": []
+      },
+      "JR0290075": {
+        "id": "JR0290075",
+        "title": "Module Development Engineer MS - Intel Foundry",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Module-Development-Engineer-MS---Intel-Foundry_JR0290075",
+        "firstSeen": "2026-12-25T20:02:12.615773",
+        "restrictions": []
+      },
+      "JR0290335": {
+        "id": "JR0290335",
+        "title": "Senior Post-silicon Validation and Debug Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Senior-Post-silicon-Validation-and-Debug-Engineer_JR0290335",
+        "firstSeen": "2026-12-25T20:02:12.627104",
         "restrictions": []
       }
     },
@@ -402766,6 +402927,27 @@
         "url": "https://search.jobs.barclays/job/new-york/equity-research-biopharmaceuticals-vp/13015/105014419728",
         "firstSeen": "2026-12-24T21:02:12.424710",
         "restrictions": []
+      },
+      "104377340432": {
+        "id": "104377340432",
+        "title": "VP, Technology & Operations Executive Recruiter, India",
+        "url": "https://search.jobs.barclays/job/pune/vp-technology-and-operations-executive-recruiter-india/13015/104377340432",
+        "firstSeen": "2026-12-25T20:08:41.639099",
+        "restrictions": []
+      },
+      "104919808880": {
+        "id": "104919808880",
+        "title": "Analyst - Capital & Leverage Management,",
+        "url": "https://search.jobs.barclays/job/chennai/analyst-capital-and-leverage-management/13015/104919808880",
+        "firstSeen": "2026-12-25T20:08:41.639124",
+        "restrictions": []
+      },
+      "99760870608": {
+        "id": "99760870608",
+        "title": "Transaction Banking Change Delivery and Transformation, VP",
+        "url": "https://search.jobs.barclays/job/new-york/transaction-banking-change-delivery-and-transformation-vp/13015/99760870608",
+        "firstSeen": "2026-12-25T20:08:41.639138",
+        "restrictions": []
       }
     },
     "amadeus": {},
@@ -482565,5 +482747,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-24T21:03:13.801028"
+  "lastUpdated": "2026-12-25T20:09:38.451795"
 }
