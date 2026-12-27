@@ -155369,6 +155369,13 @@
         "url": "https://jobs.fidelity.com/en/jobs/2139964/relationship-manager-gold-coast-il/",
         "firstSeen": "2026-12-24T20:04:27.692865",
         "restrictions": []
+      },
+      "2137803": {
+        "id": "2137803",
+        "title": "Vp Autonomous Operations",
+        "url": "https://jobs.fidelity.com/en/jobs/2137803/vp-autonomous-operations/",
+        "firstSeen": "2026-12-27T18:55:23.141445",
+        "restrictions": []
       }
     },
     "synopsys": {
@@ -284554,6 +284561,13 @@
         "title": "Analista de Desarrollo del Red - Sales Operations",
         "url": "https://search-careers.gm.com/en/jobs/jr-202626111/analista-de-desarrollo-del-red-sales-operations/",
         "firstSeen": "2026-12-24T20:53:39.687385",
+        "restrictions": []
+      },
+      "jr-202625652": {
+        "id": "jr-202625652",
+        "title": "Body Department Controls Engineer",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202625652/body-department-controls-engineer/",
+        "firstSeen": "2026-12-27T19:43:17.247076",
         "restrictions": []
       }
     },
@@ -483671,5 +483685,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-26T19:11:16.883567"
+  "lastUpdated": "2026-12-27T19:54:38.252072"
 }
