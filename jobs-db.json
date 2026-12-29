@@ -54315,6 +54315,34 @@
         "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Disaster-Management-and-Humanitarian-Assistance-Research-Analyst/379390",
         "firstSeen": "2026-12-25T19:36:48.058540",
         "restrictions": []
+      },
+      "379377": {
+        "id": "379377",
+        "title": "Microsoft Identity Entra ID Senior Consultant",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Microsoft-Identity-Entra-ID-Senior-Consultant/379377",
+        "firstSeen": "2026-12-28T23:40:54.609331",
+        "restrictions": []
+      },
+      "379334": {
+        "id": "379334",
+        "title": "IAM Architect \u2013 SailPoint/Okta Senior Consultant",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/IAM-Architect-SailPoint-Okta-Senior-Consultant/379334",
+        "firstSeen": "2026-12-28T23:40:57.700562",
+        "restrictions": []
+      },
+      "379327": {
+        "id": "379327",
+        "title": "Ping Identity/ForgeRock Senior Consultant",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Ping-Identity-ForgeRock-Senior-Consultant/379327",
+        "firstSeen": "2026-12-28T23:40:57.700592",
+        "restrictions": []
+      },
+      "379172": {
+        "id": "379172",
+        "title": "Microsoft Entra ID Senior Consultant",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Microsoft-Entra-ID-Senior-Consultant/379172",
+        "firstSeen": "2026-12-28T23:41:06.330045",
+        "restrictions": []
       }
     },
     "cisco": {
@@ -117719,6 +117747,27 @@
         "url": "https://careers.cisco.com/global/en/job/2034829/Software-Engineer",
         "firstSeen": "2026-12-25T19:48:50.767408",
         "restrictions": []
+      },
+      "2032365": {
+        "id": "2032365",
+        "title": "Senior Mechanical Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2032365/Senior-Mechanical-Engineer",
+        "firstSeen": "2026-12-28T23:50:54.727251",
+        "restrictions": []
+      },
+      "2034828": {
+        "id": "2034828",
+        "title": "ASIC Digital Design Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2034828/ASIC-Digital-Design-Engineer",
+        "firstSeen": "2026-12-28T23:50:58.678295",
+        "restrictions": []
+      },
+      "2034771": {
+        "id": "2034771",
+        "title": "ASIC Physical Design Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2034771/ASIC-Physical-Design-Engineer",
+        "firstSeen": "2026-12-28T23:50:58.684362",
+        "restrictions": []
       }
     },
     "visa": {
@@ -155376,6 +155425,41 @@
         "url": "https://jobs.fidelity.com/en/jobs/2137803/vp-autonomous-operations/",
         "firstSeen": "2026-12-27T18:55:23.141445",
         "restrictions": []
+      },
+      "2139383": {
+        "id": "2139383",
+        "title": "Senior Associate Global Financial Controls Coe",
+        "url": "https://jobs.fidelity.com/en/jobs/2139383/senior-associate-global-financial-controls-coe/",
+        "firstSeen": "2026-12-28T23:51:51.229277",
+        "restrictions": []
+      },
+      "2137124": {
+        "id": "2137124",
+        "title": "Analyst Corporate Actions",
+        "url": "https://jobs.fidelity.com/en/jobs/2137124/analyst-corporate-actions/",
+        "firstSeen": "2026-12-28T23:51:51.233403",
+        "restrictions": []
+      },
+      "2139596": {
+        "id": "2139596",
+        "title": "Regional Brokerage Consultant",
+        "url": "https://jobs.fidelity.com/en/jobs/2139596/regional-brokerage-consultant/",
+        "firstSeen": "2026-12-28T23:51:51.235365",
+        "restrictions": []
+      },
+      "2137265": {
+        "id": "2137265",
+        "title": "Senior Cloud Platform Engineer Code Quality Platforms",
+        "url": "https://jobs.fidelity.com/en/jobs/2137265/senior-cloud-platform-engineer-code-quality-platforms/",
+        "firstSeen": "2026-12-28T23:51:51.239195",
+        "restrictions": []
+      },
+      "2139982": {
+        "id": "2139982",
+        "title": "Wealth Planner Cincinnati Oh",
+        "url": "https://jobs.fidelity.com/en/jobs/2139982/wealth-planner-cincinnati-oh/",
+        "firstSeen": "2026-12-28T23:51:51.242898",
+        "restrictions": []
       }
     },
     "synopsys": {
@@ -171442,6 +171526,13 @@
         "url": "https://careers.synopsys.com/job/ho-chi-minh-city/asic-physical-design-staff-engineer/44408/105038036752",
         "firstSeen": "2026-12-25T19:51:10.094376",
         "restrictions": []
+      },
+      "105162268480": {
+        "id": "105162268480",
+        "title": "Staff Engineer, Hardware Emulation TransactorsNoida, IndiaCategory:EngineeringPosted:12/27/2026Job ID:20370",
+        "url": "https://careers.synopsys.com/job/noida/staff-engineer-hardware-emulation-transactors/44408/105162268480",
+        "firstSeen": "2026-12-29T00:31:53.283284",
+        "restrictions": []
       }
     },
     "chewy": {
@@ -180687,6 +180778,27 @@
         "title": "Area Manager",
         "url": "https://careers.chewy.com/us/en/job/R31712/Area-Manager",
         "firstSeen": "2026-12-23T20:44:59.583661",
+        "restrictions": []
+      },
+      "R31889": {
+        "id": "R31889",
+        "title": "Telehealth Veterinarian",
+        "url": "https://careers.chewy.com/us/en/job/R31889/Telehealth-Veterinarian",
+        "firstSeen": "2026-12-29T00:34:00.713200",
+        "restrictions": []
+      },
+      "R31842": {
+        "id": "R31842",
+        "title": "Control Systems Engineer",
+        "url": "https://careers.chewy.com/us/en/job/R31842/Control-Systems-Engineer",
+        "firstSeen": "2026-12-29T00:34:00.738757",
+        "restrictions": []
+      },
+      "R30333": {
+        "id": "R30333",
+        "title": "Practice Manager",
+        "url": "https://careers.chewy.com/us/en/job/R30333/Practice-Manager",
+        "firstSeen": "2026-12-29T00:34:00.745004",
         "restrictions": []
       }
     },
@@ -193323,6 +193435,20 @@
         "url": "https://www.metacareers.com/profile/job_details/2278871193049971",
         "firstSeen": "2026-12-26T18:55:39.032289",
         "restrictions": []
+      },
+      "30074803715536707": {
+        "id": "30074803715536707",
+        "title": "Account Manager, SMB, CEE Region",
+        "url": "https://www.metacareers.com/profile/job_details/30074803715536707",
+        "firstSeen": "2026-12-29T00:34:46.124335",
+        "restrictions": []
+      },
+      "1811714969850096": {
+        "id": "1811714969850096",
+        "title": "Director, Product Management - Agents and Intelligence",
+        "url": "https://www.metacareers.com/profile/job_details/1811714969850096",
+        "firstSeen": "2026-12-29T00:34:46.132330",
+        "restrictions": []
       }
     },
     "cigna-healthcare": {
@@ -201614,6 +201740,13 @@
         "title": "Manufacturer Relations Advisor - CuraScript SD",
         "url": "https://jobs.thecignagroup.com/us/en/job/26014250/Manufacturer-Relations-Advisor-CuraScript-SD",
         "firstSeen": "2026-12-26T18:58:40.921790",
+        "restrictions": []
+      },
+      "26015328": {
+        "id": "26015328",
+        "title": "Data Measurement & Reporting Advisor - Evernorth - Remote",
+        "url": "https://jobs.thecignagroup.com/us/en/job/26015328/Data-Measurement-Reporting-Advisor-Evernorth-Remote",
+        "firstSeen": "2026-12-29T00:36:34.363772",
         "restrictions": []
       }
     },
@@ -234264,6 +234397,41 @@
         "title": "Pharmacist Consultant",
         "url": "https://careers.elevancehealth.com/pharmacist-consultant/job/9D9236CAC112B9D5271906BA4577DF20",
         "firstSeen": "2026-12-25T19:58:10.505091",
+        "restrictions": []
+      },
+      "CC1F9ABC212C30D475C73C650337F86A": {
+        "id": "CC1F9ABC212C30D475C73C650337F86A",
+        "title": "ASO Contract Admin Manager",
+        "url": "https://careers.elevancehealth.com/aso-contract-admin-manager/job/CC1F9ABC212C30D475C73C650337F86A",
+        "firstSeen": "2026-12-29T00:37:43.331210",
+        "restrictions": []
+      },
+      "2317B09EB450B6E8F6C99CC2BA207319": {
+        "id": "2317B09EB450B6E8F6C99CC2BA207319",
+        "title": "Clinical Fraud Investigator II",
+        "url": "https://careers.elevancehealth.com/clinical-fraud-investigator-ii/job/2317B09EB450B6E8F6C99CC2BA207319",
+        "firstSeen": "2026-12-29T00:37:49.664916",
+        "restrictions": []
+      },
+      "2862E85888B24E76882811F2F2D54E1D": {
+        "id": "2862E85888B24E76882811F2F2D54E1D",
+        "title": "Customer Care Representative I",
+        "url": "https://careers.elevancehealth.com/customer-care-representative-i/job/2862E85888B24E76882811F2F2D54E1D",
+        "firstSeen": "2026-12-29T00:37:55.874504",
+        "restrictions": []
+      },
+      "33A8A84BFDF0E7311E4A42CA3ABFABEA": {
+        "id": "33A8A84BFDF0E7311E4A42CA3ABFABEA",
+        "title": "Customer Care Representative I-Bilingual",
+        "url": "https://careers.elevancehealth.com/customer-care-representative-i-bilingual/job/33A8A84BFDF0E7311E4A42CA3ABFABEA",
+        "firstSeen": "2026-12-29T00:37:55.901069",
+        "restrictions": []
+      },
+      "F64A060D9CA419C39450ED656FBE2584": {
+        "id": "F64A060D9CA419C39450ED656FBE2584",
+        "title": "Information Security Advisor - IGA RBAC",
+        "url": "https://careers.elevancehealth.com/information-security-advisor-iga-rbac/job/F64A060D9CA419C39450ED656FBE2584",
+        "firstSeen": "2026-12-29T00:38:12.002403",
         "restrictions": []
       }
     },
@@ -284569,6 +284737,27 @@
         "url": "https://search-careers.gm.com/en/jobs/jr-202625652/body-department-controls-engineer/",
         "firstSeen": "2026-12-27T19:43:17.247076",
         "restrictions": []
+      },
+      "jr-202624795": {
+        "id": "jr-202624795",
+        "title": "Ajudante de Cozinha",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202624795/ajudante-de-cozinha/",
+        "firstSeen": "2026-12-29T00:38:53.008584",
+        "restrictions": []
+      },
+      "jr-202624694": {
+        "id": "jr-202624694",
+        "title": "Ajudante Geral de Restaurante",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202624694/ajudante-geral-de-restaurante/",
+        "firstSeen": "2026-12-29T00:38:53.013424",
+        "restrictions": []
+      },
+      "jr-202624696": {
+        "id": "jr-202624696",
+        "title": "Ajudante de Cozinha - Joinville/SC",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202624696/ajudante-de-cozinha-joinville-sc/",
+        "firstSeen": "2026-12-29T00:38:53.017509",
+        "restrictions": []
       }
     },
     "cocacola": {
@@ -303703,6 +303892,41 @@
         "title": "Senior Post-silicon Validation and Debug Engineer",
         "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Senior-Post-silicon-Validation-and-Debug-Engineer_JR0290335",
         "firstSeen": "2026-12-25T20:02:12.627104",
+        "restrictions": []
+      },
+      "JR0290239": {
+        "id": "JR0290239",
+        "title": "TCM Bulk Chemical Technician",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/TCM-Bulk-Chemical-Technician_JR0290239",
+        "firstSeen": "2026-12-29T00:41:48.726246",
+        "restrictions": []
+      },
+      "JR0290085": {
+        "id": "JR0290085",
+        "title": "TCM Bulk Chemical Technician",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/TCM-Bulk-Chemical-Technician_JR0290085",
+        "firstSeen": "2026-12-29T00:41:48.729680",
+        "restrictions": []
+      },
+      "JR0290084": {
+        "id": "JR0290084",
+        "title": "TCM Bulk Chemical Technician",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/TCM-Bulk-Chemical-Technician_JR0290084",
+        "firstSeen": "2026-12-29T00:41:48.732807",
+        "restrictions": []
+      },
+      "JR0290082": {
+        "id": "JR0290082",
+        "title": "TCM Bulk Chemical Technician",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/TCM-Bulk-Chemical-Technician_JR0290082",
+        "firstSeen": "2026-12-29T00:41:48.735954",
+        "restrictions": []
+      },
+      "JR0288283": {
+        "id": "JR0288283",
+        "title": "AI Software Engineering Summer Intern",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283",
+        "firstSeen": "2026-12-29T00:41:48.742165",
         "restrictions": []
       }
     },
@@ -330327,6 +330551,20 @@
         "title": "Asset Services Operations- Director (AVP)",
         "url": "https://morganstanley.eightfold.ai/careers/job/549801589088?source=mscom",
         "firstSeen": "2026-12-24T20:58:34.377929",
+        "restrictions": []
+      },
+      "549801993163": {
+        "id": "549801993163",
+        "title": "Risk Officer",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801993163?source=mscom",
+        "firstSeen": "2026-12-29T00:44:50.266350",
+        "restrictions": []
+      },
+      "549802230646": {
+        "id": "549802230646",
+        "title": "Client Relationship Analyst",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549802230646?source=mscom",
+        "firstSeen": "2026-12-29T00:44:50.297907",
         "restrictions": []
       }
     },
@@ -365932,6 +366170,13 @@
         "url": "https://careers.gehealthcare.com/global/en/job/R4051669/ATD-Scientist",
         "firstSeen": "2026-12-26T19:08:27.760311",
         "restrictions": []
+      },
+      "R4051507": {
+        "id": "R4051507",
+        "title": "Business Intelligence Leader",
+        "url": "https://careers.gehealthcare.com/global/en/job/R4051507/Business-Intelligence-Leader",
+        "firstSeen": "2026-12-29T00:46:16.745109",
+        "restrictions": []
       }
     },
     "walmart": {
@@ -377579,6 +377824,22 @@
         "firstSeen": "2026-12-22T21:26:23.355530",
         "restrictions": [],
         "location": "New York, USA, Remote"
+      },
+      "8508391": {
+        "id": "8508391",
+        "title": "Global Campaign Manager, Field Enablement & Registration Growth - DASH & Summits",
+        "url": "https://boards.greenhouse.io/datadog/jobs/8508391",
+        "firstSeen": "2026-12-29T00:47:29.697677",
+        "restrictions": [],
+        "location": "New York, New York, USA"
+      },
+      "8507283": {
+        "id": "8507283",
+        "title": "Senior Partner Marketing Manager",
+        "url": "https://boards.greenhouse.io/datadog/jobs/8507283",
+        "firstSeen": "2026-12-29T00:47:29.697921",
+        "restrictions": [],
+        "location": "New York, New York, USA"
       }
     },
     "commerce": {
@@ -403885,6 +404146,48 @@
         "title": "Senior Native iOS Engineer",
         "url": "https://search.jobs.barclays/job/northampton/senior-native-ios-engineer/13015/96474922736",
         "firstSeen": "2026-12-26T19:10:40.740768",
+        "restrictions": []
+      },
+      "105185011440": {
+        "id": "105185011440",
+        "title": "VP \u2013 Markets Trading (Securitized Products / Residential Finance)",
+        "url": "https://search.jobs.barclays/job/new-york/vp-markets-trading-securitized-products-residential-finance/13015/105185011440",
+        "firstSeen": "2026-12-29T00:48:31.847319",
+        "restrictions": []
+      },
+      "105185006224": {
+        "id": "105185006224",
+        "title": "VP, Colleague Engagement & Programs",
+        "url": "https://search.jobs.barclays/job/new-york/vp-colleague-engagement-and-programs/13015/105185006224",
+        "firstSeen": "2026-12-29T00:48:31.847346",
+        "restrictions": []
+      },
+      "104348344208": {
+        "id": "104348344208",
+        "title": "Analyst - PC & FC Casablanca FGAAP",
+        "url": "https://search.jobs.barclays/job/chennai/analyst-pc-and-fc-casablanca-fgaap/13015/104348344208",
+        "firstSeen": "2026-12-29T00:48:31.847357",
+        "restrictions": []
+      },
+      "105172127072": {
+        "id": "105172127072",
+        "title": "Assistant VP \u2013 BIIC Business Manager",
+        "url": "https://search.jobs.barclays/job/mumbai/assistant-vp-biic-business-manager/13015/105172127072",
+        "firstSeen": "2026-12-29T00:48:31.847376",
+        "restrictions": []
+      },
+      "103812866624": {
+        "id": "103812866624",
+        "title": "Senior Java Developer",
+        "url": "https://search.jobs.barclays/job/chennai/senior-java-developer/13015/103812866624",
+        "firstSeen": "2026-12-29T00:48:31.847452",
+        "restrictions": []
+      },
+      "104166486528": {
+        "id": "104166486528",
+        "title": "Senior Service Engineer",
+        "url": "https://search.jobs.barclays/job/pune/senior-service-engineer/13015/104166486528",
+        "firstSeen": "2026-12-29T00:48:31.847466",
         "restrictions": []
       }
     },
@@ -483658,6 +483961,41 @@
         "url": "https://jobs.apple.com/en-us/details/200702655-2159/us-senior-manager?team=APPST",
         "firstSeen": "2026-12-24T21:02:23.383854",
         "restrictions": []
+      },
+      "200703145-1354": {
+        "id": "200703145-1354",
+        "title": "Community Specialist, Channel Retail",
+        "url": "https://jobs.apple.com/en-us/details/200703145-1354/community-specialist-channel-retail?team=SLDEV",
+        "firstSeen": "2026-12-29T00:48:39.224939",
+        "restrictions": []
+      },
+      "200702865-0157": {
+        "id": "200702865-0157",
+        "title": "Digital Experience Strategist",
+        "url": "https://jobs.apple.com/en-us/details/200702865-0157/digital-experience-strategist?team=SLDEV",
+        "firstSeen": "2026-12-29T00:48:39.233064",
+        "restrictions": []
+      },
+      "200702865-0836": {
+        "id": "200702865-0836",
+        "title": "Digital Experience Strategist",
+        "url": "https://jobs.apple.com/en-us/details/200702865-0836/digital-experience-strategist?team=SLDEV",
+        "firstSeen": "2026-12-29T00:48:39.241201",
+        "restrictions": []
+      },
+      "200702868-0836": {
+        "id": "200702868-0836",
+        "title": "Visual Merchandising 3D Producer",
+        "url": "https://jobs.apple.com/en-us/details/200702868-0836/visual-merchandising-3d-producer?team=MKTG",
+        "firstSeen": "2026-12-29T00:48:39.249116",
+        "restrictions": []
+      },
+      "200701863-0836": {
+        "id": "200701863-0836",
+        "title": "Sr Developer Tools Product Designer, Human Interface Design - PA&T",
+        "url": "https://jobs.apple.com/en-us/details/200701863-0836/sr-developer-tools-product-designer-human-interface-design-pa-t?team=SFTWR",
+        "firstSeen": "2026-12-29T00:48:39.256641",
+        "restrictions": []
       }
     },
     "rhoda": {},
@@ -483685,5 +484023,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-27T19:54:38.252072"
+  "lastUpdated": "2026-12-29T00:49:28.335283"
 }
