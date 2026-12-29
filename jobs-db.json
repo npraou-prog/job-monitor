@@ -54343,6 +54343,34 @@
         "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Microsoft-Entra-ID-Senior-Consultant/379172",
         "firstSeen": "2026-12-28T23:41:06.330045",
         "restrictions": []
+      },
+      "379397": {
+        "id": "379397",
+        "title": "Project - Program Analytics & Insights Evaluator II",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Program-Analytics-Insights-Evaluator-II/379397",
+        "firstSeen": "2026-12-29T21:04:43.945318",
+        "restrictions": []
+      },
+      "379393": {
+        "id": "379393",
+        "title": "Cyber Operate Manager - IAM Engineer, Federation & Access Control (PingFederate | Java | ABAC)",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Cyber-Operate-Manager-IAM-Engineer-Federation-Access-Control-PingFederate-Java-ABAC/379393",
+        "firstSeen": "2026-12-29T21:04:43.945343",
+        "restrictions": []
+      },
+      "379391": {
+        "id": "379391",
+        "title": "Senior Cybersecurity Architect, COMSEC",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Cybersecurity-Architect-COMSEC/379391",
+        "firstSeen": "2026-12-29T21:04:43.945355",
+        "restrictions": []
+      },
+      "379383": {
+        "id": "379383",
+        "title": "Specialist Lead, Risk and Compliance Services",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Specialist-Lead-Risk-and-Compliance-Services/379383",
+        "firstSeen": "2026-12-29T21:04:43.945375",
+        "restrictions": []
       }
     },
     "cisco": {
@@ -117768,6 +117796,244 @@
         "url": "https://careers.cisco.com/global/en/job/2034771/ASIC-Physical-Design-Engineer",
         "firstSeen": "2026-12-28T23:50:58.684362",
         "restrictions": []
+      },
+      "2033155": {
+        "id": "2033155",
+        "title": "Leader, Software Engineering - Hyperfabric",
+        "url": "https://careers.cisco.com/global/en/job/2033155/Leader-Software-Engineering-Hyperfabric",
+        "firstSeen": "2026-12-29T21:08:05.860680",
+        "restrictions": []
+      },
+      "2032442": {
+        "id": "2032442",
+        "title": "Senior Staff Product Manager",
+        "url": "https://careers.cisco.com/global/en/job/2032442/Senior-Staff-Product-Manager",
+        "firstSeen": "2026-12-29T21:08:05.866720",
+        "restrictions": []
+      },
+      "2033621": {
+        "id": "2033621",
+        "title": "Manager, Corporate Development",
+        "url": "https://careers.cisco.com/global/en/job/2033621/Manager-Corporate-Development",
+        "firstSeen": "2026-12-29T21:08:14.614242",
+        "restrictions": []
+      },
+      "2032698": {
+        "id": "2032698",
+        "title": "Data Engineer- Supply Chain (Remote)",
+        "url": "https://careers.cisco.com/global/en/job/2032698/Data-Engineer-Supply-Chain-Remote",
+        "firstSeen": "2026-12-29T21:08:14.632047",
+        "restrictions": []
+      },
+      "2033334": {
+        "id": "2033334",
+        "title": "Principal Software Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2033334/Principal-Software-Engineer",
+        "firstSeen": "2026-12-29T21:08:34.182467",
+        "restrictions": []
+      },
+      "2033422": {
+        "id": "2033422",
+        "title": "Software Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2033422/Software-Engineer",
+        "firstSeen": "2026-12-29T21:08:34.190250",
+        "restrictions": []
+      },
+      "2030913": {
+        "id": "2030913",
+        "title": "M&A Integration Project Manager",
+        "url": "https://careers.cisco.com/global/en/job/2030913/M-A-Integration-Project-Manager",
+        "firstSeen": "2026-12-29T21:09:05.306017",
+        "restrictions": []
+      },
+      "2032692": {
+        "id": "2032692",
+        "title": "Logistics Project Manager",
+        "url": "https://careers.cisco.com/global/en/job/2032692/Logistics-Project-Manager",
+        "firstSeen": "2026-12-29T21:09:09.909846",
+        "restrictions": []
+      },
+      "2033178": {
+        "id": "2033178",
+        "title": "Engineering Product Manager (Remote)",
+        "url": "https://careers.cisco.com/global/en/job/2033178/Engineering-Product-Manager-Remote",
+        "firstSeen": "2026-12-29T21:09:09.947316",
+        "restrictions": []
+      },
+      "2033386": {
+        "id": "2033386",
+        "title": "Campaign Delivery Manager",
+        "url": "https://careers.cisco.com/global/en/job/2033386/Campaign-Delivery-Manager",
+        "firstSeen": "2026-12-29T21:09:15.133824",
+        "restrictions": []
+      },
+      "2033221": {
+        "id": "2033221",
+        "title": "Software Engineer \u2013 AI Developer Tools - 7+ yrs",
+        "url": "https://careers.cisco.com/global/en/job/2033221/Software-Engineer-AI-Developer-Tools-7-yrs",
+        "firstSeen": "2026-12-29T21:10:38.201906",
+        "restrictions": []
+      },
+      "2033464": {
+        "id": "2033464",
+        "title": "Renewals Manager",
+        "url": "https://careers.cisco.com/global/en/job/2033464/Renewals-Manager",
+        "firstSeen": "2026-12-29T21:12:07.075388",
+        "restrictions": []
+      },
+      "2033239": {
+        "id": "2033239",
+        "title": "Solutions Engineer, Splunk",
+        "url": "https://careers.cisco.com/global/en/job/2033239/Solutions-Engineer-Splunk",
+        "firstSeen": "2026-12-29T21:12:11.837098",
+        "restrictions": []
+      },
+      "2033220": {
+        "id": "2033220",
+        "title": "Senior Performance Engineer - AI Tools, AWS, CI/CD - 7+ yrs",
+        "url": "https://careers.cisco.com/global/en/job/2033220/Senior-Performance-Engineer-AI-Tools-AWS-CI-CD-7-yrs",
+        "firstSeen": "2026-12-29T21:13:02.166528",
+        "restrictions": []
+      },
+      "2034585": {
+        "id": "2034585",
+        "title": "Distribution Account Executive - Romania & Republic of Moldova",
+        "url": "https://careers.cisco.com/global/en/job/2034585/Distribution-Account-Executive-Romania-Republic-of-Moldova",
+        "firstSeen": "2026-12-29T21:14:23.309050",
+        "restrictions": []
+      },
+      "2031019": {
+        "id": "2031019",
+        "title": "Account Executive - Public Sector - Prague",
+        "url": "https://careers.cisco.com/global/en/job/2031019/Account-Executive-Public-Sector-Prague",
+        "firstSeen": "2026-12-29T21:14:45.315953",
+        "restrictions": []
+      },
+      "2033495": {
+        "id": "2033495",
+        "title": "Supply Chain Inventory Analyst",
+        "url": "https://careers.cisco.com/global/en/job/2033495/Supply-Chain-Inventory-Analyst",
+        "firstSeen": "2026-12-29T21:15:07.193484",
+        "restrictions": []
+      },
+      "2030060": {
+        "id": "2030060",
+        "title": "Information Security Engineer (Onsite)",
+        "url": "https://careers.cisco.com/global/en/job/2030060/Information-Security-Engineer-Onsite",
+        "firstSeen": "2026-12-29T21:15:19.919952",
+        "restrictions": []
+      },
+      "2033711": {
+        "id": "2033711",
+        "title": "Customer Experience Manager",
+        "url": "https://careers.cisco.com/global/en/job/2033711/Customer-Experience-Manager",
+        "firstSeen": "2026-12-29T21:15:24.095339",
+        "restrictions": []
+      },
+      "2033952": {
+        "id": "2033952",
+        "title": "Account Executive - Architecture",
+        "url": "https://careers.cisco.com/global/en/job/2033952/Account-Executive-Architecture",
+        "firstSeen": "2026-12-29T21:15:24.110375",
+        "restrictions": []
+      },
+      "2031312": {
+        "id": "2031312",
+        "title": "Customer Experience - Customer Success Technical Lead, Platform",
+        "url": "https://careers.cisco.com/global/en/job/2031312/Customer-Experience-Customer-Success-Technical-Lead-Platform",
+        "firstSeen": "2026-12-29T21:15:24.116323",
+        "restrictions": []
+      },
+      "2032438": {
+        "id": "2032438",
+        "title": "Solutions Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2032438/Solutions-Engineer",
+        "firstSeen": "2026-12-29T21:15:24.140040",
+        "restrictions": []
+      },
+      "2034279": {
+        "id": "2034279",
+        "title": "Logistics Project Manager",
+        "url": "https://careers.cisco.com/global/en/job/2034279/Logistics-Project-Manager",
+        "firstSeen": "2026-12-29T21:15:37.562201",
+        "restrictions": []
+      },
+      "2032210": {
+        "id": "2032210",
+        "title": "Account Executive - Portfolio",
+        "url": "https://careers.cisco.com/global/en/job/2032210/Account-Executive-Portfolio",
+        "firstSeen": "2026-12-29T21:15:37.577478",
+        "restrictions": []
+      },
+      "2034240": {
+        "id": "2034240",
+        "title": "Solutions Engineer - Collaboration",
+        "url": "https://careers.cisco.com/global/en/job/2034240/Solutions-Engineer-Collaboration",
+        "firstSeen": "2026-12-29T21:15:37.592339",
+        "restrictions": []
+      },
+      "2029680": {
+        "id": "2029680",
+        "title": "Partner Marketing Manager",
+        "url": "https://careers.cisco.com/global/en/job/2029680/Partner-Marketing-Manager",
+        "firstSeen": "2026-12-29T21:15:55.507208",
+        "restrictions": []
+      },
+      "2034258": {
+        "id": "2034258",
+        "title": "Strategy & Planning Manager",
+        "url": "https://careers.cisco.com/global/en/job/2034258/Strategy-Planning-Manager",
+        "firstSeen": "2026-12-29T21:15:55.521633",
+        "restrictions": []
+      },
+      "2033964": {
+        "id": "2033964",
+        "title": "Account Executive - Small & Medium Business - South Africa",
+        "url": "https://careers.cisco.com/global/en/job/2033964/Account-Executive-Small-Medium-Business-South-Africa",
+        "firstSeen": "2026-12-29T21:16:00.055942",
+        "restrictions": []
+      },
+      "2033410": {
+        "id": "2033410",
+        "title": "Full Stack Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2033410/Full-Stack-Engineer",
+        "firstSeen": "2026-12-29T21:16:00.077175",
+        "restrictions": []
+      },
+      "2033966": {
+        "id": "2033966",
+        "title": "High Touch Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2033966/High-Touch-Engineer",
+        "firstSeen": "2026-12-29T21:16:19.934205",
+        "restrictions": []
+      },
+      "2033671": {
+        "id": "2033671",
+        "title": "Solutions Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2033671/Solutions-Engineer",
+        "firstSeen": "2026-12-29T21:16:19.941267",
+        "restrictions": []
+      },
+      "2031315": {
+        "id": "2031315",
+        "title": "Customer Experience - Customer Success Technical Lead, Security",
+        "url": "https://careers.cisco.com/global/en/job/2031315/Customer-Experience-Customer-Success-Technical-Lead-Security",
+        "firstSeen": "2026-12-29T21:16:19.957540",
+        "restrictions": []
+      },
+      "2031154": {
+        "id": "2031154",
+        "title": "Automation Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2031154/Automation-Engineer",
+        "firstSeen": "2026-12-29T21:16:19.963900",
+        "restrictions": []
+      },
+      "2030086": {
+        "id": "2030086",
+        "title": "Information Security Engineer (Onsite)",
+        "url": "https://careers.cisco.com/global/en/job/2030086/Information-Security-Engineer-Onsite",
+        "firstSeen": "2026-12-29T21:16:24.241720",
+        "restrictions": []
       }
     },
     "visa": {
@@ -155460,6 +155726,643 @@
         "url": "https://jobs.fidelity.com/en/jobs/2139982/wealth-planner-cincinnati-oh/",
         "firstSeen": "2026-12-28T23:51:51.242898",
         "restrictions": []
+      },
+      "2139419": {
+        "id": "2139419",
+        "title": "Lead Retirement Administrator Center Of Excellence Fidelity Workplace Consulting",
+        "url": "https://jobs.fidelity.com/en/jobs/2139419/lead-retirement-administrator-center-of-excellence-fidelity-workplace-consulting/",
+        "firstSeen": "2026-12-29T21:17:39.255655",
+        "restrictions": []
+      },
+      "2139712": {
+        "id": "2139712",
+        "title": "Manager Trading Opeartions",
+        "url": "https://jobs.fidelity.com/en/jobs/2139712/manager-trading-opeartions/",
+        "firstSeen": "2026-12-29T21:17:39.259551",
+        "restrictions": []
+      },
+      "2139775": {
+        "id": "2139775",
+        "title": "Manager Participant Services",
+        "url": "https://jobs.fidelity.com/en/jobs/2139775/manager-participant-services/",
+        "firstSeen": "2026-12-29T21:17:39.261429",
+        "restrictions": []
+      },
+      "2140418": {
+        "id": "2140418",
+        "title": "Planning Consultant Reno Nv",
+        "url": "https://jobs.fidelity.com/en/jobs/2140418/planning-consultant-reno-nv/",
+        "firstSeen": "2026-12-29T21:17:39.263299",
+        "restrictions": []
+      },
+      "2139793": {
+        "id": "2139793",
+        "title": "Financial Representative Dunwoody Ga",
+        "url": "https://jobs.fidelity.com/en/jobs/2139793/financial-representative-dunwoody-ga/",
+        "firstSeen": "2026-12-29T21:17:50.921977",
+        "restrictions": []
+      },
+      "2139907": {
+        "id": "2139907",
+        "title": "Financial Representative Alexandria Va",
+        "url": "https://jobs.fidelity.com/en/jobs/2139907/financial-representative-alexandria-va/",
+        "firstSeen": "2026-12-29T21:17:50.923503",
+        "restrictions": []
+      },
+      "2139780": {
+        "id": "2139780",
+        "title": "Financial Representative Warrington Pa",
+        "url": "https://jobs.fidelity.com/en/jobs/2139780/financial-representative-warrington-pa/",
+        "firstSeen": "2026-12-29T21:17:50.924968",
+        "restrictions": []
+      },
+      "2140327": {
+        "id": "2140327",
+        "title": "401K Implementation Project Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2140327/401k-implementation-project-manager/",
+        "firstSeen": "2026-12-29T21:17:50.926340",
+        "restrictions": []
+      },
+      "2139743": {
+        "id": "2139743",
+        "title": "Planning Consultant Sacramento Ca",
+        "url": "https://jobs.fidelity.com/en/jobs/2139743/planning-consultant-sacramento-ca/",
+        "firstSeen": "2026-12-29T21:17:50.927885",
+        "restrictions": []
+      },
+      "2140107": {
+        "id": "2140107",
+        "title": "Financial Representative Hilton Head Sc",
+        "url": "https://jobs.fidelity.com/en/jobs/2140107/financial-representative-hilton-head-sc/",
+        "firstSeen": "2026-12-29T21:17:54.753534",
+        "restrictions": []
+      },
+      "2139504": {
+        "id": "2139504",
+        "title": "Analyst Quantitative Investment Management",
+        "url": "https://jobs.fidelity.com/en/jobs/2139504/analyst-quantitative-investment-management/",
+        "firstSeen": "2026-12-29T21:17:54.755401",
+        "restrictions": []
+      },
+      "2139892": {
+        "id": "2139892",
+        "title": "Senior Manager Meetings Events Procurement Vendor Operations",
+        "url": "https://jobs.fidelity.com/en/jobs/2139892/senior-manager-meetings-events-procurement-vendor-operations/",
+        "firstSeen": "2026-12-29T21:17:54.756914",
+        "restrictions": []
+      },
+      "2138455": {
+        "id": "2138455",
+        "title": "Senior Manager Am Treasurers Office Alternative Accounting Oversight",
+        "url": "https://jobs.fidelity.com/en/jobs/2138455/senior-manager-am-treasurers-office-alternative-accounting-oversight/",
+        "firstSeen": "2026-12-29T21:17:54.760041",
+        "restrictions": []
+      },
+      "2139913": {
+        "id": "2139913",
+        "title": "Financial Representative Arlington Va",
+        "url": "https://jobs.fidelity.com/en/jobs/2139913/financial-representative-arlington-va/",
+        "firstSeen": "2026-12-29T21:17:54.766682",
+        "restrictions": []
+      },
+      "2139796": {
+        "id": "2139796",
+        "title": "Financial Consultant Virginia Beach Va",
+        "url": "https://jobs.fidelity.com/en/jobs/2139796/financial-consultant-virginia-beach-va/",
+        "firstSeen": "2026-12-29T21:17:54.768569",
+        "restrictions": []
+      },
+      "2139261": {
+        "id": "2139261",
+        "title": "Principal Database Administrator Db2 Zos",
+        "url": "https://jobs.fidelity.com/en/jobs/2139261/principal-database-administrator-db2-zos/",
+        "firstSeen": "2026-12-29T21:17:59.038425",
+        "restrictions": []
+      },
+      "2139682": {
+        "id": "2139682",
+        "title": "Real Estate Senior Systems Analyst",
+        "url": "https://jobs.fidelity.com/en/jobs/2139682/real-estate-senior-systems-analyst/",
+        "firstSeen": "2026-12-29T21:17:59.042660",
+        "restrictions": []
+      },
+      "2131735": {
+        "id": "2131735",
+        "title": "Financial Customer Associate Westlake",
+        "url": "https://jobs.fidelity.com/en/jobs/2131735/financial-customer-associate-westlake/",
+        "firstSeen": "2026-12-29T21:17:59.044182",
+        "restrictions": []
+      },
+      "2138729": {
+        "id": "2138729",
+        "title": "Senior Cloud Database Engineer Postgresql Nosql",
+        "url": "https://jobs.fidelity.com/en/jobs/2138729/senior-cloud-database-engineer-postgresql-nosql/",
+        "firstSeen": "2026-12-29T21:17:59.045672",
+        "restrictions": []
+      },
+      "2139677": {
+        "id": "2139677",
+        "title": "Financial Representative New Haven Ct",
+        "url": "https://jobs.fidelity.com/en/jobs/2139677/financial-representative-new-haven-ct/",
+        "firstSeen": "2026-12-29T21:18:02.897149",
+        "restrictions": []
+      },
+      "2139704": {
+        "id": "2139704",
+        "title": "Senior Database Administrator Db2 Zos",
+        "url": "https://jobs.fidelity.com/en/jobs/2139704/senior-database-administrator-db2-zos/",
+        "firstSeen": "2026-12-29T21:18:02.898699",
+        "restrictions": []
+      },
+      "2139819": {
+        "id": "2139819",
+        "title": "Financial Consultant 1 Scottsdale Az",
+        "url": "https://jobs.fidelity.com/en/jobs/2139819/financial-consultant-1-scottsdale-az/",
+        "firstSeen": "2026-12-29T21:18:02.902342",
+        "restrictions": []
+      },
+      "2139193": {
+        "id": "2139193",
+        "title": "Financial Consultant Wayne Nj",
+        "url": "https://jobs.fidelity.com/en/jobs/2139193/financial-consultant-wayne-nj/",
+        "firstSeen": "2026-12-29T21:18:02.906781",
+        "restrictions": []
+      },
+      "2138813": {
+        "id": "2138813",
+        "title": "Investment Management Consultant Ii Rcs",
+        "url": "https://jobs.fidelity.com/en/jobs/2138813/investment-management-consultant-ii-rcs/",
+        "firstSeen": "2026-12-29T21:18:02.908279",
+        "restrictions": []
+      },
+      "2139676": {
+        "id": "2139676",
+        "title": "Financial Representative Greenwich Ct",
+        "url": "https://jobs.fidelity.com/en/jobs/2139676/financial-representative-greenwich-ct/",
+        "firstSeen": "2026-12-29T21:18:02.910098",
+        "restrictions": []
+      },
+      "2139656": {
+        "id": "2139656",
+        "title": "Principal Software Engineerdeveloper",
+        "url": "https://jobs.fidelity.com/en/jobs/2139656/principal-software-engineerdeveloper/",
+        "firstSeen": "2026-12-29T21:18:02.913262",
+        "restrictions": []
+      },
+      "2139641": {
+        "id": "2139641",
+        "title": "Director Marketing",
+        "url": "https://jobs.fidelity.com/en/jobs/2139641/director-marketing/",
+        "firstSeen": "2026-12-29T21:18:02.914734",
+        "restrictions": []
+      },
+      "2139686": {
+        "id": "2139686",
+        "title": "Senior Data Engineer",
+        "url": "https://jobs.fidelity.com/en/jobs/2139686/senior-data-engineer/",
+        "firstSeen": "2026-12-29T21:18:02.916229",
+        "restrictions": []
+      },
+      "2139711": {
+        "id": "2139711",
+        "title": "Principal Data Engineer",
+        "url": "https://jobs.fidelity.com/en/jobs/2139711/principal-data-engineer/",
+        "firstSeen": "2026-12-29T21:18:02.917622",
+        "restrictions": []
+      },
+      "2139059": {
+        "id": "2139059",
+        "title": "Tem Tax Exempt Market Core Account Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2139059/tem-tax-exempt-market-core-account-manager/",
+        "firstSeen": "2026-12-29T21:18:02.918949",
+        "restrictions": []
+      },
+      "2139664": {
+        "id": "2139664",
+        "title": "Director Product Management",
+        "url": "https://jobs.fidelity.com/en/jobs/2139664/director-product-management/",
+        "firstSeen": "2026-12-29T21:18:02.920372",
+        "restrictions": []
+      },
+      "2136589": {
+        "id": "2136589",
+        "title": "Vice President Wealth Planner Houston Tx River Oakshighland Village",
+        "url": "https://jobs.fidelity.com/en/jobs/2136589/vice-president-wealth-planner-houston-tx-river-oakshighland-village/",
+        "firstSeen": "2026-12-29T21:18:06.748354",
+        "restrictions": []
+      },
+      "2139702": {
+        "id": "2139702",
+        "title": "Principal Software Engineerdeveloper",
+        "url": "https://jobs.fidelity.com/en/jobs/2139702/principal-software-engineerdeveloper/",
+        "firstSeen": "2026-12-29T21:18:06.750230",
+        "restrictions": []
+      },
+      "2139674": {
+        "id": "2139674",
+        "title": "Principal Software Engineerdeveloper",
+        "url": "https://jobs.fidelity.com/en/jobs/2139674/principal-software-engineerdeveloper/",
+        "firstSeen": "2026-12-29T21:18:06.751890",
+        "restrictions": []
+      },
+      "2139556": {
+        "id": "2139556",
+        "title": "Planning Consultant Knoxville Tn",
+        "url": "https://jobs.fidelity.com/en/jobs/2139556/planning-consultant-knoxville-tn/",
+        "firstSeen": "2026-12-29T21:18:06.753988",
+        "restrictions": []
+      },
+      "2139370": {
+        "id": "2139370",
+        "title": "Senior Vice President Brokerage And Devonshire Investors Accounting",
+        "url": "https://jobs.fidelity.com/en/jobs/2139370/senior-vice-president-brokerage-and-devonshire-investors-accounting/",
+        "firstSeen": "2026-12-29T21:18:06.755491",
+        "restrictions": []
+      },
+      "2139716": {
+        "id": "2139716",
+        "title": "Principal Software Engineerdeveloper",
+        "url": "https://jobs.fidelity.com/en/jobs/2139716/principal-software-engineerdeveloper/",
+        "firstSeen": "2026-12-29T21:18:06.759946",
+        "restrictions": []
+      },
+      "2139339": {
+        "id": "2139339",
+        "title": "Planning Consultant Fairfield Ct",
+        "url": "https://jobs.fidelity.com/en/jobs/2139339/planning-consultant-fairfield-ct/",
+        "firstSeen": "2026-12-29T21:18:06.761484",
+        "restrictions": []
+      },
+      "2139464": {
+        "id": "2139464",
+        "title": "Branch Leader Sugar Land Tx",
+        "url": "https://jobs.fidelity.com/en/jobs/2139464/branch-leader-sugar-land-tx/",
+        "firstSeen": "2026-12-29T21:18:06.764515",
+        "restrictions": []
+      },
+      "2139703": {
+        "id": "2139703",
+        "title": "Senior Mobile Developer",
+        "url": "https://jobs.fidelity.com/en/jobs/2139703/senior-mobile-developer/",
+        "firstSeen": "2026-12-29T21:18:06.776661",
+        "restrictions": []
+      },
+      "2139723": {
+        "id": "2139723",
+        "title": "Principal Software Engineerdeveloper",
+        "url": "https://jobs.fidelity.com/en/jobs/2139723/principal-software-engineerdeveloper/",
+        "firstSeen": "2026-12-29T21:18:06.778071",
+        "restrictions": []
+      },
+      "2139727": {
+        "id": "2139727",
+        "title": "Director Architecture",
+        "url": "https://jobs.fidelity.com/en/jobs/2139727/director-architecture/",
+        "firstSeen": "2026-12-29T21:18:10.622307",
+        "restrictions": []
+      },
+      "2139615": {
+        "id": "2139615",
+        "title": "Director Architecture",
+        "url": "https://jobs.fidelity.com/en/jobs/2139615/director-architecture/",
+        "firstSeen": "2026-12-29T21:18:10.624131",
+        "restrictions": []
+      },
+      "2138668": {
+        "id": "2138668",
+        "title": "Sr Software Engineer",
+        "url": "https://jobs.fidelity.com/en/jobs/2138668/sr-software-engineer/",
+        "firstSeen": "2026-12-29T21:18:10.625708",
+        "restrictions": []
+      },
+      "2139651": {
+        "id": "2139651",
+        "title": "Financial Representative The Woodlands Tx",
+        "url": "https://jobs.fidelity.com/en/jobs/2139651/financial-representative-the-woodlands-tx/",
+        "firstSeen": "2026-12-29T21:18:10.627188",
+        "restrictions": []
+      },
+      "2139094": {
+        "id": "2139094",
+        "title": "Vp Managing Director 401K Relationship Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2139094/vp-managing-director-401k-relationship-manager/",
+        "firstSeen": "2026-12-29T21:18:10.631732",
+        "restrictions": []
+      },
+      "2139032": {
+        "id": "2139032",
+        "title": "Investment Consultant Fort Worth Tx",
+        "url": "https://jobs.fidelity.com/en/jobs/2139032/investment-consultant-fort-worth-tx/",
+        "firstSeen": "2026-12-29T21:18:10.634874",
+        "restrictions": []
+      },
+      "2139302": {
+        "id": "2139302",
+        "title": "Planning Consultant Nashua Nh",
+        "url": "https://jobs.fidelity.com/en/jobs/2139302/planning-consultant-nashua-nh/",
+        "firstSeen": "2026-12-29T21:18:10.637787",
+        "restrictions": []
+      },
+      "2139091": {
+        "id": "2139091",
+        "title": "Vice President Managing Director 401K Relationship Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2139091/vice-president-managing-director-401k-relationship-manager/",
+        "firstSeen": "2026-12-29T21:18:10.639264",
+        "restrictions": []
+      },
+      "2139678": {
+        "id": "2139678",
+        "title": "Financial Representative St Louis Mo",
+        "url": "https://jobs.fidelity.com/en/jobs/2139678/financial-representative-st-louis-mo/",
+        "firstSeen": "2026-12-29T21:18:10.640787",
+        "restrictions": []
+      },
+      "2139797": {
+        "id": "2139797",
+        "title": "Financial Representative Chesterfield Mo",
+        "url": "https://jobs.fidelity.com/en/jobs/2139797/financial-representative-chesterfield-mo/",
+        "firstSeen": "2026-12-29T21:18:10.642381",
+        "restrictions": []
+      },
+      "2138711": {
+        "id": "2138711",
+        "title": "Senior Database Administrator Dba",
+        "url": "https://jobs.fidelity.com/en/jobs/2138711/senior-database-administrator-dba/",
+        "firstSeen": "2026-12-29T21:18:10.643819",
+        "restrictions": []
+      },
+      "2137120": {
+        "id": "2137120",
+        "title": "Senior Business Analyst",
+        "url": "https://jobs.fidelity.com/en/jobs/2137120/senior-business-analyst/",
+        "firstSeen": "2026-12-29T21:18:10.645255",
+        "restrictions": []
+      },
+      "2139605": {
+        "id": "2139605",
+        "title": "Investment Consultant Arlington Va",
+        "url": "https://jobs.fidelity.com/en/jobs/2139605/investment-consultant-arlington-va/",
+        "firstSeen": "2026-12-29T21:18:10.646651",
+        "restrictions": []
+      },
+      "2139693": {
+        "id": "2139693",
+        "title": "Financial Representative Columbia Md",
+        "url": "https://jobs.fidelity.com/en/jobs/2139693/financial-representative-columbia-md/",
+        "firstSeen": "2026-12-29T21:18:10.648033",
+        "restrictions": []
+      },
+      "2138990": {
+        "id": "2138990",
+        "title": "Administrative Team Leader",
+        "url": "https://jobs.fidelity.com/en/jobs/2138990/administrative-team-leader/",
+        "firstSeen": "2026-12-29T21:18:10.650853",
+        "restrictions": []
+      },
+      "2139453": {
+        "id": "2139453",
+        "title": "Vice President Wealth Planner Madison Wi",
+        "url": "https://jobs.fidelity.com/en/jobs/2139453/vice-president-wealth-planner-madison-wi/",
+        "firstSeen": "2026-12-29T21:18:14.449957",
+        "restrictions": []
+      },
+      "2139976": {
+        "id": "2139976",
+        "title": "Financial Services Representative Greenwich Ct",
+        "url": "https://jobs.fidelity.com/en/jobs/2139976/financial-services-representative-greenwich-ct/",
+        "firstSeen": "2026-12-29T21:18:14.451627",
+        "restrictions": []
+      },
+      "2139769": {
+        "id": "2139769",
+        "title": "Financial Consultant Orland Park Il",
+        "url": "https://jobs.fidelity.com/en/jobs/2139769/financial-consultant-orland-park-il/",
+        "firstSeen": "2026-12-29T21:18:14.453271",
+        "restrictions": []
+      },
+      "2139476": {
+        "id": "2139476",
+        "title": "Relationship Manager Cleveland West Oh",
+        "url": "https://jobs.fidelity.com/en/jobs/2139476/relationship-manager-cleveland-west-oh/",
+        "firstSeen": "2026-12-29T21:18:14.455008",
+        "restrictions": []
+      },
+      "2139924": {
+        "id": "2139924",
+        "title": "Planning Consultant Greenville Sc",
+        "url": "https://jobs.fidelity.com/en/jobs/2139924/planning-consultant-greenville-sc/",
+        "firstSeen": "2026-12-29T21:18:14.457984",
+        "restrictions": []
+      },
+      "2139079": {
+        "id": "2139079",
+        "title": "Retirement Analyst Fidelity Workplace Consulting",
+        "url": "https://jobs.fidelity.com/en/jobs/2139079/retirement-analyst-fidelity-workplace-consulting/",
+        "firstSeen": "2026-12-29T21:18:14.459616",
+        "restrictions": []
+      },
+      "2139306": {
+        "id": "2139306",
+        "title": "Financial Representative South Hills Pa",
+        "url": "https://jobs.fidelity.com/en/jobs/2139306/financial-representative-south-hills-pa/",
+        "firstSeen": "2026-12-29T21:18:14.461082",
+        "restrictions": []
+      },
+      "2139699": {
+        "id": "2139699",
+        "title": "Financial Representative Toledo Oh",
+        "url": "https://jobs.fidelity.com/en/jobs/2139699/financial-representative-toledo-oh/",
+        "firstSeen": "2026-12-29T21:18:14.462697",
+        "restrictions": []
+      },
+      "2139624": {
+        "id": "2139624",
+        "title": "Financial Representative Bethesda Md",
+        "url": "https://jobs.fidelity.com/en/jobs/2139624/financial-representative-bethesda-md/",
+        "firstSeen": "2026-12-29T21:18:14.464169",
+        "restrictions": []
+      },
+      "2139675": {
+        "id": "2139675",
+        "title": "Relationship Manager St Louis Mo",
+        "url": "https://jobs.fidelity.com/en/jobs/2139675/relationship-manager-st-louis-mo/",
+        "firstSeen": "2026-12-29T21:18:14.465565",
+        "restrictions": []
+      },
+      "2139631": {
+        "id": "2139631",
+        "title": "Financial Consultant South Hills Pa",
+        "url": "https://jobs.fidelity.com/en/jobs/2139631/financial-consultant-south-hills-pa/",
+        "firstSeen": "2026-12-29T21:18:14.466969",
+        "restrictions": []
+      },
+      "2139308": {
+        "id": "2139308",
+        "title": "Director Shareholder Reporting Digital Assets",
+        "url": "https://jobs.fidelity.com/en/jobs/2139308/director-shareholder-reporting-digital-assets/",
+        "firstSeen": "2026-12-29T21:18:14.468469",
+        "restrictions": []
+      },
+      "2139977": {
+        "id": "2139977",
+        "title": "Financial Services Representative West Hartford Ct",
+        "url": "https://jobs.fidelity.com/en/jobs/2139977/financial-services-representative-west-hartford-ct/",
+        "firstSeen": "2026-12-29T21:18:14.469980",
+        "restrictions": []
+      },
+      "2140083": {
+        "id": "2140083",
+        "title": "Financial Services Representative Nashua Nh",
+        "url": "https://jobs.fidelity.com/en/jobs/2140083/financial-services-representative-nashua-nh/",
+        "firstSeen": "2026-12-29T21:18:14.471521",
+        "restrictions": []
+      },
+      "2139736": {
+        "id": "2139736",
+        "title": "Financial Representative Seattle Wa",
+        "url": "https://jobs.fidelity.com/en/jobs/2139736/financial-representative-seattle-wa/",
+        "firstSeen": "2026-12-29T21:18:14.472937",
+        "restrictions": []
+      },
+      "2139740": {
+        "id": "2139740",
+        "title": "Financial Representative Deer Park Il",
+        "url": "https://jobs.fidelity.com/en/jobs/2139740/financial-representative-deer-park-il/",
+        "firstSeen": "2026-12-29T21:18:14.474379",
+        "restrictions": []
+      },
+      "2139442": {
+        "id": "2139442",
+        "title": "Planning Consultant Hingham Ma",
+        "url": "https://jobs.fidelity.com/en/jobs/2139442/planning-consultant-hingham-ma/",
+        "firstSeen": "2026-12-29T21:18:14.475765",
+        "restrictions": []
+      },
+      "2139321": {
+        "id": "2139321",
+        "title": "Financial Consultant Nashua Nh",
+        "url": "https://jobs.fidelity.com/en/jobs/2139321/financial-consultant-nashua-nh/",
+        "firstSeen": "2026-12-29T21:18:14.477143",
+        "restrictions": []
+      },
+      "2139219": {
+        "id": "2139219",
+        "title": "Senior Contracts Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2139219/senior-contracts-manager/",
+        "firstSeen": "2026-12-29T21:18:14.478526",
+        "restrictions": []
+      },
+      "2139456": {
+        "id": "2139456",
+        "title": "Financial Consultant Farmington Hills Mi",
+        "url": "https://jobs.fidelity.com/en/jobs/2139456/financial-consultant-farmington-hills-mi/",
+        "firstSeen": "2026-12-29T21:18:18.724893",
+        "restrictions": []
+      },
+      "2139446": {
+        "id": "2139446",
+        "title": "Manager Global Financial Controls Center Of Excellence",
+        "url": "https://jobs.fidelity.com/en/jobs/2139446/manager-global-financial-controls-center-of-excellence/",
+        "firstSeen": "2026-12-29T21:18:18.726402",
+        "restrictions": []
+      },
+      "2138460": {
+        "id": "2138460",
+        "title": "Director Am Treasurers Office Alternatives Oversight Liquid Alternatives",
+        "url": "https://jobs.fidelity.com/en/jobs/2138460/director-am-treasurers-office-alternatives-oversight-liquid-alternatives/",
+        "firstSeen": "2026-12-29T21:18:18.729469",
+        "restrictions": []
+      },
+      "2139222": {
+        "id": "2139222",
+        "title": "Associate Trust Offer",
+        "url": "https://jobs.fidelity.com/en/jobs/2139222/associate-trust-offer/",
+        "firstSeen": "2026-12-29T21:18:18.730853",
+        "restrictions": []
+      },
+      "2139626": {
+        "id": "2139626",
+        "title": "Investment Consultant Columbia Md",
+        "url": "https://jobs.fidelity.com/en/jobs/2139626/investment-consultant-columbia-md/",
+        "firstSeen": "2026-12-29T21:18:18.732275",
+        "restrictions": []
+      },
+      "2139472": {
+        "id": "2139472",
+        "title": "Financial Consultant Edina Mn",
+        "url": "https://jobs.fidelity.com/en/jobs/2139472/financial-consultant-edina-mn/",
+        "firstSeen": "2026-12-29T21:18:18.733656",
+        "restrictions": []
+      },
+      "2140063": {
+        "id": "2140063",
+        "title": "Vice President Executive Planning Consultant Portland Or",
+        "url": "https://jobs.fidelity.com/en/jobs/2140063/vice-president-executive-planning-consultant-portland-or/",
+        "firstSeen": "2026-12-29T21:18:18.735010",
+        "restrictions": []
+      },
+      "2138646": {
+        "id": "2138646",
+        "title": "Senior Representative Client Services",
+        "url": "https://jobs.fidelity.com/en/jobs/2138646/senior-representative-client-services/",
+        "firstSeen": "2026-12-29T21:18:18.736498",
+        "restrictions": []
+      },
+      "2138721": {
+        "id": "2138721",
+        "title": "Director Quantitative Investment Risk Management",
+        "url": "https://jobs.fidelity.com/en/jobs/2138721/director-quantitative-investment-risk-management/",
+        "firstSeen": "2026-12-29T21:18:18.747716",
+        "restrictions": []
+      },
+      "2138971": {
+        "id": "2138971",
+        "title": "Senior Salesforce Engineer Digital Assets",
+        "url": "https://jobs.fidelity.com/en/jobs/2138971/senior-salesforce-engineer-digital-assets/",
+        "firstSeen": "2026-12-29T21:18:18.749025",
+        "restrictions": []
+      },
+      "2139387": {
+        "id": "2139387",
+        "title": "Head Of Social",
+        "url": "https://jobs.fidelity.com/en/jobs/2139387/head-of-social/",
+        "firstSeen": "2026-12-29T21:18:18.750726",
+        "restrictions": []
+      },
+      "2139690": {
+        "id": "2139690",
+        "title": "Financial Representative Thousand Oaks Ca",
+        "url": "https://jobs.fidelity.com/en/jobs/2139690/financial-representative-thousand-oaks-ca/",
+        "firstSeen": "2026-12-29T21:18:18.752043",
+        "restrictions": []
+      },
+      "2139386": {
+        "id": "2139386",
+        "title": "Head Of Content",
+        "url": "https://jobs.fidelity.com/en/jobs/2139386/head-of-content/",
+        "firstSeen": "2026-12-29T21:18:22.574595",
+        "restrictions": []
+      },
+      "2139923": {
+        "id": "2139923",
+        "title": "Financial Planning Consultant Merrimack Nh",
+        "url": "https://jobs.fidelity.com/en/jobs/2139923/financial-planning-consultant-merrimack-nh/",
+        "firstSeen": "2026-12-29T21:18:22.576160",
+        "restrictions": []
+      },
+      "2139931": {
+        "id": "2139931",
+        "title": "Financial Planning Consultant Covington Ky",
+        "url": "https://jobs.fidelity.com/en/jobs/2139931/financial-planning-consultant-covington-ky/",
+        "firstSeen": "2026-12-29T21:18:22.577874",
+        "restrictions": []
+      },
+      "2138625": {
+        "id": "2138625",
+        "title": "Director Inside Desk",
+        "url": "https://jobs.fidelity.com/en/jobs/2138625/director-inside-desk/",
+        "firstSeen": "2026-12-29T21:18:22.588527",
+        "restrictions": []
       }
     },
     "synopsys": {
@@ -171533,6 +172436,34 @@
         "url": "https://careers.synopsys.com/job/noida/staff-engineer-hardware-emulation-transactors/44408/105162268480",
         "firstSeen": "2026-12-29T00:31:53.283284",
         "restrictions": []
+      },
+      "105201525312": {
+        "id": "105201525312",
+        "title": "LPDDR IP Design Staff EngineerBengaluru, IndiaCategory:EngineeringPosted:12/27/2026Job ID:18998",
+        "url": "https://careers.synopsys.com/job/bengaluru/lpddr-ip-design-staff-engineer/44408/105201525312",
+        "firstSeen": "2026-12-29T21:20:17.981236",
+        "restrictions": []
+      },
+      "105196319888": {
+        "id": "105196319888",
+        "title": "Applications Engineering, Staff EngineerSeongnam-si, South KoreaCategory:EngineeringPosted:12/28/2026Job ID:20556",
+        "url": "https://careers.synopsys.com/job/seongnam-si/applications-engineering-staff-engineer/44408/105196319888",
+        "firstSeen": "2026-12-29T21:20:17.981287",
+        "restrictions": []
+      },
+      "105196319872": {
+        "id": "105196319872",
+        "title": "Applications Engineering, Staff Engineer - PrimeTime (Tokyo/Osaka)Tokyo, JapanCategory:EngineeringPosted:12/28/2026Job ID:20555",
+        "url": "https://careers.synopsys.com/job/tokyo/applications-engineering-staff-engineer-primetime-tokyo-osaka/44408/105196319872",
+        "firstSeen": "2026-12-29T21:20:17.981310",
+        "restrictions": []
+      },
+      "105196319856": {
+        "id": "105196319856",
+        "title": "Sales and Market Research Internship (APAC Account Representative Team) - 20213Seoul, South KoreaCategory:Interns/TempPosted:12/28/2026Job ID:20213",
+        "url": "https://careers.synopsys.com/job/seoul/sales-and-market-research-internship-apac-account-representative-team-20213/44408/105196319856",
+        "firstSeen": "2026-12-29T21:20:17.981331",
+        "restrictions": []
       }
     },
     "chewy": {
@@ -180799,6 +181730,27 @@
         "title": "Practice Manager",
         "url": "https://careers.chewy.com/us/en/job/R30333/Practice-Manager",
         "firstSeen": "2026-12-29T00:34:00.745004",
+        "restrictions": []
+      },
+      "R30595": {
+        "id": "R30595",
+        "title": "Client Concierge",
+        "url": "https://careers.chewy.com/us/en/job/R30595/Client-Concierge",
+        "firstSeen": "2026-12-29T21:22:35.877506",
+        "restrictions": []
+      },
+      "R31798": {
+        "id": "R31798",
+        "title": "Veterinary Assistant",
+        "url": "https://careers.chewy.com/us/en/job/R31798/Veterinary-Assistant",
+        "firstSeen": "2026-12-29T21:22:38.294814",
+        "restrictions": []
+      },
+      "R31974": {
+        "id": "R31974",
+        "title": "Sr. Human Resources Administrator",
+        "url": "https://careers.chewy.com/us/en/job/R31974/Sr-Human-Resources-Administrator",
+        "firstSeen": "2026-12-29T21:22:40.752766",
         "restrictions": []
       }
     },
@@ -193449,6 +194401,48 @@
         "url": "https://www.metacareers.com/profile/job_details/1811714969850096",
         "firstSeen": "2026-12-29T00:34:46.132330",
         "restrictions": []
+      },
+      "1884947805883133": {
+        "id": "1884947805883133",
+        "title": "Software Engineer, (ML Recommendation Systems) - Ads Infra and Ranking",
+        "url": "https://www.metacareers.com/profile/job_details/1884947805883133",
+        "firstSeen": "2026-12-29T21:23:19.916521",
+        "restrictions": []
+      },
+      "2476525999792397": {
+        "id": "2476525999792397",
+        "title": "Software Engineer, (ML Recommendation Systems) - Ads Infra and Ranking",
+        "url": "https://www.metacareers.com/profile/job_details/2476525999792397",
+        "firstSeen": "2026-12-29T21:23:19.920794",
+        "restrictions": []
+      },
+      "1840012173969619": {
+        "id": "1840012173969619",
+        "title": "Software Engineer, Systems ML - Frameworks / Compilers / Kernels",
+        "url": "https://www.metacareers.com/profile/job_details/1840012173969619",
+        "firstSeen": "2026-12-29T21:23:19.924539",
+        "restrictions": []
+      },
+      "1583320836941861": {
+        "id": "1583320836941861",
+        "title": "Software Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/1583320836941861",
+        "firstSeen": "2026-12-29T21:23:19.931661",
+        "restrictions": []
+      },
+      "1717395896720243": {
+        "id": "1717395896720243",
+        "title": "Data Engineer, Analytics",
+        "url": "https://www.metacareers.com/profile/job_details/1717395896720243",
+        "firstSeen": "2026-12-29T21:23:19.938901",
+        "restrictions": []
+      },
+      "1689569252609655": {
+        "id": "1689569252609655",
+        "title": "Software Engineer (Systems)",
+        "url": "https://www.metacareers.com/profile/job_details/1689569252609655",
+        "firstSeen": "2026-12-29T21:23:19.941908",
+        "restrictions": []
       }
     },
     "cigna-healthcare": {
@@ -201747,6 +202741,20 @@
         "title": "Data Measurement & Reporting Advisor - Evernorth - Remote",
         "url": "https://jobs.thecignagroup.com/us/en/job/26015328/Data-Measurement-Reporting-Advisor-Evernorth-Remote",
         "firstSeen": "2026-12-29T00:36:34.363772",
+        "restrictions": []
+      },
+      "26015181": {
+        "id": "26015181",
+        "title": "Pharmacy Operations Representative - Accredo",
+        "url": "https://jobs.thecignagroup.com/us/en/job/26015181/Pharmacy-Operations-Representative-Accredo",
+        "firstSeen": "2026-12-29T21:25:08.902646",
+        "restrictions": []
+      },
+      "26015180": {
+        "id": "26015180",
+        "title": "Warehouse Representative - Accredo",
+        "url": "https://jobs.thecignagroup.com/us/en/job/26015180/Warehouse-Representative-Accredo",
+        "firstSeen": "2026-12-29T21:25:08.908340",
         "restrictions": []
       }
     },
@@ -234432,6 +235440,111 @@
         "title": "Information Security Advisor - IGA RBAC",
         "url": "https://careers.elevancehealth.com/information-security-advisor-iga-rbac/job/F64A060D9CA419C39450ED656FBE2584",
         "firstSeen": "2026-12-29T00:38:12.002403",
+        "restrictions": []
+      },
+      "2BEF468F111ED2DA94F42F4371BA5876": {
+        "id": "2BEF468F111ED2DA94F42F4371BA5876",
+        "title": "Authorization Representative I - BioPlus Specialty Pharmacy",
+        "url": "https://careers.elevancehealth.com/authorization-representative-i-bioplus-specialty-pharmacy/job/2BEF468F111ED2DA94F42F4371BA5876",
+        "firstSeen": "2026-12-29T21:26:21.865639",
+        "restrictions": []
+      },
+      "7348C1A4B295B36CB4F885C20C489854": {
+        "id": "7348C1A4B295B36CB4F885C20C489854",
+        "title": "Customer Care Reprersentative I",
+        "url": "https://careers.elevancehealth.com/customer-care-reprersentative-i/job/7348C1A4B295B36CB4F885C20C489854",
+        "firstSeen": "2026-12-29T21:26:31.264950",
+        "restrictions": []
+      },
+      "931DE2B8FD71DE522FD47A103CB905E3": {
+        "id": "931DE2B8FD71DE522FD47A103CB905E3",
+        "title": "Data Engineer (Business Information Developer Consultant Senior)",
+        "url": "https://careers.elevancehealth.com/data-engineer-business-information-developer-consultant-senior/job/931DE2B8FD71DE522FD47A103CB905E3",
+        "firstSeen": "2026-12-29T21:26:34.854843",
+        "restrictions": []
+      },
+      "25A072F1B783849930FF64A5716DC79D": {
+        "id": "25A072F1B783849930FF64A5716DC79D",
+        "title": "Financial Operations Recovery Specialist III",
+        "url": "https://careers.elevancehealth.com/financial-operations-recovery-specialist-iii/job/25A072F1B783849930FF64A5716DC79D",
+        "firstSeen": "2026-12-29T21:26:47.362474",
+        "restrictions": []
+      },
+      "8928142CAEEDAF2297F43FB23D3204AC": {
+        "id": "8928142CAEEDAF2297F43FB23D3204AC",
+        "title": "Manager I GBD Special Programs",
+        "url": "https://careers.elevancehealth.com/manager-i-gbd-special-programs/job/8928142CAEEDAF2297F43FB23D3204AC",
+        "firstSeen": "2026-12-29T21:27:00.291932",
+        "restrictions": []
+      },
+      "BBA6131F29065E23A8260AD9C18099C7": {
+        "id": "BBA6131F29065E23A8260AD9C18099C7",
+        "title": "Medical Records Clerk",
+        "url": "https://careers.elevancehealth.com/medical-records-clerk/job/BBA6131F29065E23A8260AD9C18099C7",
+        "firstSeen": "2026-12-29T21:27:07.017511",
+        "restrictions": []
+      },
+      "83964305A0E34E84DCBE46A10CAA0999": {
+        "id": "83964305A0E34E84DCBE46A10CAA0999",
+        "title": "Nurse Case Manager I",
+        "url": "https://careers.elevancehealth.com/nurse-case-manager-i/job/83964305A0E34E84DCBE46A10CAA0999",
+        "firstSeen": "2026-12-29T21:27:07.041684",
+        "restrictions": []
+      },
+      "C6C765EEC9400A4854CB420CADAC93C8": {
+        "id": "C6C765EEC9400A4854CB420CADAC93C8",
+        "title": "Nurse Case Manager II",
+        "url": "https://careers.elevancehealth.com/nurse-case-manager-ii/job/C6C765EEC9400A4854CB420CADAC93C8",
+        "firstSeen": "2026-12-29T21:27:10.190019",
+        "restrictions": []
+      },
+      "1C3B76B013F9E4E0FE75F641734E8140": {
+        "id": "1C3B76B013F9E4E0FE75F641734E8140",
+        "title": "Nurse Case Mgr Ld (US)",
+        "url": "https://careers.elevancehealth.com/nurse-case-mgr-ld-us/job/1C3B76B013F9E4E0FE75F641734E8140",
+        "firstSeen": "2026-12-29T21:27:10.194632",
+        "restrictions": []
+      },
+      "0476903A1459D55EECEB886B19E44534": {
+        "id": "0476903A1459D55EECEB886B19E44534",
+        "title": "Pharmacy Technician I \u2013 Data Entry - BioPlus Specialty Pharmacy",
+        "url": "https://careers.elevancehealth.com/pharmacy-technician-i-data-entry-bioplus-specialty-pharmacy/job/0476903A1459D55EECEB886B19E44534",
+        "firstSeen": "2026-12-29T21:27:16.473620",
+        "restrictions": []
+      },
+      "2659A673B435D428A114D854A47858FF": {
+        "id": "2659A673B435D428A114D854A47858FF",
+        "title": "Pharmacy Technician II \u2013 Data Entry - BioPlus Specialty Pharmacy",
+        "url": "https://careers.elevancehealth.com/pharmacy-technician-ii-data-entry-bioplus-specialty-pharmacy/job/2659A673B435D428A114D854A47858FF",
+        "firstSeen": "2026-12-29T21:27:19.583027",
+        "restrictions": []
+      },
+      "BA99D8626A66D580DA16CBACE682A979": {
+        "id": "BA99D8626A66D580DA16CBACE682A979",
+        "title": "Provider Relationship Account Manager",
+        "url": "https://careers.elevancehealth.com/provider-relationship-account-manager/job/BA99D8626A66D580DA16CBACE682A979",
+        "firstSeen": "2026-12-29T21:27:23.196698",
+        "restrictions": []
+      },
+      "F92AA1E0E03B6D993E7D9D4AA2083E06": {
+        "id": "F92AA1E0E03B6D993E7D9D4AA2083E06",
+        "title": "Remote Triage RN",
+        "url": "https://careers.elevancehealth.com/remote-triage-rn/job/F92AA1E0E03B6D993E7D9D4AA2083E06",
+        "firstSeen": "2026-12-29T21:27:26.361210",
+        "restrictions": []
+      },
+      "07E1F42C848C156279EC88940528C982": {
+        "id": "07E1F42C848C156279EC88940528C982",
+        "title": "Strategic Account Advisor",
+        "url": "https://careers.elevancehealth.com/strategic-account-advisor/job/07E1F42C848C156279EC88940528C982",
+        "firstSeen": "2026-12-29T21:27:32.632743",
+        "restrictions": []
+      },
+      "6745026AB8C349B28A5B489532356A9E": {
+        "id": "6745026AB8C349B28A5B489532356A9E",
+        "title": "Telephonic Nurse Case Manager I",
+        "url": "https://careers.elevancehealth.com/telephonic-nurse-case-manager-i/job/6745026AB8C349B28A5B489532356A9E",
+        "firstSeen": "2026-12-29T21:27:32.665215",
         "restrictions": []
       }
     },
@@ -284758,6 +285871,27 @@
         "url": "https://search-careers.gm.com/en/jobs/jr-202624696/ajudante-de-cozinha-joinville-sc/",
         "firstSeen": "2026-12-29T00:38:53.017509",
         "restrictions": []
+      },
+      "jr-202626124": {
+        "id": "jr-202626124",
+        "title": "Software Engineer \u2013 Android Test Automation & Infrastructure",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202626124/software-engineer-android-test-automation-infrastructure/",
+        "firstSeen": "2026-12-29T21:28:14.381529",
+        "restrictions": []
+      },
+      "jr-202625467": {
+        "id": "jr-202625467",
+        "title": "T\u00e9cnico Mecatr\u00f4nico - Joinville - BRA",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202625467/tecnico-mecatronico-joinville-bra/",
+        "firstSeen": "2026-12-29T21:28:14.385143",
+        "restrictions": []
+      },
+      "jr-202626200": {
+        "id": "jr-202626200",
+        "title": "Staff Field Deployed Engineer - Manufacturing IT",
+        "url": "https://search-careers.gm.com/en/jobs/jr-202626200/staff-field-deployed-engineer-manufacturing-it/",
+        "firstSeen": "2026-12-29T21:28:14.393835",
+        "restrictions": []
       }
     },
     "cocacola": {
@@ -330566,6 +331700,27 @@
         "url": "https://morganstanley.eightfold.ai/careers/job/549802230646?source=mscom",
         "firstSeen": "2026-12-29T00:44:50.297907",
         "restrictions": []
+      },
+      "549801999816": {
+        "id": "549801999816",
+        "title": "Tech Risk Officer (Enterprise Computing) - Vice-president / Alpharetta, GA (hybrid)",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801999816?source=mscom",
+        "firstSeen": "2026-12-29T21:32:57.421499",
+        "restrictions": []
+      },
+      "549802192428": {
+        "id": "549802192428",
+        "title": "Registered Client Service Associate",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549802192428?source=mscom",
+        "firstSeen": "2026-12-29T21:32:57.429070",
+        "restrictions": []
+      },
+      "549802231483": {
+        "id": "549802231483",
+        "title": "Registered Client Service Associate",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549802231483?source=mscom",
+        "firstSeen": "2026-12-29T21:32:57.432557",
+        "restrictions": []
       }
     },
     "choa": {
@@ -372222,6 +373377,13 @@
         "url": "https://delta.avature.net/en_US/careers/JobDetail/Project-Manager-Ops-and-Admin-Finance/35538?jobId=35538",
         "firstSeen": "2026-12-23T21:00:44.124775",
         "restrictions": []
+      },
+      "35157": {
+        "id": "35157",
+        "title": "AMT - Avionics - Component Maintenance",
+        "url": "https://delta.avature.net/en_US/careers/JobDetail/AMT-Avionics-Component-Maintenance/35157?jobId=35157",
+        "firstSeen": "2026-12-29T21:35:28.118701",
+        "restrictions": []
       }
     },
     "datadog": {
@@ -377838,6 +379000,14 @@
         "title": "Senior Partner Marketing Manager",
         "url": "https://boards.greenhouse.io/datadog/jobs/8507283",
         "firstSeen": "2026-12-29T00:47:29.697921",
+        "restrictions": [],
+        "location": "New York, New York, USA"
+      },
+      "8501893": {
+        "id": "8501893",
+        "title": "Deal Desk Analyst",
+        "url": "https://boards.greenhouse.io/datadog/jobs/8501893",
+        "firstSeen": "2026-12-29T21:35:36.300585",
         "restrictions": [],
         "location": "New York, New York, USA"
       }
@@ -404188,6 +405358,76 @@
         "title": "Senior Service Engineer",
         "url": "https://search.jobs.barclays/job/pune/senior-service-engineer/13015/104166486528",
         "firstSeen": "2026-12-29T00:48:31.847466",
+        "restrictions": []
+      },
+      "105211700688": {
+        "id": "105211700688",
+        "title": "Software Engineer (AI)",
+        "url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/105211700688",
+        "firstSeen": "2026-12-29T21:36:40.496207",
+        "restrictions": []
+      },
+      "105211700656": {
+        "id": "105211700656",
+        "title": "Software Engineer (AI)",
+        "url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/105211700656",
+        "firstSeen": "2026-12-29T21:36:40.496230",
+        "restrictions": []
+      },
+      "104715846784": {
+        "id": "104715846784",
+        "title": "Controls Assurance - AVP",
+        "url": "https://search.jobs.barclays/job/chennai/controls-assurance-avp/13015/104715846784",
+        "firstSeen": "2026-12-29T21:36:40.496241",
+        "restrictions": []
+      },
+      "105211700016": {
+        "id": "105211700016",
+        "title": "Quality Assurance Analyst",
+        "url": "https://search.jobs.barclays/job/chennai/quality-assurance-analyst/13015/105211700016",
+        "firstSeen": "2026-12-29T21:36:40.496251",
+        "restrictions": []
+      },
+      "105211699808": {
+        "id": "105211699808",
+        "title": "VP of E-Trading Business Oversight Compliance (BOC)",
+        "url": "https://search.jobs.barclays/job/hong-kong/vp-of-e-trading-business-oversight-compliance-boc/13015/105211699808",
+        "firstSeen": "2026-12-29T21:36:40.496261",
+        "restrictions": []
+      },
+      "103779996832": {
+        "id": "103779996832",
+        "title": "IT Services Support Lead - Barclaycard Payments, BPL",
+        "url": "https://search.jobs.barclays/job/london/it-services-support-lead-barclaycard-payments-bpl/13015/103779996832",
+        "firstSeen": "2026-12-29T21:36:40.496272",
+        "restrictions": []
+      },
+      "105211698624": {
+        "id": "105211698624",
+        "title": "Salesforce Tech Analyst",
+        "url": "https://search.jobs.barclays/job/knutsford/salesforce-tech-analyst/13015/105211698624",
+        "firstSeen": "2026-12-29T21:36:40.496292",
+        "restrictions": []
+      },
+      "101304497616": {
+        "id": "101304497616",
+        "title": "VP Liquidity Methodology Implementation",
+        "url": "https://search.jobs.barclays/job/gurugram/vp-liquidity-methodology-implementation/13015/101304497616",
+        "firstSeen": "2026-12-29T21:36:40.496340",
+        "restrictions": []
+      },
+      "100335894256": {
+        "id": "100335894256",
+        "title": "Transaction Monitoring Analyst",
+        "url": "https://search.jobs.barclays/job/noida/transaction-monitoring-analyst/13015/100335894256",
+        "firstSeen": "2026-12-29T21:36:40.496351",
+        "restrictions": []
+      },
+      "105160924224": {
+        "id": "105160924224",
+        "title": "Business Management Analyst",
+        "url": "https://search.jobs.barclays/job/pune/business-management-analyst/13015/105160924224",
+        "firstSeen": "2026-12-29T21:36:40.496363",
         "restrictions": []
       }
     },
@@ -483996,6 +485236,34 @@
         "url": "https://jobs.apple.com/en-us/details/200701863-0836/sr-developer-tools-product-designer-human-interface-design-pa-t?team=SFTWR",
         "firstSeen": "2026-12-29T00:48:39.256641",
         "restrictions": []
+      },
+      "200703255-2216": {
+        "id": "200703255-2216",
+        "title": "US-Technical Specialist",
+        "url": "https://jobs.apple.com/en-us/details/200703255-2216/us-technical-specialist?team=APPST",
+        "firstSeen": "2026-12-29T21:36:47.685007",
+        "restrictions": []
+      },
+      "200703159-4017": {
+        "id": "200703159-4017",
+        "title": "Community Specialist, Channel Retail",
+        "url": "https://jobs.apple.com/en-us/details/200703159-4017/community-specialist-channel-retail?team=SLDEV",
+        "firstSeen": "2026-12-29T21:36:47.692961",
+        "restrictions": []
+      },
+      "200703227-0099": {
+        "id": "200703227-0099",
+        "title": "Community Specialist, Channel Retail",
+        "url": "https://jobs.apple.com/en-us/details/200703227-0099/community-specialist-channel-retail?team=SLDEV",
+        "firstSeen": "2026-12-29T21:36:47.701710",
+        "restrictions": []
+      },
+      "200703155-2117": {
+        "id": "200703155-2117",
+        "title": "Community Specialist, Channel Retail",
+        "url": "https://jobs.apple.com/en-us/details/200703155-2117/community-specialist-channel-retail?team=SLDEV",
+        "firstSeen": "2026-12-29T21:36:47.709145",
+        "restrictions": []
       }
     },
     "rhoda": {},
@@ -484023,5 +485291,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-29T00:49:28.335283"
+  "lastUpdated": "2026-12-29T21:37:37.385095"
 }
