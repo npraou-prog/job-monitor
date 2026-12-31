@@ -54371,6 +54371,13 @@
         "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Specialist-Lead-Risk-and-Compliance-Services/379383",
         "firstSeen": "2026-12-29T21:04:43.945375",
         "restrictions": []
+      },
+      "379399": {
+        "id": "379399",
+        "title": "Full Stack Engineer III",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Full-Stack-Engineer-III/379399",
+        "firstSeen": "2026-12-30T23:45:36.092937",
+        "restrictions": []
       }
     },
     "cisco": {
@@ -118034,6 +118041,34 @@
         "url": "https://careers.cisco.com/global/en/job/2030086/Information-Security-Engineer-Onsite",
         "firstSeen": "2026-12-29T21:16:24.241720",
         "restrictions": []
+      },
+      "2033947": {
+        "id": "2033947",
+        "title": "Software QA Technical Leader",
+        "url": "https://careers.cisco.com/global/en/job/2033947/Software-QA-Technical-Leader",
+        "firstSeen": "2026-12-30T23:56:56.037894",
+        "restrictions": []
+      },
+      "2032825": {
+        "id": "2032825",
+        "title": "Leader, Customer Support",
+        "url": "https://careers.cisco.com/global/en/job/2032825/Leader-Customer-Support",
+        "firstSeen": "2026-12-30T23:56:56.043553",
+        "restrictions": []
+      },
+      "2034858": {
+        "id": "2034858",
+        "title": "Product Test Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2034858/Product-Test-Engineer",
+        "firstSeen": "2026-12-30T23:56:56.050306",
+        "restrictions": []
+      },
+      "2034861": {
+        "id": "2034861",
+        "title": "Product Test Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2034861/Product-Test-Engineer",
+        "firstSeen": "2026-12-30T23:56:56.055679",
+        "restrictions": []
       }
     },
     "visa": {
@@ -156363,6 +156398,55 @@
         "url": "https://jobs.fidelity.com/en/jobs/2138625/director-inside-desk/",
         "firstSeen": "2026-12-29T21:18:22.588527",
         "restrictions": []
+      },
+      "2139089": {
+        "id": "2139089",
+        "title": "Senior Manager General Brokerage Operations",
+        "url": "https://jobs.fidelity.com/en/jobs/2139089/senior-manager-general-brokerage-operations/",
+        "firstSeen": "2026-12-30T23:57:50.042864",
+        "restrictions": []
+      },
+      "2134643": {
+        "id": "2134643",
+        "title": "Principal Site Reliability Engineer Digital Assets",
+        "url": "https://jobs.fidelity.com/en/jobs/2134643/principal-site-reliability-engineer-digital-assets/",
+        "firstSeen": "2026-12-30T23:57:50.048600",
+        "restrictions": []
+      },
+      "2139657": {
+        "id": "2139657",
+        "title": "Finops Senior Associate Osf Recon",
+        "url": "https://jobs.fidelity.com/en/jobs/2139657/finops-senior-associate-osf-recon/",
+        "firstSeen": "2026-12-30T23:57:50.050455",
+        "restrictions": []
+      },
+      "2139789": {
+        "id": "2139789",
+        "title": "Amendment Consultant Ii",
+        "url": "https://jobs.fidelity.com/en/jobs/2139789/amendment-consultant-ii/",
+        "firstSeen": "2026-12-30T23:57:50.054043",
+        "restrictions": []
+      },
+      "2138529": {
+        "id": "2138529",
+        "title": "Custody Services Product Manager",
+        "url": "https://jobs.fidelity.com/en/jobs/2138529/custody-services-product-manager/",
+        "firstSeen": "2026-12-30T23:57:50.057409",
+        "restrictions": []
+      },
+      "2139665": {
+        "id": "2139665",
+        "title": "Finops Senior Associate Osf Recon",
+        "url": "https://jobs.fidelity.com/en/jobs/2139665/finops-senior-associate-osf-recon/",
+        "firstSeen": "2026-12-30T23:57:50.062970",
+        "restrictions": []
+      },
+      "2140055": {
+        "id": "2140055",
+        "title": "Senior Amendment Consultant",
+        "url": "https://jobs.fidelity.com/en/jobs/2140055/senior-amendment-consultant/",
+        "firstSeen": "2026-12-30T23:57:50.065042",
+        "restrictions": []
       }
     },
     "synopsys": {
@@ -172463,6 +172547,48 @@
         "title": "Sales and Market Research Internship (APAC Account Representative Team) - 20213Seoul, South KoreaCategory:Interns/TempPosted:12/28/2026Job ID:20213",
         "url": "https://careers.synopsys.com/job/seoul/sales-and-market-research-internship-apac-account-representative-team-20213/44408/105196319856",
         "firstSeen": "2026-12-29T21:20:17.981331",
+        "restrictions": []
+      },
+      "105249045328": {
+        "id": "105249045328",
+        "title": "Staff Engineer - Package DesignNepean, Canada + 1 additional locationCategory:EngineeringPosted:12/29/2026Job ID:19492",
+        "url": "https://careers.synopsys.com/job/nepean/staff-engineer-package-design/44408/105249045328",
+        "firstSeen": "2026-12-31T00:37:52.219601",
+        "restrictions": []
+      },
+      "103805646128": {
+        "id": "103805646128",
+        "title": "LPDDR IP Design Staff EngineerWuhan, ChinaCategory:EngineeringPosted:11/24/2026Job ID:19793",
+        "url": "https://careers.synopsys.com/job/wuhan/lpddr-ip-design-staff-engineer/44408/103805646128",
+        "firstSeen": "2026-12-31T00:37:52.219666",
+        "restrictions": []
+      },
+      "103769022688": {
+        "id": "103769022688",
+        "title": "Staff Engineer - AI, Geometry and MeshingParis, FranceCategory:EngineeringPosted:11/24/2026Job ID:19396",
+        "url": "https://careers.synopsys.com/job/paris/staff-engineer-ai-geometry-and-meshing/44408/103769022688",
+        "firstSeen": "2026-12-31T00:37:52.219688",
+        "restrictions": []
+      },
+      "105241286016": {
+        "id": "105241286016",
+        "title": "Senior DevOps EngineerBengaluru, IndiaCategory:EngineeringPosted:12/28/2026Job ID:20558",
+        "url": "https://careers.synopsys.com/job/bengaluru/senior-devops-engineer/44408/105241286016",
+        "firstSeen": "2026-12-31T00:37:52.219721",
+        "restrictions": []
+      },
+      "105235574992": {
+        "id": "105235574992",
+        "title": "Principal R&D Engineer, Hardware EmulationNoida, IndiaCategory:EngineeringPosted:12/29/2026Job ID:20206",
+        "url": "https://careers.synopsys.com/job/noida/principal-r-and-d-engineer-hardware-emulation/44408/105235574992",
+        "firstSeen": "2026-12-31T00:37:52.219746",
+        "restrictions": []
+      },
+      "105235574976": {
+        "id": "105235574976",
+        "title": "Sales Operations InternshipTaipei, TaiwanCategory:Interns/TempPosted:12/29/2026Job ID:20348",
+        "url": "https://careers.synopsys.com/job/taipei/sales-operations-internship/44408/105235574976",
+        "firstSeen": "2026-12-31T00:37:52.219766",
         "restrictions": []
       }
     },
@@ -194443,6 +194569,76 @@
         "url": "https://www.metacareers.com/profile/job_details/1689569252609655",
         "firstSeen": "2026-12-29T21:23:19.941908",
         "restrictions": []
+      },
+      "1406063418333628": {
+        "id": "1406063418333628",
+        "title": "HRBP, Ads Ranking AI Relevance",
+        "url": "https://www.metacareers.com/profile/job_details/1406063418333628",
+        "firstSeen": "2026-12-31T00:41:00.442381",
+        "restrictions": []
+      },
+      "1485586263688079": {
+        "id": "1485586263688079",
+        "title": "Software Engineer, Systems",
+        "url": "https://www.metacareers.com/profile/job_details/1485586263688079",
+        "firstSeen": "2026-12-31T00:41:00.446052",
+        "restrictions": []
+      },
+      "2620015085187521": {
+        "id": "2620015085187521",
+        "title": "Manufacturing Quality Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/2620015085187521",
+        "firstSeen": "2026-12-31T00:41:00.449493",
+        "restrictions": []
+      },
+      "1849177283023720": {
+        "id": "1849177283023720",
+        "title": "Leadership Sourcer, Infrastructure",
+        "url": "https://www.metacareers.com/profile/job_details/1849177283023720",
+        "firstSeen": "2026-12-31T00:41:00.453168",
+        "restrictions": []
+      },
+      "2695412760880172": {
+        "id": "2695412760880172",
+        "title": "Technical Accounting Manager, M&A",
+        "url": "https://www.metacareers.com/profile/job_details/2695412760880172",
+        "firstSeen": "2026-12-31T00:41:00.456359",
+        "restrictions": []
+      },
+      "2260914021140802": {
+        "id": "2260914021140802",
+        "title": "Research Scientist",
+        "url": "https://www.metacareers.com/profile/job_details/2260914021140802",
+        "firstSeen": "2026-12-31T00:41:00.460226",
+        "restrictions": []
+      },
+      "1443966497808163": {
+        "id": "1443966497808163",
+        "title": "Data Scientist",
+        "url": "https://www.metacareers.com/profile/job_details/1443966497808163",
+        "firstSeen": "2026-12-31T00:41:00.463294",
+        "restrictions": []
+      },
+      "1724264749229109": {
+        "id": "1724264749229109",
+        "title": "Software Engineering Manager",
+        "url": "https://www.metacareers.com/profile/job_details/1724264749229109",
+        "firstSeen": "2026-12-31T00:41:00.466199",
+        "restrictions": []
+      },
+      "2074478733432625": {
+        "id": "2074478733432625",
+        "title": "ASIC Engineer, Design",
+        "url": "https://www.metacareers.com/profile/job_details/2074478733432625",
+        "firstSeen": "2026-12-31T00:41:00.469419",
+        "restrictions": []
+      },
+      "1177978781381229": {
+        "id": "1177978781381229",
+        "title": "Software Engineer (Infrastructure) Ads Data Serving Platform",
+        "url": "https://www.metacareers.com/profile/job_details/1177978781381229",
+        "firstSeen": "2026-12-31T00:41:00.472469",
+        "restrictions": []
       }
     },
     "cigna-healthcare": {
@@ -197545,6 +197741,13 @@
         "title": "Quality Review and Audit Senior Representative - Cigna Healthcare",
         "url": "https://jobs.thecignagroup.com/us/en/job/26015320/Quality-Review-and-Audit-Senior-Representative-Cigna-Healthcare",
         "firstSeen": "2026-12-26T18:56:59.494898",
+        "restrictions": []
+      },
+      "26015585": {
+        "id": "26015585",
+        "title": "Provider Contracting Advisor - Cigna Healthcare - Hybrid",
+        "url": "https://jobs.thecignagroup.com/us/en/job/26015585/Provider-Contracting-Advisor-Cigna-Healthcare-Hybrid",
+        "firstSeen": "2026-12-31T00:41:40.643336",
         "restrictions": []
       }
     },
@@ -235545,6 +235748,27 @@
         "title": "Telephonic Nurse Case Manager I",
         "url": "https://careers.elevancehealth.com/telephonic-nurse-case-manager-i/job/6745026AB8C349B28A5B489532356A9E",
         "firstSeen": "2026-12-29T21:27:32.665215",
+        "restrictions": []
+      },
+      "35352EC86F98BA8C99411C566561264D": {
+        "id": "35352EC86F98BA8C99411C566561264D",
+        "title": "CX AI Analytics Manager (Analytics Portfolio Manager)",
+        "url": "https://careers.elevancehealth.com/cx-ai-analytics-manager-analytics-portfolio-manager/job/35352EC86F98BA8C99411C566561264D",
+        "firstSeen": "2026-12-31T00:44:05.840004",
+        "restrictions": []
+      },
+      "D3A1A1DB261D0DDA5D6D8298C65AF37E": {
+        "id": "D3A1A1DB261D0DDA5D6D8298C65AF37E",
+        "title": "CX AI Interventions Lead (Digital Reporting Lead)",
+        "url": "https://careers.elevancehealth.com/cx-ai-interventions-lead-digital-reporting-lead/job/D3A1A1DB261D0DDA5D6D8298C65AF37E",
+        "firstSeen": "2026-12-31T00:44:05.844734",
+        "restrictions": []
+      },
+      "587C2E2978EF149AD733DE5BD3439477": {
+        "id": "587C2E2978EF149AD733DE5BD3439477",
+        "title": "CX Technology Solution Director (Solutions Engineer Executive Advisor)",
+        "url": "https://careers.elevancehealth.com/cx-technology-solution-director-solutions-engineer-executive-advisor/job/587C2E2978EF149AD733DE5BD3439477",
+        "firstSeen": "2026-12-31T00:44:05.849954",
         "restrictions": []
       }
     },
@@ -305062,6 +305286,48 @@
         "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283",
         "firstSeen": "2026-12-29T00:41:48.742165",
         "restrictions": []
+      },
+      "JR0290025": {
+        "id": "JR0290025",
+        "title": "Construction Tool Owner/Equipment Install Technician",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Construction-Tool-Owner-Equipment-Install-Technician_JR0290025",
+        "firstSeen": "2026-12-31T00:47:50.894404",
+        "restrictions": []
+      },
+      "JR0290026": {
+        "id": "JR0290026",
+        "title": "Construction Tool Owner/Equipment Install Technician",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Construction-Tool-Owner-Equipment-Install-Technician_JR0290026-1",
+        "firstSeen": "2026-12-31T00:47:50.897448",
+        "restrictions": []
+      },
+      "JR0289862": {
+        "id": "JR0289862",
+        "title": "Process Integration Development Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Process-Integration-Development-Engineer_JR0289862-1",
+        "firstSeen": "2026-12-31T00:47:50.905917",
+        "restrictions": []
+      },
+      "JR0290398": {
+        "id": "JR0290398",
+        "title": "Fab Operations Shift Group Leader",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Fab-Operations-Shift-Group-Leader_JR0290398",
+        "firstSeen": "2026-12-31T00:47:50.913794",
+        "restrictions": []
+      },
+      "JR0290094": {
+        "id": "JR0290094",
+        "title": "Analog Circuit Design Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/Analog-Circuit-Design-Engineer_JR0290094",
+        "firstSeen": "2026-12-31T00:47:54.022756",
+        "restrictions": []
+      },
+      "JR0290184": {
+        "id": "JR0290184",
+        "title": "Foundry Customer Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Foundry-Customer-Engineer_JR0290184",
+        "firstSeen": "2026-12-31T00:47:57.104539",
+        "restrictions": []
       }
     },
     "ibm": {
@@ -331720,6 +331986,62 @@
         "title": "Registered Client Service Associate",
         "url": "https://morganstanley.eightfold.ai/careers/job/549802231483?source=mscom",
         "firstSeen": "2026-12-29T21:32:57.432557",
+        "restrictions": []
+      },
+      "549802099205": {
+        "id": "549802099205",
+        "title": "Anti-money Laundering Risk \u2013 Enhanced Due Diligence (AML Risk Assistant Vice President)",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549802099205?source=mscom",
+        "firstSeen": "2026-12-31T00:50:52.913713",
+        "restrictions": []
+      },
+      "549785625432": {
+        "id": "549785625432",
+        "title": "Director, Software Engineer",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549785625432?source=mscom",
+        "firstSeen": "2026-12-31T00:50:52.929761",
+        "restrictions": []
+      },
+      "549798011143": {
+        "id": "549798011143",
+        "title": "Director, Infra Prod Mgmt & RE",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549798011143?source=mscom",
+        "firstSeen": "2026-12-31T00:50:52.933511",
+        "restrictions": []
+      },
+      "549802168396": {
+        "id": "549802168396",
+        "title": "Registered Client Relationship Analyst",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549802168396?source=mscom",
+        "firstSeen": "2026-12-31T00:50:52.945015",
+        "restrictions": []
+      },
+      "549802228506": {
+        "id": "549802228506",
+        "title": "Registered Client Service Associate",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549802228506?source=mscom",
+        "firstSeen": "2026-12-31T00:50:52.956029",
+        "restrictions": []
+      },
+      "549802267795": {
+        "id": "549802267795",
+        "title": "Client Service Associate (Bilingual \u2013 Chinese(Mandarin)/English)",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549802267795?source=mscom",
+        "firstSeen": "2026-12-31T00:50:52.966119",
+        "restrictions": []
+      },
+      "549801840231": {
+        "id": "549801840231",
+        "title": "Client Engagement Marketing Analytics, Associate",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801840231?source=mscom",
+        "firstSeen": "2026-12-31T00:50:57.062040",
+        "restrictions": []
+      },
+      "549802274304": {
+        "id": "549802274304",
+        "title": "Registered Client Service Associate",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549802274304?source=mscom",
+        "firstSeen": "2026-12-31T00:50:57.068371",
         "restrictions": []
       }
     },
@@ -405428,6 +405750,69 @@
         "title": "Business Management Analyst",
         "url": "https://search.jobs.barclays/job/pune/business-management-analyst/13015/105160924224",
         "firstSeen": "2026-12-29T21:36:40.496363",
+        "restrictions": []
+      },
+      "104434280896": {
+        "id": "104434280896",
+        "title": "IB Analyst, Communications and Media Group",
+        "url": "https://search.jobs.barclays/job/new-york/ib-analyst-communications-and-media-group/13015/104434280896",
+        "firstSeen": "2026-12-31T00:54:34.908098",
+        "restrictions": []
+      },
+      "105263609600": {
+        "id": "105263609600",
+        "title": "Data Engineer",
+        "url": "https://search.jobs.barclays/job/glasgow/data-engineer/13015/105263609600",
+        "firstSeen": "2026-12-31T00:54:34.908123",
+        "restrictions": []
+      },
+      "104643988960": {
+        "id": "104643988960",
+        "title": "KYC Onboarding Analyst",
+        "url": "https://search.jobs.barclays/job/noida/kyc-onboarding-analyst/13015/104643988960",
+        "firstSeen": "2026-12-31T00:54:34.908134",
+        "restrictions": []
+      },
+      "105251129904": {
+        "id": "105251129904",
+        "title": "USCB Process Advisor Collections",
+        "url": "https://search.jobs.barclays/job/noida/uscb-process-advisor-collections/13015/105251129904",
+        "firstSeen": "2026-12-31T00:54:34.908144",
+        "restrictions": []
+      },
+      "104715846624": {
+        "id": "104715846624",
+        "title": "AVP - Control Finance",
+        "url": "https://search.jobs.barclays/job/gurugram/avp-control-finance/13015/104715846624",
+        "firstSeen": "2026-12-31T00:54:34.908153",
+        "restrictions": []
+      },
+      "105251127664": {
+        "id": "105251127664",
+        "title": "Equities Compliance Specialist - VP",
+        "url": "https://search.jobs.barclays/job/hong-kong/equities-compliance-specialist-vp/13015/105251127664",
+        "firstSeen": "2026-12-31T00:54:34.908169",
+        "restrictions": []
+      },
+      "99719476320": {
+        "id": "99719476320",
+        "title": "Personal Banker",
+        "url": "https://search.jobs.barclays/job/pune/personal-banker/13015/99719476320",
+        "firstSeen": "2026-12-31T00:54:34.908223",
+        "restrictions": []
+      },
+      "105240005952": {
+        "id": "105240005952",
+        "title": "Senior Incident Manager",
+        "url": "https://search.jobs.barclays/job/pune/senior-incident-manager/13015/105240005952",
+        "firstSeen": "2026-12-31T00:54:34.908232",
+        "restrictions": []
+      },
+      "105240005520": {
+        "id": "105240005520",
+        "title": "Analyst- Impairment Reporting",
+        "url": "https://search.jobs.barclays/job/gurugram/analyst-impairment-reporting/13015/105240005520",
+        "firstSeen": "2026-12-31T00:54:34.908245",
         "restrictions": []
       }
     },
@@ -485264,6 +485649,34 @@
         "url": "https://jobs.apple.com/en-us/details/200703155-2117/community-specialist-channel-retail?team=SLDEV",
         "firstSeen": "2026-12-29T21:36:47.709145",
         "restrictions": []
+      },
+      "200703325-2427": {
+        "id": "200703325-2427",
+        "title": "US-Technical Specialist",
+        "url": "https://jobs.apple.com/en-us/details/200703325-2427/us-technical-specialist?team=APPST",
+        "firstSeen": "2026-12-31T00:54:42.564343",
+        "restrictions": []
+      },
+      "200703326-3126": {
+        "id": "200703326-3126",
+        "title": "US-Technical Specialist",
+        "url": "https://jobs.apple.com/en-us/details/200703326-3126/us-technical-specialist?team=APPST",
+        "firstSeen": "2026-12-31T00:54:42.572073",
+        "restrictions": []
+      },
+      "200703327-2499": {
+        "id": "200703327-2499",
+        "title": "US-Genius Admin",
+        "url": "https://jobs.apple.com/en-us/details/200703327-2499/us-genius-admin?team=APPST",
+        "firstSeen": "2026-12-31T00:54:42.579589",
+        "restrictions": []
+      },
+      "200703294-0836": {
+        "id": "200703294-0836",
+        "title": "Sr. Data Engineer - Services Special Projects",
+        "url": "https://jobs.apple.com/en-us/details/200703294-0836/sr-data-engineer-services-special-projects?team=SFTWR",
+        "firstSeen": "2026-12-31T00:54:42.586928",
+        "restrictions": []
       }
     },
     "rhoda": {},
@@ -485291,5 +485704,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-29T21:37:37.385095"
+  "lastUpdated": "2026-12-31T00:55:32.198308"
 }
